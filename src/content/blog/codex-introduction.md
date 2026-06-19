@@ -1,5 +1,6 @@
 ---
 title: "OpenAI Codex 深度解析：下一代 AI 编程助手"
+name: "Codex"
 description: "全面介绍 OpenAI Codex 的核心功能、部署方案和最佳实践，帮助开发者快速上手这款强大的 AI 编程工具。"
 pubDate: 2026-06-17
 author: "AIBOX"
