@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Compositor：工程即文件夹、AI Agent 能直接改写的开源 Photoshop 替代 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/compositor.png" alt="Compositor 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Compositor：工程即文件夹、AI Agent 能直接改写的开源 Photoshop 替代</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>图像编辑</span><span class="tag" data-astro-cid-qohuf6np>macOS</span><span class="tag" data-astro-cid-qohuf6np>开源</span><span class="tag" data-astro-cid-qohuf6np>AI Agent</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>Photoshop 的订阅制让不少人寻找一次性买断或完全开源替代品，但大多数替代工具都差在「图层合成」这一核心能力上。Compositor 的特别之处在于：它既把 Photoshop 的合成工作流做全了，还把工程文件格式设计成对 AI Agent 完全敞开——<code>.comp</code> 工程就是一个装着 PNG 图层和清单的普通文件夹。</p>
+<h2 id="什么是-compositor">什么是 Compositor？</h2>
+<p>Compositor 是前 Google / Apple 设计师 Robbie Tilton 独立开发的开源位图图像编辑器（约 15.7K Star，MIT，Swift 编写），专为 macOS 26+ 与 Apple 芯片打造。它按 Photoshop 的习惯组织图层与文件夹、图层蒙版、剪贴蒙版、调整层与图层效果，混色模式顺序也与 Photoshop 对齐，并支持导入 PSD/PSB、Camera Raw 滤镜与去背景。真正让它区别于同类的是工程格式：<code>.comp</code> 是纯文件夹结构，图层是普通 PNG、蒙版是独立的 <code>.mask.png</code>，任何能改本地文件的脚本或 Agent 都能直接写入，界面会在约半秒内热重载。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>合成能力完整</strong>：图层/文件夹、蒙版、剪贴蒙版、调整层与混色模式对齐 Photoshop</li>
+<li><strong>工程即文件夹</strong>：<code>.comp</code> 无私有格式、无插件或 API，Agent 与脚本可直接读写</li>
+<li><strong>热重载自动化</strong>：Agent 写入图层后画布自动刷新，改完即是可继续手调的普通图层</li>
+<li><strong>可自行改造</strong>：可下载 Xcode 工程增删功能，自动更新与签名公证</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>桌面图像编辑器对比：</p>
+<ul>
+<li><strong>开源 + Agent 可编程</strong>：Compositor，唯一把工程格式做成纯文件夹的主流合成器</li>
+<li><strong>开源跨平台老牌</strong>：GIMP、Krita，功能全但不针对 AI Agent 工作流设计</li>
+<li><strong>闭源行业标准</strong>：Adobe Photoshop，生态与插件最全，但订阅制且格式封闭</li>
+<li><strong>云端 AI 设计</strong>：<a href="/blog/dzine/">Dzine</a>、<a href="/blog/lovart/">Lovart</a>，走在线生成路线而非本地合成</li>
+</ul>
+<p>如果你用 Mac 且希望「人手动微调 + Agent 批量改图层」协同，Compositor 目前几乎没有对手。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">brew</span><span style="color:#9ECBFF"> install</span><span style="color:#79B8FF"> --cask</span><span style="color:#9ECBFF"> robbietilton-compositor</span></span></code></pre>
+<p>也可从 GitHub Releases 下载，或克隆仓库用 Xcode 26+ 打开 <code>Compositor.xcodeproj</code> 自行构建（要求 Apple 芯片、macOS 26.0+）。</p>
+<h3 id="手动合成或交给-agent">手动合成或交给 Agent</h3>
+<p>手动：按 Photoshop 习惯新建图层、加蒙版与调整层即可。</p>
+<p>自动化：让 Claude Code、Codex 等能改本地文件的 Agent 按 <code>docs/writing-comp-files.md</code> 的规范直接写入 <code>.comp</code> 目录，例如新增一个 PNG 图层或改某张蒙版，界面随即热重载。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>把 Agent 当批量图层工人</strong>：重复性的抠图替换、批量改色、套版式交给 Agent，最终细节自己手调</li>
+<li><strong>保持图层命名规范</strong>：给 PNG 与蒙版文件起清晰名字，Agent 读写时更不易出错</li>
+<li><strong>重要版本另存一份</strong>：工程是文件夹，直接复制目录就能做快照，比二进制文件更友好</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>硬件门槛明确：<strong>仅支持 Apple 芯片 + macOS 26.0+</strong>，Intel Mac 与旧系统无法运行</li>
+<li>暂不支持中文界面，作者一人维护且明确暂不接受本地化 PR</li>
+<li>PSD/PSB 导入只保留部分图层结构可编辑，复杂特效层可能需手动重建</li>
+<li>「Works with AI agents」靠的是纯文件夹格式，不涉及插件或 API，别去找不存在的 SDK</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Compositor 用「工程即文件夹」这一朴素设计，同时满足了开源 Photoshop 替代与 AI Agent 可编程两件事。对 Mac 上既重视图层合成、又想把重复操作交给 Agent 的创作者来说，它是很独特的一个选择。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 

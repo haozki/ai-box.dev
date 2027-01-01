@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Motion Canvas：把动画写成 TypeScript 代码，配实时预览编辑器 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/motion-canvas.png" alt="Motion Canvas 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Motion Canvas：把动画写成 TypeScript 代码，配实时预览编辑器</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>动画</span><span class="tag" data-astro-cid-qohuf6np>TypeScript</span><span class="tag" data-astro-cid-qohuf6np>视频创作</span><span class="tag" data-astro-cid-qohuf6np>可视化</span><span class="tag" data-astro-cid-qohuf6np>开源</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>用 After Effects 拖时间轴做动画，改动难以复用也无法进 Git；用纯代码写动画，又常常看不到即时效果。Motion Canvas 把两者结合：动画是用 TypeScript 生成器函数写出来的，同时配一个改代码即刷新的实时预览编辑器，既保留了代码的可版本化、可参数化，又有所见即所得的调试体验。</p>
+<h2 id="什么是-motion-canvas">什么是 Motion Canvas？</h2>
+<p>Motion Canvas 是 motion-canvas 开源的动画库与编辑器（约 19.1K Star，MIT，官网 motioncanvas.io）。它用 TypeScript 的生成器函数（<code>yield*</code>）描述动画时序，串行与并行编排天然契合动画逻辑，专为矢量信息动画与配音同步设计。编辑器支持实时预览、拖动时间轴与实时改属性，导出可走图像序列（进剪辑软件）或 FFmpeg 直出视频；monorepo 拆成 <code>core</code> / <code>2d</code> / <code>ui</code> / <code>player</code> / <code>vite-plugin</code> 等包，可按需单独取用。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>动画即代码</strong>：<code>yield*</code> 表达时序，天然可版本化、可复用、可参数化</li>
+<li><strong>实时预览编辑器</strong>：改代码即热更新，可拖时间轴、实时调属性</li>
+<li><strong>双导出路线</strong>：图像序列或 FFmpeg 直接出视频，衔接后期或一步到位</li>
+<li><strong>为信息动画与配音同步设计</strong>：做讲解、数据动画时对齐语音更顺手</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>代码动画与视频框架对比：</p>
+<ul>
+<li><strong>TypeScript 生成器函数 + 矢量信息动画</strong>：Motion Canvas，讲解类动画与配音同步见长</li>
+<li><strong>React 组件出视频</strong>：<a href="/blog/remotion/">Remotion</a>，通用成片、逐帧控制</li>
+<li><strong>原生 HTML/CSS 写视频</strong>：<a href="/blog/hyperframes/">HyperFrames</a>，贴近 Web 栈</li>
+<li><strong>无代码对话动效</strong>：<a href="/blog/motion-anything/">motion-anything</a>，给网页加动效</li>
+</ul>
+<p>做技术讲解、算法演示这类「矢量信息动画 + 配音」内容，Motion Canvas 的表达方式比通用视频框架更贴合。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="脚手架安装">脚手架安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> init</span><span style="color:#9ECBFF"> @motion-canvas@latest</span></span>
+<span class="line"><span style="color:#79B8FF">cd</span><span style="color:#F97583"> &#x3C;</span><span style="color:#9ECBFF">project-pat</span><span style="color:#E1E4E8">h</span><span style="color:#F97583">></span></span>
+<span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> install</span></span>
+<span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> start</span><span style="color:#6A737D">   # 编辑器跑在 http://localhost:9000/</span></span></code></pre>
+<p>需要 Node.js 16 或更高。</p>
+<h3 id="写第一段动画">写第一段动画</h3>
+<p>编辑 <code>src/scenes/example.tsx</code>，在 <code>makeScene2D(function* (view) {...})</code> 里添加节点并用 <code>yield*</code> 编排动画，保存即热更新预览：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> { makeScene2D, Rect } </span><span style="color:#F97583">from</span><span style="color:#9ECBFF"> '@motion-canvas/2d'</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> { createRef, waitFor } </span><span style="color:#F97583">from</span><span style="color:#9ECBFF"> '@motion-canvas/core'</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">export</span><span style="color:#F97583"> default</span><span style="color:#B392F0"> makeScene2D</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">function*</span><span style="color:#E1E4E8"> (</span><span style="color:#FFAB70">view</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#F97583">  const</span><span style="color:#79B8FF"> box</span><span style="color:#F97583"> =</span><span style="color:#B392F0"> createRef</span><span style="color:#E1E4E8">&#x3C;</span><span style="color:#B392F0">Rect</span><span style="color:#E1E4E8">>();</span></span>
+<span class="line"><span style="color:#E1E4E8">  view.</span><span style="color:#B392F0">add</span><span style="color:#E1E4E8">(&#x3C;</span><span style="color:#B392F0">Rect</span><span style="color:#B392F0"> ref</span><span style="color:#E1E4E8">={</span><span style="color:#FFAB70">box</span><span style="color:#E1E4E8">} </span><span style="color:#B392F0">width</span><span style="color:#E1E4E8">={</span><span style="color:#79B8FF">160</span><span style="color:#E1E4E8">} </span><span style="color:#B392F0">height</span><span style="color:#E1E4E8">={</span><span style="color:#79B8FF">160</span><span style="color:#E1E4E8">} </span><span style="color:#B392F0">fill</span><span style="color:#E1E4E8">=</span><span style="color:#9ECBFF">"#22c55e"</span><span style="color:#B392F0"> radius</span><span style="color:#E1E4E8">={</span><span style="color:#79B8FF">12</span><span style="color:#E1E4E8">} />);</span></span>
+<span class="line"><span style="color:#F97583">  yield*</span><span style="color:#B392F0"> box</span><span style="color:#E1E4E8">().</span><span style="color:#B392F0">scale</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">1.5</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#F97583">  yield*</span><span style="color:#B392F0"> waitFor</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#E1E4E8">});</span></span></code></pre>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>用 <code>yield*</code> 与 <code>all()</code> 组织并行</strong>：串行推进叙事、并行处理同时发生的元素，代码更清晰</li>
+<li><strong>边改边看预览</strong>：编辑器热重载很快，适合反复微调缓动与节奏</li>
+<li><strong>配音先就位</strong>：把语音时间轴定好再对齐动画，信息动画的节奏感更准</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>需要一定 TypeScript / 编程基础，非代码向用户上手成本偏高</li>
+<li>官网规范地址取 <code>motioncanvas.io</code>（<code>motion-canvas.io</code> 同样可达，按 og:url 约定取前者）</li>
+<li>定位是「信息型矢量动画」，复杂实拍剪辑或 3D 渲染并非其强项</li>
+<li>最新版 v3.17.2，最近推送 2026-07-02，维护稳定</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Motion Canvas 把动画变成可版本管理、可参数化的 TypeScript 代码，又用实时预览编辑器补上了调试体验。对做技术讲解、数据动画的开发者，它是「代码写动画」这条路线里手感很好的一个。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 
