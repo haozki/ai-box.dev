@@ -9,7 +9,7 @@ const { title } = Astro.props;
 ---
 
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="nebula">
+<html lang="zh-CN" data-theme="aurora">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,7 +18,7 @@ const { title } = Astro.props;
   <script is:inline>
     (function () {
       try {
-        var t = localStorage.getItem('aibox-theme');
+        var t = localStorage.getItem('aibox-theme-v2');
         if (t) document.documentElement.setAttribute('data-theme', t);
       } catch (e) {}
     })();
@@ -31,7 +31,7 @@ const { title } = Astro.props;
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#7C3AED" />
-  <!-- Google Fonts: 默认主题 Nunito + DM Sans；极光主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） -->
+  <!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -72,13 +72,13 @@ const { title } = Astro.props;
       --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
       --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
 
-      /* 字体：完全保留改造前原样（默认主题「星云紫」） */
+      /* 字体：完全保留改造前原样（默认主题「极光」） */
       --font-heading: 'Space Grotesk', sans-serif;
       --font-body: 'DM Sans', sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
 
       /* ============================================================
-         默认风格「星云紫 Nebula」：完整保留改造前的原始视觉
+         默认风格「极光 Aurora」：完整保留改造前的原始视觉（绿色调）
          页面样式只消费下列语义 token，增删风格无需改动页面文件
          ============================================================ */
       --home-bg: #f8fafc;
@@ -142,11 +142,11 @@ const { title } = Astro.props;
     }
 
     /* ============================================================
-       第二风格「极光 Aurora」：统一紫青科技风 + 收敛字号与间距
+       第二风格「星云紫 Nebula」：统一浅色调紫青科技风 + 收敛字号与间距
        删除此块 + ThemeSwitcher 中对应选项即可彻底移除该风格
        ============================================================ */
-    [data-theme="aurora"] {
-      /* 极光风格：西文 Nunito（柔和圆角人文无衬线）+ 中文 Noto Sans SC（思源黑体，同源字重对齐）；西文在前，浏览器按字符取用 */
+    [data-theme="nebula"] {
+      /* 星云紫风格：西文 Nunito（柔和圆角人文无衬线）+ 中文 Noto Sans SC（思源黑体，同源字重对齐）；西文在前，浏览器按字符取用 */
       --font-heading: 'Nunito', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
       --font-body: 'Nunito', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
       --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;

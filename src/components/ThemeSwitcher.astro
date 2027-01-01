@@ -2,8 +2,8 @@
 // 风格清单：新增/删除风格只需增删这里的条目，并在 BaseLayout.astro 中增删对应的 [data-theme] token 块
 // swatch 用于下拉列表中的配色预览
 const themes = [
-  { id: 'nebula', name: '星云紫', label: 'Nebula', swatch: 'linear-gradient(135deg, #1e293b 0%, #22c55e 100%)' },
-  { id: 'aurora', name: '极光', label: 'Aurora', swatch: 'linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)' },
+  { id: 'aurora', name: '极光', label: 'Aurora', swatch: 'linear-gradient(135deg, #1e293b 0%, #22c55e 100%)' },
+  { id: 'nebula', name: '星云紫', label: 'Nebula', swatch: 'linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)' },
 ];
 ---
 
@@ -44,7 +44,7 @@ const themes = [
 
     function apply(id) {
       root.setAttribute('data-theme', id);
-      try { localStorage.setItem('aibox-theme', id); } catch (e) {}
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
       render();
       close();
     }
