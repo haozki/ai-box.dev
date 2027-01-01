@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Perplexity：把搜索和回答合并的 AI 搜索引擎 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Perplexity：把搜索和回答合并的 AI 搜索引擎</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>搜索</span><span class="tag" data-astro-cid-qohuf6np>研究</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>传统搜索引擎丢给你一堆链接，让人自己翻；通用聊天机器人又可能凭记忆编答案。Perplexity 想走第三条路：先去实时搜索，再把多个来源整合成一段<strong>带引用</strong>的答案。</p>
+<h2 id="什么是-perplexity">什么是 Perplexity？</h2>
+<p>Perplexity 是一款 AI 搜索引擎。它不直接返回链接列表，而是整合和分析多个来源的信息，直接生成带详细引用来源的综合答案。结合大语言模型与实时网络搜索，它适合深度研究与快速获取事实信息，也被不少媒体称为「谷歌的挑战者」。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>答案自带引用</strong>：每段结论都能回溯到来源链接，便于核实</li>
+<li><strong>实时联网</strong>：不依赖模型记忆，回答基于当前可检索到的网页信息</li>
+<li><strong>多源整合</strong>：把分散在多个网页里的信息合并成结构化的回答</li>
+<li><strong>按范围搜索</strong>：可切换网页、学术等不同搜索范围，适配不同任务</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>可以把「查资料」的工具分成三代：</p>
+<ul>
+<li><strong>传统搜索</strong>：Google / 百度，返回链接列表，自己筛选</li>
+<li><strong>通用聊天机器人</strong>：ChatGPT / Claude，对话自然，但可能过时或编造</li>
+<li><strong>AI 搜索</strong>：Perplexity，站在中间——先检索、再作答、附上出处</li>
+</ul>
+<p>Perplexity 的优势在于：答案带引用可验证，适合需要「有据可查」的场景。</p>
+<h2 id="快速上手">快速上手</h2>
+<p>访问 <a href="https://www.perplexity.ai">perplexity.ai</a>，在输入框提问；可按需要选择搜索范围（网页、学术等），回车后等待带引用的综合答案。</p>
+<p><strong>使用效果</strong>：拿到一段整合过多来源的结构化回答，并能点开引用逐个核实，适合快速入门一个陌生话题。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>用引用来核实</strong>：把答案当「提纲」，关键事实点开来源确认</li>
+<li><strong>选对搜索范围</strong>：查论文用学术范围，查新闻用网页范围</li>
+<li><strong>追问细化</strong>：第一轮回答之后，针对引用里的细节继续追问</li>
+<li><strong>对比使用</strong>：重要结论可以和传统搜索、其他模型交叉验证</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>闭源商业工具，无开源仓库；由 Perplexity AI 公司运营</li>
+<li>有免费档与付费订阅档，额度与模型访问权限不同（以官网当前说明为准）</li>
+<li>AI 摘要仍可能遗漏或误解来源，引用不等于结论一定正确</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Perplexity 解决的是「让 AI 回答可被追溯」的问题：先搜索、再综合、附引用。对经常要查资料、写报告、做事实核查的人来说，它比纯聊天机器人更可靠，也比传统搜索更省力。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 
