@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>logo.wine：全球品牌 Logo 的免费 SVG/PNG 素材站 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/logo-wine.png" alt="logo.wine 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>logo.wine：全球品牌 Logo 的免费 SVG/PNG 素材站</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>品牌素材</span><span class="tag" data-astro-cid-qohuf6np>Logo</span><span class="tag" data-astro-cid-qohuf6np>设计资源</span><span class="tag" data-astro-cid-qohuf6np>商业平台</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>做 PPT、官网客户墙或对比图时，总要找各大品牌的官方 Logo——从搜索引擎翻出来的多半是低分辨率白底图。logo.wine 把这些标志整理成了规范素材库：每枚品牌同时给 SVG 矢量与 PNG 透明图，搜到即下。</p>
+<h2 id="什么是-logowine">什么是 logo.wine？</h2>
+<p>logo.wine 是收录全球各大品牌标志素材的商业站点（logo.wine，闭源、无公开仓库与 API）。它覆盖科技、汽车、金融、食品、体育与影视等行业，含 ChatGPT、SpaceX、英超、星球大战等品牌，每枚标志同时提供 SVG 矢量图与 PNG 透明图，免注册免登录即时下载，支持关键词搜索与行业分类两种检索方式，方便设计师、开发者与营销人员快速取得规范、可无损缩放的标志。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>双格式齐备</strong>：SVG 可无损缩放改色，PNG 透明底直接置稿</li>
+<li><strong>覆盖面广</strong>：科技、汽车、金融、体育、影视大牌基本都有</li>
+<li><strong>零门槛取用</strong>：免注册免登录，页面广告克制</li>
+<li><strong>检索友好</strong>：关键词搜索 + 行业分类双路径</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>品牌素材来源对比：</p>
+<ul>
+<li><strong>完整彩色官方标志</strong>：logo.wine，直接取用成图最快</li>
+<li><strong>单色品牌图标库</strong>：<a href="/blog/simple-icons/">Simple Icons</a>，3400+ 品牌标附官方色，适合技术栈徽标</li>
+<li><strong>实时提取工具</strong>：<a href="/blog/openbrand/">OpenBrand</a>，按网址抓取 Logo 与配色，适合长尾品牌</li>
+<li><strong>搜索引擎翻图</strong>：质量参差，还需抠图处理</li>
+</ul>
+<p>需要「原样、高清、开箱即用」的品牌标志时，logo.wine 的命中率和格式最省事。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="搜索与下载">搜索与下载</h3>
+<ol>
+<li>打开 logo.wine，搜索框输入品牌名（如 <code>ChatGPT</code>、<code>LinkedIn</code>）</li>
+<li>或按行业分类逐层浏览</li>
+<li>在品牌详情页选择 SVG 或 PNG 版本直接下载</li>
+</ol>
+<p>几秒内即可拿到目标品牌的高清标志文件，省去自行描摹或从低分辨率图片中抠图的时间。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>演示与对比图首选 SVG</strong>：缩放不糊，需要改单色时也更方便</li>
+<li><strong>技术栈展示可交叉用 Simple Icons</strong>：单色统一风格更协调</li>
+<li><strong>长尾品牌兜底用 OpenBrand</strong>：站点没收录的就去原站实时提取</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li><strong>商用有侵权风险</strong>：站点条款声明仅供非商业、信息性用途；第三方使用任何 Logo 须先取得版权或商标持有人书面许可</li>
+<li>无批量下载功能，须逐个下载；部分品牌存在缺失</li>
+<li>闭源商业站，无公开仓库与开发者 API，自动化场景改用 <a href="/blog/openbrand/">OpenBrand</a></li>
+<li>官方 Logo 随品牌改版更新，取用时留意版本新旧</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>logo.wine 把「找一张高清官方 Logo」从翻搜索引擎变成搜一下即下载。个人演示、学习与非商业用途非常顺手；商用务必先解决商标授权，或转用自有素材。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 

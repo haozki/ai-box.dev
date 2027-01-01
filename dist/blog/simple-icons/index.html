@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Simple Icons：3400+ 品牌 SVG 图标，连官方色都帮你标好 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/simple-icons.png" alt="Simple Icons 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Simple Icons：3400+ 品牌 SVG 图标，连官方色都帮你标好</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>图标</span><span class="tag" data-astro-cid-qohuf6np>品牌</span><span class="tag" data-astro-cid-qohuf6np>SVG</span><span class="tag" data-astro-cid-qohuf6np>开源</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>README 里的技术栈徽标、官网的「我们支持这些平台」品牌墙，都需要品牌图标——而且要形状标准、颜色准确。Simple Icons 就是这个场景的事实标准：3400+ 个品牌图标，统一 24×24 路径，连每个品牌的官方色都标好了。</p>
+<h2 id="什么是-simple-icons">什么是 Simple Icons？</h2>
+<p>Simple Icons 是 simple-icons 组织维护的品牌图标库（约 25.9K Star，CC0-1.0，官网 simpleicons.org）。它收录 3400 余个主流品牌的单色 SVG 图标，每枚附官方品牌色（hex），统一为 24×24 路径数据；提供 jsDelivr、unpkg 与带配色的 cdn.simpleicons.org 三种 CDN 用法，npm 包可 tree-shaking 只打包用到的图标，附 TypeScript 类型与多种第三方框架封装，常用于技术栈徽标、品牌墙与图标展示。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>量大且标准</strong>：3400+ 品牌统一 24×24 网格，视觉一致</li>
+<li><strong>官方色随图标走</strong>：<code>siXxx.hex</code> 直接取到品牌色</li>
+<li><strong>接入方式灵活</strong>：npm 按需引入 / CDN 一行 <code>&#x3C;img></code> 引用</li>
+<li><strong>CC0 公共领域</strong>：数据自由使用，几乎零许可负担</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>图标库对比：</p>
+<ul>
+<li><strong>品牌图标专精</strong>：Simple Icons，技术栈与品牌墙首选</li>
+<li><strong>界面通用图标</strong>：<a href="/blog/font-awesome/">Font Awesome</a>、<a href="/blog/lucide/">Lucide</a>，品类偏功能图标</li>
+<li><strong>跨端双风格</strong>：<a href="/blog/ionicons/">Ionicons</a>，移动应用向</li>
+<li><strong>实时提取</strong>：<a href="/blog/openbrand/">OpenBrand</a>，预置库没有的品牌走原站抓取</li>
+</ul>
+<p>界面图标与品牌图标是两类需求，Simple Icons 精准覆盖后者。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="npm-引入">npm 引入</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> simple-icons</span></span></code></pre>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="js"><code><span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> { siSimpleicons } </span><span style="color:#F97583">from</span><span style="color:#9ECBFF"> 'simple-icons'</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">console.</span><span style="color:#B392F0">log</span><span style="color:#E1E4E8">(siSimpleicons.hex);  </span><span style="color:#6A737D">// 品牌色 "111111"</span></span>
+<span class="line"><span style="color:#E1E4E8">console.</span><span style="color:#B392F0">log</span><span style="color:#E1E4E8">(siSimpleicons.path); </span><span style="color:#6A737D">// 24×24 SVG 路径</span></span></code></pre>
+<p>拿到路径与品牌色后拼成任意尺寸的 SVG，配合 tree-shaking 只保留用到的图标。</p>
+<h3 id="cdn-直接引用">CDN 直接引用</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="html"><code><span class="line"><span style="color:#E1E4E8">&#x3C;</span><span style="color:#85E89D">img</span><span style="color:#B392F0"> src</span><span style="color:#E1E4E8">=</span><span style="color:#9ECBFF">"https://cdn.simpleicons.org/github/111111"</span><span style="color:#E1E4E8"> /></span></span></code></pre>
+<p>URL 后缀即品牌色，一行代码完成带色引用。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>品牌墙统一单色更高级</strong>：全部用同一灰色调，比五彩斑斓更协调</li>
+<li><strong>npm + tree-shaking 用于产品内</strong>：CDN 适合静态页面与 README</li>
+<li><strong>缺的品牌提 PR 或用 OpenBrand 兜底</strong>：收录有门槛但社区活跃</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>数据 CC0 释放，但<strong>图标中的商标仍归各自品牌所有</strong>，使用前阅读其法律免责声明</li>
+<li>品牌图标随品牌改版更新，偶有图标变更或移除，重要场合定期核对</li>
+<li>单色设计（仅路径），需要彩色原版 Logo 时改用 <a href="/blog/logo-wine/">logo.wine</a> 或 OpenBrand</li>
+<li>官网 simpleicons.org 提供搜索与即时预览</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Simple Icons 用「标准路径 + 官方色 + CC0」把品牌图标这件小事做到了极致。技术栈徽标、客户墙、支持平台列表，这 3400+ 枚图标就是最省心的素材库。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 
