@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Midjourney：以艺术审美与风格一致性著称的 AI 图像平台 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/midjourney.png" alt="Midjourney 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Midjourney：以艺术审美与风格一致性著称的 AI 图像平台</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>图像生成</span><span class="tag" data-astro-cid-qohuf6np>设计</span><span class="tag" data-astro-cid-qohuf6np>视频生成</span><span class="tag" data-astro-cid-qohuf6np>商业工具</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>在 AI 绘画圈里，Midjourney 长期被当作「审美天花板」的代名词：同样一句提示词，它出图的构图、光影和氛围往往更有质感。除了好看，它这些年补齐的 <code>--sref</code> 风格参考、角色一致性和局部重绘，也让「稳定产出一套统一风格」成为可能。</p>
+<h2 id="什么是-midjourney">什么是 Midjourney？</h2>
+<p>Midjourney 是 David Holz 于 2022 年创立的闭源订阅制 AI 图像生成平台（midjourney.com），以艺术化审美与风格一致性著称，2026 年默认模型为 V8.2，另有专注动漫的 Niji 系列。它通过文生图与图像提示生成高质量画面，支持风格参考（<code>--sref</code>）、Moodboard 风格板、Omni Reference 角色一致性、局部重绘（Pan / Zoom Out / Vary Region）与原生 2048px HD 输出，并提供 V1 视频模型把静图动画为约 5 秒短片（可延长至约 21 秒）。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>艺术化审美</strong>：默认出图质感与构图在同类里口碑突出，适合概念与视觉探索</li>
+<li><strong>风格一致性工具链</strong>：<code>--sref</code> 与 Moodboard 跨生成锁定统一审美</li>
+<li><strong>角色与局部控制</strong>：Omni Reference 保持角色一致，Pan / Zoom / Vary Region 局部重绘</li>
+<li><strong>静图转视频</strong>：V1 视频模型让一张成图直接动起来</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>图像生成平台对比：</p>
+<ul>
+<li><strong>艺术审美 + 风格锁定</strong>：Midjourney，偏视觉表现力与风格统一</li>
+<li><strong>模型生态与本地可控</strong>：<a href="/blog/stable-diffusion/">Stable Diffusion</a> + <a href="/blog/comfyui/">ComfyUI</a>，可换模型、可搭复杂流水线</li>
+<li><strong>中文模型社区与在线训练</strong>：<a href="/blog/liblibai/">LiblibAI</a>，LoRA 与本土模型丰富</li>
+<li><strong>商业设计与矢量导出</strong>：<a href="/blog/lovart/">Lovart</a>、<a href="/blog/dzine/">Dzine</a>，偏成套设计交付</li>
+</ul>
+<p>追求「一眼好看、风格统一」的概念图与营销视觉，Midjourney 依然是标杆级选择。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="订阅与生成">订阅与生成</h3>
+<p>登录 midjourney.com 并订阅（约 10 美元/月起，2023 年起无免费额度），在 Imagine 输入框填提示词，配合参数调整：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>a quiet Kyoto alley at dawn, soft film grain --ar 16:9 --sref 123456 --stylize 250</span></span></code></pre>
+<ul>
+<li><code>--ar</code> 控制画幅比例</li>
+<li><code>--sref</code> 引用风格参考码，锁定审美</li>
+<li><code>--stylize</code> 调整风格化程度</li>
+</ul>
+<h3 id="进阶编辑">进阶编辑</h3>
+<p>对结果可用 Pan / Zoom Out 扩展画面、Vary Region 局部重绘，或用 V1 视频模型把成图转成短片。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>用 <code>--sref</code> 建立系列感</strong>：做插画集、分镜或品牌视觉时先定一个风格码，全系列沿用</li>
+<li><strong>先低分辨率探索再放大</strong>：快速批量出草图挑构图，满意后再用 HD / Upscale 精修</li>
+<li><strong>角色一致性交给 Omni Reference</strong>：连载或系列人物场景能显著减少换脸</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li><strong>无公开 API</strong>，自动化集成需借助第三方代理，且要留意平台条款</li>
+<li>仅订阅制、无免费额度，重度使用按月成本需评估</li>
+<li>商业使用的授权范围与订阅档位相关，正式投放前核对当前条款</li>
+<li>提示词与参数体系随版本演进，V8.2 与旧教程里的参数可能有差异</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Midjourney 用稳定的艺术质感和 <code>--sref</code>、角色一致性等工具，把「好看」变成了「稳定地好看」。在概念设计、视觉探索与风格统一的系列创作里，它仍是很难被替代的一档。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 

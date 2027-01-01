@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Stable Diffusion：把 AI 绘画带进消费级显卡的潜在扩散模型家族 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/stable-diffusion.png" alt="Stable Diffusion 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Stable Diffusion：把 AI 绘画带进消费级显卡的潜在扩散模型家族</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>图像生成</span><span class="tag" data-astro-cid-qohuf6np>Stable-Diffusion</span><span class="tag" data-astro-cid-qohuf6np>扩散模型</span><span class="tag" data-astro-cid-qohuf6np>开源</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>AI 绘画真正走向大众，很大程度始于 Stable Diffusion：它把扩散过程搬到「潜空间」里做，显存与算力需求骤降，消费级显卡也能本地跑图。理解它的模型脉络，是用好 ComfyUI、WebUI、LoRA 这一整套生态的前提。</p>
+<h2 id="什么是-stable-diffusion">什么是 Stable Diffusion？</h2>
+<p>Stable Diffusion 是由 CompVis（慕尼黑大学）与 Stability AI 支持提出的潜在扩散（Latent Diffusion）文生图模型家族，官方开源实现为 <code>CompVis/stable-diffusion</code>（约 73K Star，CreativeML Open RAIL-M）。它在潜空间而非像素空间执行扩散，大幅降低显存与算力开销，支持文生图、图生图、图像修复与多步采样，包含 SD 1.x 的推理/训练代码及预训练权重，是后续大量 AI 绘画工具、LoRA 与工作流生态的模型基础。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>潜在扩散架构</strong>：在潜空间计算，消费级显卡即可本地运行</li>
+<li><strong>开放模型权重</strong>：带动庞大的 LoRA、ControlNet 与社区模型生态</li>
+<li><strong>多任务脚本</strong>：内置 <code>txt2img</code>、<code>img2img</code>、<code>inpaint</code> 等命令行入口</li>
+<li><strong>生态基座</strong>：几乎所有主流本地绘画前端都围绕它构建</li>
+</ol>
+<h3 id="市场定位与生态选型">市场定位与生态选型</h3>
+<p>如今谈「最新 Stable Diffusion」要分清<strong>模型权重</strong>与<strong>跑图程序</strong>两层，老的 <code>Stability-AI/stablediffusion</code> 仓库已下线，不用再找：</p>
+<ul>
+<li><strong>模型权重</strong>：以 Hugging Face 的 <code>stabilityai</code> 组织为准（SDXL 1.0、SD 3.5 Large / Medium / Turbo 等，采用 Stability AI Community License）</li>
+<li><strong>训练/推理代码</strong>：<code>Stability-AI/generative-models</code>（SDXL、SVD 等，MIT，官方新主入口）</li>
+<li><strong>本地跑图前端</strong>：<a href="/blog/comfyui/">ComfyUI</a>（节点式、最推荐，支持 SD1.5/SDXL/SD3.5/FLUX）、<a href="/blog/stable-diffusion-webui/">Stable Diffusion WebUI</a>（AUTOMATIC1111，用户基数最大）、SD WebUI Forge、SD.Next、InvokeAI</li>
+<li><strong>托管在线服务</strong>：<a href="/blog/liblibai/">LiblibAI</a>、<a href="/blog/stablediffusionweb/">Stable Diffusion Online</a>，免本地显卡</li>
+</ul>
+<h3 id="快速上手">快速上手</h3>
+<h3 id="命令行跑通-sd-1x">命令行跑通 SD 1.x</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> clone</span><span style="color:#9ECBFF"> https://github.com/CompVis/stable-diffusion.git</span></span>
+<span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> stable-diffusion</span></span>
+<span class="line"><span style="color:#B392F0">conda</span><span style="color:#9ECBFF"> env</span><span style="color:#9ECBFF"> create</span><span style="color:#79B8FF"> -f</span><span style="color:#9ECBFF"> environment.yaml</span></span>
+<span class="line"><span style="color:#B392F0">conda</span><span style="color:#9ECBFF"> activate</span><span style="color:#9ECBFF"> ldm</span></span>
+<span class="line"><span style="color:#6A737D"># 下载 SD 1.x 权重后</span></span>
+<span class="line"><span style="color:#B392F0">python</span><span style="color:#9ECBFF"> scripts/txt2img.py</span><span style="color:#79B8FF"> --prompt</span><span style="color:#9ECBFF"> "a photograph of an astronaut riding a horse"</span></span></code></pre>
+<p>实际使用中，多数人不会再直接跑这个原始仓库，而是选 <a href="/blog/comfyui/">ComfyUI</a> 或 <a href="/blog/stable-diffusion-webui/">Stable Diffusion WebUI</a> 载入新模型权重来出图：Windows 中文用户也可直接用秋叶整合包（非 GitHub 项目），把底模放 <code>models/Stable-diffusion/</code>、LoRA 放 <code>models/Lora/</code>。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>新项目别从原始 SD 1.x 仓库起步</strong>：模型权重去 Hugging Face，跑图程序选 ComfyUI / Forge</li>
+<li><strong>按显存选模型与前端</strong>：显存有限时优先考虑 ComfyUI 的低显存执行与 SD 3.5 Medium 等较小模型</li>
+<li><strong>把工作流沉淀成文件</strong>：用 ComfyUI 保存 JSON，比散落的参数更易复现</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li><code>CompVis/stable-diffusion</code> 原始仓库 2022-08 发布、2024-06 后基本停更，主要作考古参考</li>
+<li>许可分两层：原始 SD 1.x 为 CreativeML Open RAIL-M，新权重多为 Stability AI Community License（非纯 OSI 开源，但允许商用与非商用下载）</li>
+<li><code>Stability-AI/stablediffusion</code> 已 404 下线，SD2 代码由社区 fork <code>w-e-w/stablediffusion</code> 顶替</li>
+<li>模型权重需自行下载并遵守对应许可，商用前核对具体条款</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Stable Diffusion 的价值不只在某个版本，而在它把高质量文生图带进本地、并催生出模型权重 + 跑图前端 + LoRA 的完整生态。分清「权重去哪下、程序用哪个」，就能绕开过时教程，直接用上 <a href="/blog/comfyui/">ComfyUI</a> 等现代工具。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 

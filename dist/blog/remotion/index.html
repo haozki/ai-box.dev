@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Remotion：用 React 写视频，逐帧精确控制的编程式视频框架 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/remotion.png" alt="Remotion 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Remotion：用 React 写视频，逐帧精确控制的编程式视频框架</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>视频生成</span><span class="tag" data-astro-cid-qohuf6np>React</span><span class="tag" data-astro-cid-qohuf6np>开发者工具</span><span class="tag" data-astro-cid-qohuf6np>AI Agent</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>前端开发者最熟悉的是组件和状态，而视频本质上是「随时间变化的一帧帧画面」。Remotion 把这两者接了起来：用 React 组件描述视频，用 <code>useCurrentFrame()</code> 拿到当前帧号来驱动动画，再由命令行渲染成 MP4。对写惯了 React 的人来说，这是最顺手的程序化出片方式。</p>
+<h2 id="什么是-remotion">什么是 Remotion？</h2>
+<p>Remotion 是 remotion-dev 开源的编程式视频框架（约 59.1K Star，skills.sh 安装量约 33.9K，官网 remotion.dev）。它把时间轴、动画、转场写成 React 组件，<code>useCurrentFrame</code> 提供逐帧精确控制，配套完整渲染管线：序列帧、转场、音频、字幕与 3D（<code>@remotion/three</code>）一体化。官方还维护 <code>remotion-dev/skills</code>，供 Claude Code、Codex 等 AI 编程 Agent 直接调用出片，适合批量、可版本化地生产产品宣传片、动态字幕与数据可视化短片。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>React 组件即视频</strong>：前端技术栈零迁移成本，组件可复用</li>
+<li><strong>逐帧精确控制</strong>：<code>useCurrentFrame</code> + <code>interpolate</code> 精确编排每一帧</li>
+<li><strong>完整渲染管线</strong>：序列帧、转场、音频、字幕、3D 一体，命令行直出 MP4</li>
+<li><strong>Agent 友好</strong>：官方 skills 让编程 Agent 直接生成并渲染视频</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>程序化视频框架对比：</p>
+<ul>
+<li><strong>React 组件表达画面</strong>：Remotion，React 团队首选、逐帧控制强</li>
+<li><strong>原生 HTML/CSS 写视频</strong>：<a href="/blog/hyperframes/">HyperFrames</a>，更贴近纯 Web 栈</li>
+<li><strong>TypeScript 生成器函数</strong>：<a href="/blog/motion-canvas/">Motion Canvas</a>，偏矢量信息动画与配音同步</li>
+<li><strong>HTML 分镜工作台</strong>：<a href="/blog/html-video/">html-video</a>，把 HyperFrames 包成一体化产品</li>
+</ul>
+<p>团队已在 React 体系内、需要精确控制每一帧时，Remotion 是这套路线里最成熟的选择。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装或初始化模板">安装或初始化模板</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> remotion</span><span style="color:#9ECBFF"> @remotion/cli</span></span>
+<span class="line"><span style="color:#6A737D"># 或初始化模板项目</span></span>
+<span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> create-video@latest</span></span></code></pre>
+<h3 id="渲染一个组件">渲染一个组件</h3>
+<p>组件内通过 <code>useCurrentFrame()</code> 获取当前帧序号，用 <code>interpolate</code> 驱动动画，再渲染为 MP4：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="tsx"><code><span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> { useCurrentFrame, interpolate } </span><span style="color:#F97583">from</span><span style="color:#9ECBFF"> 'remotion'</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">export</span><span style="color:#F97583"> const</span><span style="color:#B392F0"> MyVideo</span><span style="color:#F97583">:</span><span style="color:#B392F0"> React</span><span style="color:#E1E4E8">.</span><span style="color:#B392F0">FC</span><span style="color:#F97583"> =</span><span style="color:#E1E4E8"> () </span><span style="color:#F97583">=></span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">  const</span><span style="color:#79B8FF"> frame</span><span style="color:#F97583"> =</span><span style="color:#B392F0"> useCurrentFrame</span><span style="color:#E1E4E8">();</span></span>
+<span class="line"><span style="color:#F97583">  const</span><span style="color:#79B8FF"> opacity</span><span style="color:#F97583"> =</span><span style="color:#B392F0"> interpolate</span><span style="color:#E1E4E8">(frame, [</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">30</span><span style="color:#E1E4E8">], [</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">]);</span></span>
+<span class="line"><span style="color:#F97583">  return</span><span style="color:#E1E4E8"> &#x3C;</span><span style="color:#85E89D">div</span><span style="color:#B392F0"> style</span><span style="color:#F97583">=</span><span style="color:#E1E4E8">{{ opacity, fontSize: </span><span style="color:#79B8FF">64</span><span style="color:#E1E4E8"> }}>Hello Remotion&#x3C;/</span><span style="color:#85E89D">div</span><span style="color:#E1E4E8">>;</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span></code></pre>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> remotion</span><span style="color:#9ECBFF"> render</span><span style="color:#9ECBFF"> src/index.ts</span><span style="color:#9ECBFF"> MyVideo</span><span style="color:#9ECBFF"> out/video.mp4</span></span></code></pre>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>用 <code>&#x3C;Sequence></code> 拆分镜头</strong>：每个镜头一个组件，便于复用与并行开发</li>
+<li><strong>参数化内容进 <code>defaultProps</code></strong>：把文案、数据做成属性，才能批量套模板出片</li>
+<li><strong>Agent 场景装官方 skills</strong>：让 Claude Code / Codex 按最佳实践生成组件与渲染命令</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li><strong>许可需留意</strong>：GitHub API 返回 <code>NOASSERTION</code>；核心以 Apache-2.0 发布，但附带商业使用限制——年收入超 100 万美元的闭源产品需购买商业许可并保留署名，个人与非商业用途免费</li>
+<li>与 Skills&#x26;MCP 分类里的 <code>remotion-best-practices</code>（官方 skills 档案）是两回事，本页讲框架本体</li>
+<li>渲染较吃 CPU/内存，长片或高分辨率建议做好缓存与并发规划</li>
+<li>需要 React 与 Node.js 基础，非前端用户上手门槛偏高</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Remotion 把「写视频」变成「写 React 组件」，用逐帧控制和完整渲染管线换来精确与可复现，加上官方 skills 又能接进 AI Agent 流水线。对前端团队做自动化、批量化视频生产，它是最成熟的方案之一。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 

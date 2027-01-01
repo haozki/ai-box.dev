@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>motion-anything：一句话生成动效页面，还能在页面上逐个组件改动画 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.7pes722v.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/motion-anything.png" alt="motion-anything 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>motion-anything：一句话生成动效页面，还能在页面上逐个组件改动画</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>动效</span><span class="tag" data-astro-cid-qohuf6np>AI Agent</span><span class="tag" data-astro-cid-qohuf6np>Web</span><span class="tag" data-astro-cid-qohuf6np>视频创作</span><span class="tag" data-astro-cid-qohuf6np>开源</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>给网页加动效，通常要么写 CSS/React 动画代码，要么翻动效库找现成效果再调参数。motion-anything 把这件事做成「对话 + 所见即所得」：用一句话描述想要的感觉，本机编码 Agent 生成动效页面，然后直接在运行中的页面上按组件改动画，不用碰代码。</p>
+<h2 id="什么是-motion-anything">什么是 motion-anything？</h2>
+<p>motion-anything 是 nexu-io（Open Design 家族）开源的本地优先动效引擎（约 797 Star，Apache-2.0）。它 chat-native：用一句话描述动效，由 8 个可选编码 Agent（Claude Code、Codex、Cursor、OpenCode、Grok Build、Hermes、Gemini、Open Design Cloud）或 BYOK 产出动效页面或发布视频，并可在运行页面上按组件逐个调整。内置 4 种触发器、13 个动效动词、弹簧缓动与关键帧编辑器，配 403 套动效配方（其中 35 套零依赖移植，两个 <code>&#x3C;script></code> 标签即可跑），可导出 JSON、CSS、React、Lottie、MP4、GIF，零 npm 依赖、无水印、无按次渲染费。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>对话式生成 + 组件级微调</strong>：先一句话出效果，再在运行页面上逐组件改</li>
+<li><strong>403 套动效配方</strong>：覆盖面广，含零依赖移植版，嵌入任意页面方便</li>
+<li><strong>多格式导出</strong>：JSON / CSS / React / Lottie / MP4 / GIF 按需取用</li>
+<li><strong>接入 Open Design 生态</strong>：共享品牌包、HyperFrames 模板、图标与便携技能</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>动效与动画工具对比：</p>
+<ul>
+<li><strong>无代码、对话式、本地动效层</strong>：motion-anything，适合快速给页面加动效并微调</li>
+<li><strong>代码驱动矢量动画库</strong>：<a href="/blog/motion-canvas/">Motion Canvas</a>，用 TypeScript 精确编排信息动画</li>
+<li><strong>React 视频框架</strong>：<a href="/blog/remotion/">Remotion</a>，面向成片而非网页动效</li>
+<li><strong>同门 HTML 页面/视频</strong>：<a href="/blog/html-anything/">HTML Anything</a>、<a href="/blog/html-video/">html-video</a></li>
+</ul>
+<p>想给网页或原型快速加「有感觉」的动效且不想写代码，motion-anything 比传统动效库更轻快。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="本地启动">本地启动</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> clone</span><span style="color:#9ECBFF"> https://github.com/nexu-io/motion-anything.git</span></span>
+<span class="line"><span style="color:#B392F0">node</span><span style="color:#9ECBFF"> cli/bin/motion.js</span><span style="color:#9ECBFF"> serve</span><span style="color:#79B8FF"> 4399</span></span>
+<span class="line"><span style="color:#6A737D"># 打开 http://localhost:4399</span></span></code></pre>
+<h3 id="生成与微调">生成与微调</h3>
+<ol>
+<li>首页输入一句话描述动效，选设计系统与动效档位（Subtle → Cinematic）</li>
+<li>产出动画页面后，直接在运行页面上按组件改触发方式、动词与缓动</li>
+<li>导出 JSON / CSS / React / Lottie，或渲染成 MP4、GIF</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先选品牌包定调</strong>：59 套 <code>DESIGN.md</code> 品牌包能让动效风格与页面一致</li>
+<li><strong>导出零依赖配方嵌入现有项目</strong>：35 套无依赖移植只需两个 <code>&#x3C;script></code> 标签</li>
+<li><strong>把配方导出为 SKILL.md 复用</strong>：230 个便携技能可交给其他 Agent 继续用</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>属早期项目：仅 v0.1.0 一个 Release，最后推送为 2026-07-07，更新节奏偏慢</li>
+<li>无独立官网，家族入口为 <code>nexu-io/open-design</code></li>
+<li>需要本机登录其支持的编码 Agent，否则无法对话生成</li>
+<li>与 <a href="/blog/motion-canvas/">Motion Canvas</a> 方向相近但形态不同：一个是无代码动效层，一个是代码动画库</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>motion-anything 用「对话生成 + 运行页面微调」把动效制作门槛压得很低，403 套配方与多格式导出又保证了实用性。对想快速给页面加质感动效的创作者，它是个轻巧的本地选择。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> </body></html> 
