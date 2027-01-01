@@ -131,6 +131,7 @@ function formatDate(date: Date) {
     justify-content: space-between;
     align-items: center;
     cursor: pointer;
+    position: relative;
   }
   
   .post-card:hover {
@@ -162,6 +163,14 @@ function formatDate(date: Date) {
   
   .post-title a:hover {
     color: var(--primary);
+  }
+  
+  /* 整卡可点击：标题链接的伪元素铺满整个卡片 */
+  .post-title a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
   }
   
   .post-description {
