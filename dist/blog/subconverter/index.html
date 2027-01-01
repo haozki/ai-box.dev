@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>subconverter：单文件部署的订阅转换核心引擎 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.B0c0Dr7d.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索文章" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"},{"id":"paper","name":"纸墨","label":"Paper","swatch":"linear-gradient(135deg, #faf7f2 0%, #d6cbb8 45%, #c2410c 100%)"},{"id":"ember","name":"暖阳","label":"Ember","swatch":"linear-gradient(135deg, #fff7ed 0%, #fb923c 55%, #0f766e 100%)"},{"id":"midnight","name":"暗夜","label":"Midnight","swatch":"linear-gradient(135deg, #0b1120 0%, #312e81 55%, #22d3ee 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-pagefind-body data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/subconverter.png" alt="subconverter 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T18:39:00.000Z" data-astro-cid-qohuf6np> 2027年1月2日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>subconverter：单文件部署的订阅转换核心引擎</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>科学魔法</span><span class="tag" data-astro-cid-qohuf6np>订阅转换</span><span class="tag" data-astro-cid-qohuf6np>C++</span><span class="tag" data-astro-cid-qohuf6np>开源</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>订阅转换链路里，界面可以换，真正把一种订阅格式翻译成另一种的引擎却不多。subconverter 用 C++ 写成单个可执行文件，解压即运行、暴露 HTTP 接口，套用远程配置模板后输出各客户端所需格式，是整个转换生态的核心。</p>
+<h2 id="什么是-subconverter">什么是 subconverter？</h2>
+<p>subconverter 是 <a href="https://github.com/tindy2013/subconverter">tindy2013/subconverter</a>（约 17.1K Star，GPL-3.0）的订阅格式转换程序。它以单个可执行文件运行并暴露 HTTP 接口：接收机场订阅或节点分享链接，套用外部 ini 配置模板与规则集后，输出 Clash、Surge、Loon、Quantumult X、sing-box 等客户端配置；支持节点正则过滤与丢弃、批量重命名、去重排序、自动补国旗 emoji 与策略组定义；开启 token 后可对外提供受控的公共转换服务。订阅内容只在本地处理、后端不保存。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>单文件部署</strong>：C++ 实现，Releases 提供各平台压缩包，解压即运行</li>
+<li><strong>多目标格式</strong>：一次请求即可产出不同客户端所需配置结构</li>
+<li><strong>外部配置模板</strong>：转写时套用远程 ini，自定义分组与规则</li>
+<li><strong>节点处理链</strong>：过滤、重命名、去重排序、自动补国旗，并可开 token 做受控服务</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>订阅转换链路分工：</p>
+<ul>
+<li><strong>转换后端引擎</strong>：subconverter，本项，负责真正的格式翻译</li>
+<li><strong>转换前端界面</strong>：<a href="/blog/sub-web/">sub-web</a>，与本项配套</li>
+<li><strong>订阅聚合与管理</strong>：<a href="/blog/sub-store/">sub-store</a>，偏长期多订阅管理</li>
+<li><strong>规则源</strong>：<a href="/blog/acl4ssr/">acl4ssr</a>、<a href="/blog/clash-rules/">clash-rules</a></li>
+</ul>
+<p>想要可视化操作就配 sub-web；想直接程序化调用，则自己拼转换接口即可。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<p>从 Releases 下载对应平台压缩包，解压后直接运行（默认监听 25500 端口）：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">./subconverter</span></span>
+<span class="line"><span style="color:#6A737D"># 或用 Docker 部署（仓库另附 README-docker.md）</span></span></code></pre>
+<h3 id="基本使用">基本使用</h3>
+<p>拼装一条转换地址发起请求，订阅链接与配置地址都需 URL 编码：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#6A737D"># 把订阅链接转成 Clash 配置</span></span>
+<span class="line"><span style="color:#B392F0">http://127.0.0.1:25500/sub?target</span><span style="color:#9ECBFF">=clash</span><span style="color:#E1E4E8">&#x26;url</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">%URL%</span><span style="color:#E1E4E8">&#x26;config</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">%CONFIG%</span></span>
+<span class="line"><span style="color:#6A737D"># target 指定目标客户端（clash / surge / loon / quanx 等）</span></span>
+<span class="line"><span style="color:#6A737D"># url 为订阅或节点分享链接，config 为可选的外部配置地址</span></span></code></pre>
+<p>把返回地址填进客户端，即得按所选规则分组的配置；后端不保存订阅。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>配 sub-web 获得图形界面</strong>：免手拼参数与 URL 编码</li>
+<li><strong>本地运行保隐私</strong>：订阅内容不出本机，避免交给公共转换服务</li>
+<li><strong>固定外部配置模板</strong>：用远程 ini 统一管理分组与规则，换订阅不改模板</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>sub-web 是本项目的 Web 图形界面，二者是配套组件（本项为后端，不含界面）</li>
+<li>社区另有维护分支与其它语言等价实现（如 MetaCubeX 的 fork），接口约定大体一致</li>
+<li>对外提供公共转换服务时建议开启 token 并注意合规</li>
+<li>请遵守所在地区法律法规，合规使用</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>subconverter 以「单文件、HTTP 接口、多目标格式」成为订阅转换链路的事实引擎，上接 sub-web 图形界面，下接各类客户端配置。理解它，也就理解了整条订阅转换管线是怎么运转的。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 2 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> <script type="module">const s=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),i=document.getElementById("search-panel");let l=!1,c=!1;function u(){const e=i?.querySelector(".pagefind-ui__search-input");e&&setTimeout(()=>e.focus(),0)}async function o(){if(!(l||c||!i)){c=!0;try{await Promise.all([new Promise((t,a)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>t(),n.onerror=()=>a(new Error("css")),document.head.appendChild(n)}),new Promise((t,a)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>t(),n.onerror=()=>a(new Error("js")),document.body.appendChild(n)})]);const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索文章…",search:"搜索",zero_results:"未找到「[QUERY]」相关文章",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0,s?.classList.contains("open")&&u()}catch{i.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{c=!1}}}function d(e){!s||!r||!i||(s.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),i.hidden=!e,e&&(o(),u()))}if(s&&r&&i){r.addEventListener("click",t=>{t.stopPropagation(),d(!s.classList.contains("open"))}),document.addEventListener("click",t=>{s.classList.contains("open")&&!s.contains(t.target)&&d(!1)}),document.addEventListener("keydown",t=>{t.key==="Escape"&&s.classList.contains("open")&&d(!1)}),r.addEventListener("pointerenter",()=>void o(),{once:!0}),r.addEventListener("focusin",()=>void o(),{once:!0});const e=()=>{const t=window.requestIdleCallback;typeof t=="function"?t(()=>void o(),{timeout:2500}):setTimeout(()=>void o(),1500)};document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}</script> </body> </html> 

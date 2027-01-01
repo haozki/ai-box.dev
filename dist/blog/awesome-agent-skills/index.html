@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>awesome-agent-skills：跨编码助手通用的 Agent Skills 精选清单 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.B0c0Dr7d.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索文章" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"},{"id":"paper","name":"纸墨","label":"Paper","swatch":"linear-gradient(135deg, #faf7f2 0%, #d6cbb8 45%, #c2410c 100%)"},{"id":"ember","name":"暖阳","label":"Ember","swatch":"linear-gradient(135deg, #fff7ed 0%, #fb923c 55%, #0f766e 100%)"},{"id":"midnight","name":"暗夜","label":"Midnight","swatch":"linear-gradient(135deg, #0b1120 0%, #312e81 55%, #22d3ee 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-pagefind-body data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/awesome-agent-skills.png" alt="awesome-agent-skills 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T18:11:00.000Z" data-astro-cid-qohuf6np> 2027年1月2日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>awesome-agent-skills：跨编码助手通用的 Agent Skills 精选清单</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>资源导航</span><span class="tag" data-astro-cid-qohuf6np>Agent Skills</span><span class="tag" data-astro-cid-qohuf6np>清单</span><span class="tag" data-astro-cid-qohuf6np>开源</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>Agent Skills 生态爆发后，一个现实问题出现了：好用的技能散落在几十家厂商和社区的仓库里，而且每款编码助手读取技能的目录还不一样。awesome-agent-skills 把这件事整理成一张跨助手的地图，人工精选近 1500 项技能并直接告诉你该装到哪个目录。</p>
+<h2 id="什么是-awesome-agent-skills">什么是 awesome-agent-skills？</h2>
+<p>awesome-agent-skills 是 <a href="https://github.com/VoltAgent/awesome-agent-skills">VoltAgent/awesome-agent-skills</a>（约 35.1K Star，MIT）的跨编码助手技能清单。它收录 Anthropic、Google、Vercel、Stripe、Cloudflare、Hugging Face、Sentry、Microsoft、Figma 等官方与社区技能共约 1497+ 项，强调人工精选而非 AI 批量生成；条目按提供方分节，另设按语言划分的核心技能节（.NET、Java、Python、Rust、TypeScript），并附各助手读取技能的目录路径对照表，明确兼容 Claude Code、Codex、Gemini CLI、Cursor、Copilot、OpenCode、Windsurf 等。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>近 1500 项人工精选</strong>：不靠批量生成，质量相对稳定</li>
+<li><strong>按提供方与语言双维度组织</strong>：找官方技能或某语言技能都能快速定位</li>
+<li><strong>skills 路径对照表</strong>：直接给出项目路径与全局路径，省去翻各助手文档</li>
+<li><strong>跨助手通用</strong>：一份清单覆盖主流编码助手</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>技能清单对比：</p>
+<ul>
+<li><strong>跨助手宽覆盖</strong>：awesome-agent-skills，官方 + 社区、按提供方与语言分节</li>
+<li><strong>聚焦 Claude 且随仓带技能文件</strong>：<a href="/blog/awesome-claude-skills/">awesome-claude-skills</a></li>
+<li><strong>OpenClaw 生态策展</strong>：<a href="/blog/clawskills-sh/">clawskills-sh</a>、<a href="/blog/clawhub-ai/">clawhub-ai</a></li>
+</ul>
+<p>如果你用多款编码助手、想横向挑技能，这份清单的覆盖面与路径对照最实用。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="基本使用">基本使用</h3>
+<p>打开 README 的目录，按提供方或语言找到目标技能并点进对应仓库，再照「Skills Paths」表把技能放进所用助手的 skills 目录：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Claude Code → .claude/skills/</span></span>
+<span class="line"><span>Codex       → .agents/skills/</span></span></code></pre>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先按官方提供方筛</strong>：官方技能维护更稳定，优先评估</li>
+<li><strong>核对助手目录</strong>：不同助手路径不同，装错目录不会生效</li>
+<li><strong>只装需要的</strong>：技能过多会挤占上下文，按需启用</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>与 Skills&#x26;MCP 分类下的 <code>agent-skills</code>（Vercel 官方 vercel-labs/agent-skills）不是同一个项目，本项是跨助手清单</li>
+<li>无独立官网，以 GitHub 仓库为准</li>
+<li>社区技能质量参差，安装前留意来源与权限</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>awesome-agent-skills 用人工精选和路径对照表，把分散的 Agent Skills 生态收成一份可直接照做的索引。对同时使用多款编码助手的开发者，它省掉的是最琐碎的「去哪找、往哪装」两步。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 2 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> <script type="module">const s=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),i=document.getElementById("search-panel");let l=!1,c=!1;function u(){const e=i?.querySelector(".pagefind-ui__search-input");e&&setTimeout(()=>e.focus(),0)}async function o(){if(!(l||c||!i)){c=!0;try{await Promise.all([new Promise((t,a)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>t(),n.onerror=()=>a(new Error("css")),document.head.appendChild(n)}),new Promise((t,a)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>t(),n.onerror=()=>a(new Error("js")),document.body.appendChild(n)})]);const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索文章…",search:"搜索",zero_results:"未找到「[QUERY]」相关文章",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0,s?.classList.contains("open")&&u()}catch{i.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{c=!1}}}function d(e){!s||!r||!i||(s.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),i.hidden=!e,e&&(o(),u()))}if(s&&r&&i){r.addEventListener("click",t=>{t.stopPropagation(),d(!s.classList.contains("open"))}),document.addEventListener("click",t=>{s.classList.contains("open")&&!s.contains(t.target)&&d(!1)}),document.addEventListener("keydown",t=>{t.key==="Escape"&&s.classList.contains("open")&&d(!1)}),r.addEventListener("pointerenter",()=>void o(),{once:!0}),r.addEventListener("focusin",()=>void o(),{once:!0});const e=()=>{const t=window.requestIdleCallback;typeof t=="function"?t(()=>void o(),{timeout:2500}):setTimeout(()=>void o(),1500)};document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}</script> </body> </html> 
