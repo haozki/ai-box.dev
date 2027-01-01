@@ -123,8 +123,9 @@ function formatDate(date: Date) {
   
   .post-card {
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-xl);
+    border: var(--card-stroke-width) solid var(--card-stroke-color);
+    border-radius: var(--card-stroke-radius);
+    box-shadow: var(--card-stroke-shadow);
     padding: 2rem;
     transition: all 0.3s ease;
     display: flex;
@@ -136,8 +137,8 @@ function formatDate(date: Date) {
   
   .post-card:hover {
     transform: translateY(var(--post-card-hover-y));
-    box-shadow: var(--shadow-lg);
-    border-color: var(--primary-light);
+    box-shadow: var(--post-hover-shadow);
+    border-color: var(--card-stroke-hover-color);
   }
   
   .post-card:hover .post-arrow {

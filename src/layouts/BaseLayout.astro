@@ -58,6 +58,20 @@ const { title } = Astro.props;
       --border: #E5E7EB;
       --border-light: #F3F4F6;
 
+      /* 主题切换器按钮配色：每套主题各自覆盖，底色随主题色系变化 */
+      --switcher-bg: #dcfce7;
+      --switcher-color: #16a34a;
+      --switcher-hover-bg: #16a34a;
+      --switcher-hover-color: #ffffff;
+
+      /* 内页卡片描边：默认与现有外观一致，绿野仙踪覆盖为首页粗黑边框语言 */
+      --card-stroke-width: 1px;
+      --card-stroke-color: var(--border);
+      --card-stroke-radius: var(--radius-xl);
+      --card-stroke-shadow: none;
+      --card-stroke-hover-color: var(--primary-light);
+      --post-hover-shadow: var(--shadow-lg);
+
       --gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));
       --gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));
 
@@ -146,6 +160,11 @@ const { title } = Astro.props;
        删除此块 + ThemeSwitcher 中对应选项即可彻底移除该风格
        ============================================================ */
     [data-theme="nebula"] {
+      --switcher-bg: #ede9fe;
+      --switcher-color: #7c3aed;
+      --switcher-hover-bg: #7c3aed;
+      --switcher-hover-color: #ffffff;
+
       /* 星云紫风格：西文 Nunito（柔和圆角人文无衬线）+ 中文 Noto Sans SC（思源黑体，同源字重对齐）；西文在前，浏览器按字符取用 */
       --font-heading: 'Nunito', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
       --font-body: 'Nunito', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
@@ -187,6 +206,104 @@ const { title } = Astro.props;
       --tag-hover-color: var(--primary);
       --tag-hover-border: var(--border);
 
+      --blog-title-size: clamp(2rem, 4vw, 3rem);
+      --blog-sub-size: 1.1rem;
+      --post-card-hover-y: -2px;
+      --post-title-size: 1.3rem;
+      --post-title-size-mobile: 1.15rem;
+      --post-desc-size: 1rem;
+      --post-desc-size-mobile: 0.95rem;
+
+      --article-pad: 2.25rem;
+      --article-pad-mobile: 1.25rem;
+      --article-title-size: clamp(1.5rem, 2.8vw, 2.15rem);
+      --article-title-size-mobile: 1.5rem;
+      --article-title-lh: 1.3;
+      --article-body-size: 1rem;
+      --article-body-lh: 1.75;
+      --article-h2-size: 1.35rem;
+      --article-h2-size-mobile: 1.2rem;
+      --article-h2-mt: 2.25rem;
+      --article-h3-size: 1.15rem;
+      --article-h3-size-mobile: 1.05rem;
+      --article-h3-mt: 1.75rem;
+      --article-icon-display: flex;
+    }
+
+    /* ============================================================
+       第三风格「绿野仙踪 Emerald」：首页绿色粗边框语言延伸到文章页与列表页
+       配色取默认首页语言，字体与字号/间距沿用第二风格（星云紫）
+       删除此块 + ThemeSwitcher 中对应选项即可彻底移除该风格
+       ============================================================ */
+    [data-theme="emerald"] {
+      --switcher-bg: #dcfce7;
+      --switcher-color: #15803d;
+      --switcher-hover-bg: #16a34a;
+      --switcher-hover-color: #ffffff;
+
+      /* 字体与字号/间距：沿用第二风格（星云紫） */
+      --font-heading: 'Nunito', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      --font-body: 'Nunito', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+      /* 全局配色：绿色系，替换默认的紫青强调色与浅紫背景 */
+      --primary: #16a34a;
+      --primary-light: #4ade80;
+      --secondary: #059669;
+      --secondary-light: #34d399;
+      --accent: #F43F5E;
+      --bg: #f8fafc;
+      --bg-secondary: #dcfce7;
+      --text: #1e293b;
+      --gradient-primary: linear-gradient(135deg, #16a34a, #059669);
+      --gradient-text: linear-gradient(135deg, #15803d, #22c55e);
+
+      /* 内页卡片：套用首页 2px 深色粗边框语言 */
+      --card-stroke-width: 2px;
+      --card-stroke-color: #1e293b;
+      --card-stroke-radius: 16px;
+      --card-stroke-shadow: 4px 4px 0 #1e293b;
+      --card-stroke-hover-color: #1e293b;
+      --post-hover-shadow: 6px 6px 0 #1e293b;
+
+      /* 首页语言（与默认绿色调一致，字号用第二风格收敛值） */
+      --home-bg: #f8fafc;
+      --hero-dark: #1e293b;
+      --hero-accent: #22c55e;
+      --hero-size: clamp(2.25rem, 4.5vw, 3rem);
+      --hero-weight: 800;
+      --hero-letter-spacing: -0.02em;
+      --hero-sub-color: #64748b;
+      --hero-sub-size: 1.05rem;
+
+      --card-bg: #ffffff;
+      --card-border-width: 2px;
+      --card-border-color: #1e293b;
+      --card-hover-border-color: #1e293b;
+      --card-radius: 16px;
+      --card-shadow-hover: 4px 4px 0 #1e293b;
+      --card-hover-y: -2px;
+      --icon-radius: 12px;
+      --card-title-color: #0f172a;
+      --card-title-hover: #16a34a;
+      --card-title-size: 1.05rem;
+      --card-title-size-mobile: 0.95rem;
+      --card-desc-color: #64748b;
+      --card-desc-size: 0.85rem;
+      --card-desc-size-mobile: 0.8rem;
+
+      --tag-home-bg: #dcfce7;
+      --tag-home-color: #16a34a;
+      --tag-home-radius: 9999px;
+      --tag-home-size: 0.75rem;
+      --tag-home-size-mobile: 0.7rem;
+      --tag-home-pad-y: 0.35rem;
+      --tag-home-pad-x: 0.9rem;
+      --tag-hover-bg: #16a34a;
+      --tag-hover-color: #ffffff;
+      --tag-hover-border: #16a34a;
+
+      /* 列表页 / 文章页字号与间距：沿用第二风格（星云紫） */
       --blog-title-size: clamp(2rem, 4vw, 3rem);
       --blog-sub-size: 1.1rem;
       --post-card-hover-y: -2px;

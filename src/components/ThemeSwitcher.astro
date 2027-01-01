@@ -4,6 +4,7 @@
 const themes = [
   { id: 'aurora', name: '极光', label: 'Aurora', swatch: 'linear-gradient(135deg, #1e293b 0%, #22c55e 100%)' },
   { id: 'nebula', name: '星云紫', label: 'Nebula', swatch: 'linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)' },
+  { id: 'emerald', name: '绿野仙踪', label: 'Emerald', swatch: 'linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)' },
 ];
 ---
 
@@ -129,8 +130,8 @@ const themes = [
     height: 34px;
     border: 1px solid var(--border);
     border-radius: 9999px;
-    background: var(--bg-secondary);
-    color: var(--primary);
+    background: var(--switcher-bg);
+    color: var(--switcher-color);
     cursor: pointer;
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   }
@@ -138,9 +139,9 @@ const themes = [
   .theme-trigger:hover,
   .theme-picker:hover .theme-trigger,
   .theme-picker.open .theme-trigger {
-    background: var(--primary);
-    border-color: var(--primary);
-    color: #fff;
+    background: var(--switcher-hover-bg);
+    border-color: var(--switcher-hover-bg);
+    color: var(--switcher-hover-color);
   }
 
   .theme-icon {

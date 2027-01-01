@@ -83,8 +83,9 @@ const formattedDate = post.data.pubDate.toLocaleDateString('zh-CN', {
   
   .article {
     background: var(--surface);
-    border-radius: var(--radius-xl);
-    border: 1px solid var(--border);
+    border-radius: var(--card-stroke-radius);
+    border: var(--card-stroke-width) solid var(--card-stroke-color);
+    box-shadow: var(--card-stroke-shadow);
     overflow: hidden;
   }
   
