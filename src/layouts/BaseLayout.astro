@@ -1005,25 +1005,33 @@ const { title } = Astro.props;
     let ready = false;
     let loading = false;
 
+    function focusSearchInput() {
+      const input = panel?.querySelector<HTMLInputElement>('.pagefind-ui__search-input');
+      if (input) setTimeout(() => input.focus(), 0);
+    }
+
     async function ensurePagefind() {
       if (ready || loading || !panel) return;
       loading = true;
       try {
-        await new Promise<void>((resolve, reject) => {
-          const css = document.createElement('link');
-          css.rel = 'stylesheet';
-          css.href = '/pagefind/pagefind-ui.css';
-          css.onload = () => resolve();
-          css.onerror = () => reject(new Error('css'));
-          document.head.appendChild(css);
-        });
-        await new Promise<void>((resolve, reject) => {
-          const js = document.createElement('script');
-          js.src = '/pagefind/pagefind-ui.js';
-          js.onload = () => resolve();
-          js.onerror = () => reject(new Error('js'));
-          document.body.appendChild(js);
-        });
+        // CSS 与 JS 并行加载，不再串行等两次 onload
+        await Promise.all([
+          new Promise<void>((resolve, reject) => {
+            const css = document.createElement('link');
+            css.rel = 'stylesheet';
+            css.href = '/pagefind/pagefind-ui.css';
+            css.onload = () => resolve();
+            css.onerror = () => reject(new Error('css'));
+            document.head.appendChild(css);
+          }),
+          new Promise<void>((resolve, reject) => {
+            const js = document.createElement('script');
+            js.src = '/pagefind/pagefind-ui.js';
+            js.onload = () => resolve();
+            js.onerror = () => reject(new Error('js'));
+            document.body.appendChild(js);
+          }),
+        ]);
         const PagefindUI = (window as unknown as { PagefindUI: new (opts: Record<string, unknown>) => unknown }).PagefindUI;
         new PagefindUI({
           element: '#search-panel',
@@ -1040,6 +1048,8 @@ const { title } = Astro.props;
           },
         });
         ready = true;
+        // 若用户已先点开面板，初始化完成后补一次聚焦
+        if (picker?.classList.contains('open')) focusSearchInput();
       } catch {
         panel.innerHTML =
           '<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>';
@@ -1053,7 +1063,10 @@ const { title } = Astro.props;
       picker.classList.toggle('open', open);
       trigger.setAttribute('aria-expanded', String(open));
       panel.hidden = !open;
-      if (open) ensurePagefind();
+      if (open) {
+        ensurePagefind();
+        focusSearchInput();
+      }
     }
 
     if (picker && trigger && panel) {
@@ -1067,6 +1080,19 @@ const { title } = Astro.props;
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && picker.classList.contains('open')) setSearch(false);
       });
+
+      // 预热 1：悬停 / 聚焦搜索按钮时提前加载
+      trigger.addEventListener('pointerenter', () => void ensurePagefind(), { once: true });
+      trigger.addEventListener('focusin', () => void ensurePagefind(), { once: true });
+
+      // 预热 2：页面加载完成后的空闲时间自动预加载并初始化
+      const warm = () => {
+        const idle = (window as unknown as { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => void }).requestIdleCallback;
+        if (typeof idle === 'function') idle(() => void ensurePagefind(), { timeout: 2500 });
+        else setTimeout(() => void ensurePagefind(), 1500);
+      };
+      if (document.readyState === 'complete') warm();
+      else window.addEventListener('load', warm, { once: true });
     }
   </script>
 </body>
