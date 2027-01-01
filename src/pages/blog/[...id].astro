@@ -26,7 +26,7 @@ const formattedDate = post.data.pubDate.toLocaleDateString('zh-CN', {
 <BaseLayout title={`${post.data.title} - AIBOX`}>
   <main class="blog-post">
     <div class="container">
-      <article class="article">
+      <article class="article" data-pagefind-body>
         <header class="article-header">
           {post.data.icon && (
             <img class="article-icon" src={post.data.icon} alt={`${post.data.name} 图标`} width="56" height="56" />
