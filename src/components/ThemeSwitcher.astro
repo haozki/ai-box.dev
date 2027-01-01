@@ -1,95 +1,244 @@
 ---
 // 风格清单：新增/删除风格只需增删这里的条目，并在 BaseLayout.astro 中增删对应的 [data-theme] token 块
+// swatch 用于下拉列表中的配色预览
 const themes = [
-  { id: 'nebula', name: '星云紫', label: 'Nebula' },
-  { id: 'aurora', name: '极光', label: 'Aurora' },
+  { id: 'nebula', name: '星云紫', label: 'Nebula', swatch: 'linear-gradient(135deg, #1e293b 0%, #22c55e 100%)' },
+  { id: 'aurora', name: '极光', label: 'Aurora', swatch: 'linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)' },
 ];
 ---
 
-<button
-  id="theme-switcher"
-  class="theme-switcher"
-  type="button"
-  title="切换网站风格"
-  aria-label="切换网站风格"
->
-  <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-    <circle cx="12" cy="12" r="4" />
-    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-  </svg>
-  <span class="theme-current">星云紫</span>
-</button>
+<div class="theme-picker" id="theme-picker">
+  <button
+    id="theme-switcher"
+    class="theme-trigger"
+    type="button"
+    title="切换网站风格"
+    aria-label="切换网站风格"
+    aria-haspopup="menu"
+    aria-expanded="false"
+  >
+    <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+      <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+      <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+      <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+      <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+    </svg>
+  </button>
+  <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div>
+</div>
 
 <script is:inline define:vars={{ themes }}>
   (function () {
+    var picker = document.getElementById('theme-picker');
     var btn = document.getElementById('theme-switcher');
-    if (!btn) return;
-    var currentEl = btn.querySelector('.theme-current');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
     var list = themes;
     var root = document.documentElement;
 
-    function activeIndex() {
+    function activeId() {
       var t = root.getAttribute('data-theme') || list[0].id;
-      var i = list.findIndex(function (x) { return x.id === t; });
-      return i >= 0 ? i : 0;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
     }
 
-    function syncLabel() {
-      var item = list[activeIndex()];
-      if (currentEl) currentEl.textContent = item.name;
-      btn.title = '当前风格：' + item.name + '（' + item.label + '），点击切换';
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme', id); } catch (e) {}
+      render();
+      close();
     }
 
-    syncLabel();
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
 
     btn.addEventListener('click', function () {
-      var next = list[(activeIndex() + 1) % list.length];
-      root.setAttribute('data-theme', next.id);
-      try { localStorage.setItem('aibox-theme', next.id); } catch (e) {}
-      syncLabel();
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
     });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
   })();
 </script>
 
-<style>
-  .theme-switcher {
+<style is:global>
+  /* 菜单项由 JS 动态生成，需 is:global 才能命中（Astro scoped CSS 不加到动态 DOM） */
+  .theme-picker {
+    position: relative;
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    margin-left: 0.35rem;
-    padding: 0.4rem 0.75rem;
+    margin-left: 0.25rem;
+  }
+
+  .theme-trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
     border: 1px solid var(--border);
     border-radius: 9999px;
     background: var(--bg-secondary);
     color: var(--primary);
-    font-family: var(--font-body);
-    font-size: 0.82rem;
-    font-weight: 600;
     cursor: pointer;
-    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   }
 
-  .theme-switcher:hover {
+  .theme-trigger:hover,
+  .theme-picker:hover .theme-trigger,
+  .theme-picker.open .theme-trigger {
     background: var(--primary);
     border-color: var(--primary);
     color: #fff;
-    transform: translateY(-1px);
   }
 
   .theme-icon {
-    width: 15px;
-    height: 15px;
+    width: 17px;
+    height: 17px;
     flex-shrink: 0;
   }
 
-  .theme-current {
+  .theme-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    min-width: 152px;
+    padding: 0.35rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    z-index: 40;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    pointer-events: none;
+    transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+  }
+
+  /* 透明桥接区：鼠标越过按钮与菜单之间的间隙时保持 hover 不中断 */
+  .theme-menu::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 0;
+    right: 0;
+    height: 12px;
+  }
+
+  /* hover / 键盘聚焦 / 触屏点击均可展开 */
+  .theme-picker:hover .theme-menu,
+  .theme-picker:focus-within .theme-menu,
+  .theme-picker.open .theme-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .theme-option {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    border: none;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s ease;
+  }
+
+  .theme-option:hover {
+    background: var(--bg-secondary);
+  }
+
+  .theme-option.is-active {
+    background: var(--bg-secondary);
+    color: var(--primary);
+  }
+
+  .theme-swatch {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+    flex-shrink: 0;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+  }
+
+  .theme-option-name {
+    flex: 1;
     white-space: nowrap;
   }
 
-  @media (max-width: 768px) {
-    .theme-switcher {
-      padding: 0.38rem 0.6rem;
-      font-size: 0.78rem;
-    }
+  .theme-check {
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1;
+    flex-shrink: 0;
+    opacity: 0;
+  }
+
+  .theme-option.is-active .theme-check {
+    opacity: 1;
   }
 </style>
