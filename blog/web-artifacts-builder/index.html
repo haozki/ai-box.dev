@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Web Artifacts Builder：用现代前端栈构建复杂 HTML Artifacts - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Web Artifacts Builder：用现代前端栈构建复杂 HTML Artifacts</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>前端</span><span class="tag" data-astro-cid-qohuf6np>Web</span><span class="tag" data-astro-cid-qohuf6np>Anthropic</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>一段回答配个静态页面容易，但要做带状态管理、路由和几十个组件的可交互网页应用，单文件手写 HTML 很快失控。Web Artifacts Builder 让 AI 用完整的现代前端栈开发，再自动打包成一个自包含 HTML 文件，既能跑在 claude.ai 的 artifacts 里，也能本地直接打开。</p>
+<h2 id="什么是-web-artifacts-builder">什么是 Web Artifacts Builder？</h2>
+<p>Web Artifacts Builder 是 Anthropic 官方技能（<code>anthropics/skills</code>，仓库约 152K Star，skills.sh 安装量约 6.7 万）。它使用现代前端技术——React 18、TypeScript、Vite、Tailwind CSS 与 shadcn/ui——创建复杂的多组件 HTML artifacts，支持状态管理、路由与 40+ shadcn/ui 组件，最终自动打包为单个自包含 HTML 文件，可在 claude.ai 中运行，并刻意避免「AI slop」设计模式。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>完整现代栈</strong>：React 18 + TS + Vite + Tailwind + shadcn/ui，能力对齐真实前端项目</li>
+<li><strong>多组件与路由</strong>：支持状态管理、路由与 40+ 组件，能做真正的应用</li>
+<li><strong>单文件交付</strong>：自动打包成一个自包含 HTML，便于分享与离线打开</li>
+<li><strong>官方维护</strong>：通过安全审计，强调避开通用 AI 模板感</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>「AI 产出网页」的三个层次：</p>
+<ul>
+<li><strong>单页解释型</strong>：<a href="/blog/answer-me-with-html/">answer-me-with-html</a>，省 token、快速把一次回答渲染成图文页</li>
+<li><strong>多组件应用型</strong>：Web Artifacts Builder，做带交互的完整前端应用</li>
+<li><strong>成套教程图型</strong>：<a href="/blog/screenshot-infographic-skill/">screenshot-infographic-skill</a>，产出社媒竖版图片</li>
+</ul>
+<p>讲解原理用 answer-me-with-html，做可交互小工具/看板用 Web Artifacts Builder。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> https://github.com/anthropics/skills</span><span style="color:#79B8FF"> --skill</span><span style="color:#9ECBFF"> web-artifacts-builder</span></span></code></pre>
+<h3 id="构建一个交互应用">构建一个交互应用</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>用 web-artifacts-builder 做一个「个人读书清单」应用，</span></span>
+<span class="line"><span>支持添加/筛选/标签统计，用 shadcn/ui 组件并打包成单文件 HTML</span></span></code></pre>
+<p>Agent 会搭建 Vite + React + TS 项目、组织组件与状态，最后输出自包含 HTML。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>说明交互需求</strong>：列清状态、筛选与数据流，比只描述外观更能发挥多组件能力</li>
+<li><strong>单文件便于分享</strong>：产物适合直接发给别人双击打开或贴进 artifacts 预览</li>
+<li><strong>配合设计技能</strong>：先用 <a href="/blog/frontend-design/">frontend-design</a> 定视觉风格，再用本技能实现交互</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>打包后的单文件可能较大，超复杂应用考虑拆分为标准前端工程</li>
+<li>依赖构建工具链（Node.js / Vite），需宿主具备执行环境</li>
+<li>生成的应用逻辑仍要人工测试边界情况</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Web Artifacts Builder 把「AI 写交互网页」提升到完整前端工程水准，再收束成一个自包含 HTML 交付。需要做可运行的小应用、数据看板或交互演示时，它是官方最趁手的构建技能。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

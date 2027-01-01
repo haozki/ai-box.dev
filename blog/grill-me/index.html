@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Grill Me：写代码前反复盘问方案直到想清楚 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Grill Me：写代码前反复盘问方案直到想清楚</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>方案设计</span><span class="tag" data-astro-cid-qohuf6np>提问</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>很多返工不是代码写得差，而是动手前没把方案想明白：边界条件没定、数据流向含糊、技术选型凭感觉。Grill Me 反其道而行之——在你写代码之前，让 AI 像一位较真的架构师一样反复追问，一次只问一题，直到方案真正清晰。</p>
+<h2 id="什么是-grill-me">什么是 Grill Me？</h2>
+<p>Grill Me 是 Matt Pocock 开源的技能（原仓库 <code>mattpocock/skills</code> 约 241K Star，官网 aihero.dev/skills-grill-me，skills.sh 安装量约 100 万）。它的核心规则极为克制：沿决策树逐分支推进，一次只问一个问题，每题附推荐答案与理由；凡是能通过读代码库、文档、日志查清的事实，由 Agent 自行核实，只把真正需要人拍板的决策留给用户。原版 <code>SKILL.md</code> 正文仅五条规则、不含任何代码。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>一次一题</strong>：不给一堆问题轰炸，沿决策树逐分支聚焦</li>
+<li><strong>带推荐答案</strong>：每题给出建议与理由，降低决策负担</li>
+<li><strong>自行核实事实</strong>：能从代码与文档查到的不问用户，省时且不打扰</li>
+<li><strong>极简规则</strong>：五条规则即全部，轻量、不占上下文</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>「动手前想清楚」有几类做法：</p>
+<ul>
+<li><strong>盘问决策型</strong>：Grill Me，用提问把方案中的模糊点逐个逼出来</li>
+<li><strong>流程规约型</strong>：<a href="/blog/superpower/">superpower</a>（superpowers），用头脑风暴、写计划、TDD 覆盖全流程</li>
+<li><strong>文件规划型</strong>：<a href="/blog/planning-with-files/">planning-with-files</a>，用三个文件持久化计划防目标漂移</li>
+</ul>
+<p>只想把某个方案问透，Grill Me 最轻最直接；要管住整个开发周期，则配合 superpowers 或 planning-with-files。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> https://github.com/mattpocock/skills</span><span style="color:#79B8FF"> --skill</span><span style="color:#9ECBFF"> grill-me</span></span></code></pre>
+<h3 id="开始一轮盘问">开始一轮盘问</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>我打算给这个服务加一层缓存来降低数据库压力，用 grill-me 盘问我的方案</span></span></code></pre>
+<p>Agent 会先自己读代码确认现有查询与瓶颈，再就缓存位置、失效策略、一致性要求等逐题发问，直到方案可落地。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>用于动手前的方案阶段</strong>：重构范围、技术选型、架构调整 prior 到写代码前用，收益最大</li>
+<li><strong>信任它的核实能力</strong>：把「先自己查清楚」交给它，别替它把能查的事实也回答一遍</li>
+<li><strong>与计划文件配合</strong>：盘问达成共识后，把结论落到 <a href="/blog/planning-with-files/">planning-with-files</a> 的任务文件里，防止会话中断丢失</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>社区存在多个衍生改版（如可调强度版），star 与安装量均远低于原版，建议认准 mattpocock 原版</li>
+<li>盘问会多花几轮对话，简单明确的改动无需启动</li>
+<li>推荐答案只是建议，最终取舍仍需结合业务实际</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Grill Me 用「一次一题 + 自行核实事实」的盘问机制，把方案里的含糊之处在写代码前逐个逼清。它是抑制「边写边改、反复返工」的一剂轻量良药。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

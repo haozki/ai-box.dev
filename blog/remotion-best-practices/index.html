@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Remotion Best Practices：让 AI 按官方规范写 Remotion 视频代码 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Remotion Best Practices：让 AI 按官方规范写 Remotion 视频代码</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>视频创作</span><span class="tag" data-astro-cid-qohuf6np>Remotion</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>Remotion 让开发者用 React 写视频，但动画时序、帧率、资源预加载都有讲究，AI 直接上手常写出渲染卡顿或导出失败的代码。Remotion 官方把这些经验整理成 Agent Skills，让编码助手按官方最佳实践写视频组件。</p>
+<h2 id="什么是-remotion-best-practices">什么是 Remotion Best Practices？</h2>
+<p>Remotion Best Practices 是 Remotion 官方发布的技能集（仓库 <code>remotion-dev/skills</code>，约 3.7K Star，skills.sh 主技能安装量约 38 万）。它包含 4 个子技能：<code>remotion-best-practices</code>、<code>mediabunny</code>、<code>remotion</code> 与 <code>3d</code>，覆盖基于 React 的视频框架 Remotion 的编码规范与技巧，包括动画时序、资源处理、3D 场景与媒体编码等。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>官方维护</strong>：由 Remotion 团队出品，与框架能力同步</li>
+<li><strong>覆盖多场景</strong>：除主规范外还含媒体处理与 3D 子技能</li>
+<li><strong>安装量高</strong>：主技能约 38 万安装，社区验证充分</li>
+<li><strong>减少踩坑</strong>：针对常见性能与兼容性问题给出规范写法</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>创作类技能各管一段：</p>
+<ul>
+<li><strong>代码化视频型</strong>：Remotion Best Practices，面向用 React 程序化生成视频的开发者</li>
+<li><strong>配图/信息图型</strong>：<a href="/blog/handraw-style/">handraw-style</a>、<a href="/blog/screenshot-infographic-skill/">screenshot-infographic-skill</a>，产出静态图或教程图</li>
+<li><strong>网页成品型</strong>：<a href="/blog/web-artifacts-builder/">web-artifacts-builder</a>，产出交互网页而非视频</li>
+</ul>
+<p>要批量、可复现地用代码生成视频（如数据可视化短片、自动配图视频），Remotion + 本技能是对口方案。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> remotion-dev/skills</span></span></code></pre>
+<h3 id="写一个-remotion-组件">写一个 Remotion 组件</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>用 remotion-best-practices 写一个 5 秒的片头动画组件，</span></span>
+<span class="line"><span>要求使用 spring 动画并做好字体与图片的预加载</span></span></code></pre>
+<p>Agent 会按官方规范使用 <code>useCurrentFrame</code>、<code>interpolate</code>/<code>spring</code>、<code>staticFile</code> 与 <code>delayRender</code> 等 API，避免常见的逐帧重渲染与资源未就绪问题。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>点名子技能</strong>：做 3D 或媒体编码时分别调用 <code>3d</code>、<code>mediabunny</code> 子技能更精准</li>
+<li><strong>先跑通小样</strong>：用短时长、低分辨率快速验证动画时序，再调参数出成片</li>
+<li><strong>配合渲染环境</strong>：Remotion 渲染依赖 Chromium 与 FFmpeg，提前确认本机环境齐备</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>认准官方仓库 <code>remotion-dev/skills</code>，社区存在低星衍生版本</li>
+<li>视频渲染较吃 CPU/内存，复杂 3D 场景耗时明显</li>
+<li>技能给的是编码规范，素材版权与成片画质仍需人工把关</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Remotion Best Practices 把 Remotion 官方的视频编码经验注入 AI 助手，让「用 React 写视频」更少踩性能与兼容性的坑。对已经用 Remotion 做自动化视频的开发者，这是提升代码质量的实用技能。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

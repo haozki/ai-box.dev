@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Skill Vetter：安装 Agent Skill 前先做一次安全审计 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Skill Vetter：安装 Agent Skill 前先做一次安全审计</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>安全</span><span class="tag" data-astro-cid-qohuf6np>审计</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>Agent Skill 本质是一段会被模型读取、还可能被执行的指令与脚本。装进 Agent 就等于给了它读写本机、调用命令的权限，来源不明的技能可能夹带 prompt injection 或恶意代码。Skill Vetter 就是一道安装前的安检门：先审源码，再决定装不装。</p>
+<h2 id="什么是-skill-vetter">什么是 Skill Vetter？</h2>
+<p>Skill Vetter 是 app-incubator-xyz 开源的安全审计技能（约 38 Star，skills.sh 安装量约 944）。它在把任何技能安装到 Claude Code、OpenClaw 或其他 AI Agent 之前运行，检测恶意代码、漏洞与可疑模式，重点覆盖 prompt injection、凭据泄露、远程代码执行等风险，提供单个 <code>skill-vetter</code> 技能。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>安装前把关</strong>：在技能进入 Agent 环境之前拦截风险，防患于未然</li>
+<li><strong>覆盖典型攻击面</strong>：prompt injection、凭据外泄、RCE 等重点模式</li>
+<li><strong>面向多宿主</strong>：适用于 Claude Code、OpenClaw 等主流 Agent</li>
+<li><strong>轻量单技能</strong>：一次只做审计这件事，职责清晰</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>技能生态的安全与质量工具链：</p>
+<ul>
+<li><strong>安全审计型</strong>：Skill Vetter，查恶意代码与注入风险</li>
+<li><strong>质量优化型</strong>：<a href="/blog/darwin-skill/">darwin-skill</a>、<a href="/blog/skill-creator/">skill-creator</a>，管的是好不好用而非安不安全</li>
+<li><strong>发现入口</strong>：<a href="/blog/find-skills/">find-skills</a>，负责搜罗技能</li>
+</ul>
+<p>从 <a href="/blog/find-skills/">find-skills</a> 搜到技能后，先过一遍 Skill Vetter 再 <code>npx skills add</code>，是较稳妥的引入流程。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装审计工具">安装审计工具</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> app-incubator-xyz/skill-vetter</span></span></code></pre>
+<h3 id="审计一个待装技能">审计一个待装技能</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>用 skill-vetter 审计 ./candidate-skill 目录，</span></span>
+<span class="line"><span>检查是否有 prompt injection、读取环境变量或可疑网络请求</span></span></code></pre>
+<p>工具会给出风险清单与说明，你再据此决定是否安装。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>装新技能前常态化审计</strong>：尤其是来自陌生作者、带脚本或要读凭据的技能</li>
+<li><strong>重点看网络与执行</strong>：留意是否向外部地址发送数据、是否执行未说明的命令</li>
+<li><strong>结合人工阅读</strong>：自动审计是辅助，<code>SKILL.md</code> 与随附脚本仍建议自己扫一眼</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>项目较新、star 与安装量不大，检测结果应作为参考而非唯一依据</li>
+<li>静态审计难以覆盖所有混淆或运行时行为，高敏环境建议在隔离目录试用</li>
+<li>审计本身不会自动阻止安装，需你根据报告自行判断</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Skill Vetter 为「随手装技能」补上了一道安全闸门。随着 Agent Skills 生态扩张、技能权限越来越大，把安装前审计变成习惯，能有效降低 prompt injection 与凭据泄露等风险。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

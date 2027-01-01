@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Claude-to-IM Skill：在 Telegram、Discord、飞书里远程指挥编码 Agent - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Claude-to-IM Skill：在 Telegram、Discord、飞书里远程指挥编码 Agent</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>IM</span><span class="tag" data-astro-cid-qohuf6np>桥接</span><span class="tag" data-astro-cid-qohuf6np>远程控制</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>编码 Agent 再强，也得守在电脑前盯着终端。Claude-to-IM Skill 把 Claude Code、Codex 接到即时通讯工具上，让你在手机上打开 Telegram、Discord 或飞书，就能像给同事发消息一样下达任务、查看进度，把「随时随地带个编程助手」变成现实。</p>
+<h2 id="什么是-claude-to-im-skill">什么是 Claude-to-IM Skill？</h2>
+<p>Claude-to-IM Skill 是 op7418（郭浩）开源的技能（约 2.7K Star，skills.sh 安装量约 6.6K，技能名 <code>claude-to-im</code>）。它在 IM 平台与本机编码 Agent 之间架起一座桥：消息进来自渠道转发给 Claude Code / Codex，Agent 执行结果再回传到聊天窗口。支持 Telegram、Discord 以及飞书 / Lark，适合移动端远程指挥。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>多 IM 渠道</strong>：Telegram、Discord、飞书 / Lark 均可接入</li>
+<li><strong>兼容主流 Agent</strong>：同时支持 Claude Code 与 Codex</li>
+<li><strong>移动端友好</strong>：通勤、外出时用手机即可派活与查看结果</li>
+<li><strong>安装轻量</strong>：以技能形态分发，按引导完成渠道配置即可用</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>「远程指挥 Agent」还有更重的桌面方案，例如 <a href="/blog/aionui/">AionUi</a> 把 20+ Agent CLI 收进统一工作台并支持微信/钉钉/飞书与定时调度。二者取向不同：</p>
+<ul>
+<li><strong>Claude-to-IM</strong>：轻量桥接，聚焦把已有 Claude Code / Codex 接到 IM</li>
+<li><strong>AionUi 等工作台</strong>：多 Agent 统一管理 + 远程 + cron 自动化的一体化壳</li>
+</ul>
+<p>只想给某个编码 Agent 加个手机入口，用 Claude-to-IM 更直接；要统一调度多个 CLI 并做定时自动化，则考虑 AionUi。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> op7418/claude-to-im-skill</span></span></code></pre>
+<h3 id="配置渠道并派发任务">配置渠道并派发任务</h3>
+<ol>
+<li>按技能文档在对应 IM 平台创建机器人，拿到 token / Webhook 等凭据</li>
+<li>将凭据填入技能配置，并确认本机 Claude Code / Codex 可正常运行</li>
+<li>在聊天窗口发一条消息测试，例如「看一下 home 目录里这个项目的测试为什么失败」</li>
+</ol>
+<p>Agent 在本机执行，结果回传到聊天窗口。注意电脑需保持开机并运行相应服务。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>给机器人设白名单</strong>：限定可对话的用户或群组，避免任何人都能触发本机编码操作</li>
+<li><strong>任务描述写清楚</strong>：移动端输入有限，尽量说明目标目录与期望动作，减少来回澄清</li>
+<li><strong>敏感操作留确认</strong>：涉及删除、提交、对外发布等动作，建议先在本地或明确确认后执行</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>桥接意味着「聊天消息可触发本机命令」，务必保管好机器人凭据并控制访问权限</li>
+<li>远程执行依赖本机在线，休眠或关机时任务无法进行</li>
+<li>IM 平台消息长度与格式有限制，长日志建议让 Agent 摘要后再回传</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Claude-to-IM Skill 用一座轻量桥梁把 Claude Code / Codex 接进常用 IM，让编码 Agent 不再被绑在电脑前。对经常移动办公、希望随手派活的开发者，这是成本很低的效率升级。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

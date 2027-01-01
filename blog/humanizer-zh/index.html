@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Humanizer-zh：去除中文文本里的 AI 味 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Humanizer-zh：去除中文文本里的 AI 味</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>写作</span><span class="tag" data-astro-cid-qohuf6np>汉化</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>AI 写的中文很好认：动不动「在当今快节奏的时代」「不仅……而且……」「让我们一起探索」，排比工整却少了人味。Humanizer-zh 把这些套路归纳成 24 种可识别的写作模式，让 Agent 逐条对照改写，把文字打磨得更自然。</p>
+<h2 id="什么是-humanizer-zh">什么是 Humanizer-zh？</h2>
+<p>Humanizer-zh 是郭浩（op7418）维护的 Humanizer 汉化版技能（约 10.7K Star），翻译自 <code>blader/humanizer</code>（约 24.8K Star，基于维基百科「Signs of AI writing」条目），并参考 <code>hardikpandya/stop-slop</code> 的实用工具部分。它识别并修复 24 种 AI 写作模式——涵盖内容模式、语言语法模式、风格模式与交流模式，并针对中文语境做了本地化适配。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>24 种模式清单</strong>：把「AI 味」拆成可逐项检查的具体特征</li>
+<li><strong>中文本地化</strong>：不是生硬直译英文规则，而是贴合中文写作习惯</li>
+<li><strong>改写可执行</strong>：让 Agent 按清单逐条修订，而非笼统地说「写得自然点」</li>
+<li><strong>轻量易用</strong>：一条命令安装，直接对段落或全文调用</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>文字润色与改写类技能有不同侧重：</p>
+<ul>
+<li><strong>去 AI 味型</strong>：Humanizer-zh，专注识别并消除套路化表达</li>
+<li><strong>公众号全流程型</strong>：<a href="/blog/baoyu-skills/">baoyu-skills</a>、<a href="/blog/wewrite/">wewrite</a> 覆盖写作到发布</li>
+<li><strong>风格/品味型</strong>：<a href="/blog/taste-skill/">taste-skill</a> 面向界面，不涉文字</li>
+</ul>
+<p>交稿前给文字做一轮「去 AI 味」体检，Humanizer-zh 是专门干这件事的；若要连同选题排版一起做，再接内容创作套件。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> https://github.com/op7418/Humanizer-zh.git</span></span></code></pre>
+<h3 id="润色一段文字">润色一段文字</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>用 humanizer-zh 检查并改写下面这段中文，去掉 AI 写作痕迹，保留原意：</span></span>
+<span class="line"><span>「在当今数字化时代，效率不仅至关重要，而且成为了核心竞争力……」</span></span></code></pre>
+<p>Agent 会指出命中的模式（如空洞开场、滥用排比、冗余总结）并给出更自然的版本。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>改完对照原意</strong>：去 AI 味时偶尔会顺手改动语气或细节，务必核对事实与措辞未被扭曲</li>
+<li><strong>按场景调力度</strong>：公文、技术文档本就偏正式，不必把所有规整句式都改掉</li>
+<li><strong>和人工收尾结合</strong>：机器去重套路后，自己再补一两句有真实体验的表达，效果最好</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>「像人写的」没有唯一标准，过度追求口语化可能损害专业文本的严谨性</li>
+<li>面向中文本地化，主要解决中文 AI 腔，英文文本建议用原版 humanizer</li>
+<li>改写由模型执行，长文建议分段处理以免遗漏</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Humanizer-zh 把「去 AI 味」变成一份可逐条执行的 24 项检查清单，尤其适合中文内容发布前做最后一遍润色。想让 AI 辅助写作又不留下明显机器痕迹，它是很实用的一层收尾工具。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 
