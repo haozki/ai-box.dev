@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cursor：基于 VS Code 的 AI 原生代码编辑器，Tab 补全 + Cmd+K 内联编辑 + Cmd+L 对话 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Cursor：基于 VS Code 的 AI 原生代码编辑器，Tab 补全 + Cmd+K 内联编辑 + Cmd+L 对话</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>编程</span><span class="tag" data-astro-cid-qohuf6np>编辑器</span><span class="tag" data-astro-cid-qohuf6np>IDE</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>如果说终端 Agent 让你用自然语言「派活」，那么 Cursor 走的是另一条路：把 AI 直接织进你敲代码的每一个动作里——补全自动出现、选中就能改、不懂就问，几乎不用离开编辑器。它基于 VS Code 深度改造，是 AI 原生编辑器里最有代表性的一款。</p>
+<h2 id="什么是-cursor">什么是 Cursor？</h2>
+<p>Cursor 是 Anysphere 推出的基于 VS Code 的 AI 原生代码编辑器（商业工具），核心交互是 <strong>Tab 补全、Cmd+K 内联编辑、Cmd+L 对话</strong>三种模式，覆盖从补全到多文件修改的大部分开发场景，支持在 Claude、GPT 等多个模型间切换，适合希望 AI 深度融入编码流程的开发者。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>三种交互全覆盖</strong>：Tab 接受补全、Cmd+K 内联改选中代码、Cmd+L 打开对话，随手感切换</li>
+<li><strong>Composer 模式</strong>：跨多个文件执行复杂编辑任务，不必逐个文件手动贴</li>
+<li><strong><code>@codebase</code> 上下文标签</strong>：让 AI 理解整个代码库再回答，减少「答非所问」</li>
+<li><strong>多模型切换</strong>：Claude、GPT 等按需选用，不同任务配不同模型</li>
+<li><strong>继承 VS Code 生态</strong>：快捷键、插件与配置习惯基本无缝迁移</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>AI 编程工具大致分三派：</p>
+<ul>
+<li><strong>AI 原生编辑器</strong>：如 Cursor、<a href="/blog/trae/">Trae</a>，在编辑器内深度集成 AI</li>
+<li><strong>IDE 插件</strong>：如 <a href="/blog/github-copilot/">GitHub Copilot</a>、<a href="/blog/codegeex/">CodeGeeX</a>、<a href="/blog/fitten-code/">Fitten Code</a>，给既有 IDE 加 AI</li>
+<li><strong>终端 / 自主 Agent</strong>：如 <a href="/blog/claude-code/">Claude Code</a>、<a href="/blog/codex/">Codex</a>，命令行里接任务自主执行</li>
+</ul>
+<p>Cursor 适合「手不离键盘、边写边用 AI」的开发者；若更想要端到端自主完成整段需求，可看 Trae 的 SOLO 或终端 Agent。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<p>从 <a href="https://cursor.com/download">cursor.com/download</a> 下载安装包（Windows / macOS / Linux），首次启动可导入 VS Code 配置与插件。</p>
+<h3 id="三种核心用法">三种核心用法</h3>
+<ol>
+<li><strong>Tab 补全</strong>：正常写代码，灰色ghost text 出现时按 <code>Tab</code> 接受</li>
+<li><strong>Cmd+K 内联编辑</strong>：选中一段代码，按 <code>Cmd/Ctrl+K</code>，输入「把这个函数改成异步并加错误处理」</li>
+<li><strong>Cmd+L 对话 / Composer</strong>：按 <code>Cmd/Ctrl+L</code> 打开侧边对话，输入 <code>@codebase</code> 带上全库上下文；跨文件大改用 Composer 模式描述目标</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>善用 <code>@</code> 引用</strong>：用 <code>@文件名</code>、<code>@codebase</code>、<code>@docs</code> 精确控制上下文范围，回答更准</li>
+<li><strong>小步接受改动</strong>：Composer 生成的多文件改动先逐条审阅再接受，避免一次性引入问题</li>
+<li><strong>按任务切模型</strong>：补全求快、复杂重构求稳，可分别配置不同模型</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>闭源商业软件，无公开 GitHub 仓库；提供免费版与 Pro 等付费订阅，高级模型与大量请求需订阅</li>
+<li>默认会索引项目代码以做 <code>@codebase</code> 检索，敏感项目可在设置中关闭索引或配置忽略规则</li>
+<li>与 VS Code 同源但并非完全兼容全部插件，个别插件可能需替代方案</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Cursor 把 AI 补全、内联修改与多文件 Composer 融进了熟悉的 VS Code 手感里，是「人机协同写代码」这条路线上的标杆。想让 AI 时刻陪在身旁又不离开编辑器，它是首选之一；想要更自动化的端到端执行，可以对比 <a href="/blog/trae/">Trae</a> 和终端 Agent。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 
