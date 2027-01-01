@@ -1,0 +1,95 @@
+---
+// 风格清单：新增/删除风格只需增删这里的条目，并在 BaseLayout.astro 中增删对应的 [data-theme] token 块
+const themes = [
+  { id: 'nebula', name: '星云紫', label: 'Nebula' },
+  { id: 'aurora', name: '极光', label: 'Aurora' },
+];
+---
+
+<button
+  id="theme-switcher"
+  class="theme-switcher"
+  type="button"
+  title="切换网站风格"
+  aria-label="切换网站风格"
+>
+  <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <circle cx="12" cy="12" r="4" />
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+  </svg>
+  <span class="theme-current">星云紫</span>
+</button>
+
+<script is:inline define:vars={{ themes }}>
+  (function () {
+    var btn = document.getElementById('theme-switcher');
+    if (!btn) return;
+    var currentEl = btn.querySelector('.theme-current');
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeIndex() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      var i = list.findIndex(function (x) { return x.id === t; });
+      return i >= 0 ? i : 0;
+    }
+
+    function syncLabel() {
+      var item = list[activeIndex()];
+      if (currentEl) currentEl.textContent = item.name;
+      btn.title = '当前风格：' + item.name + '（' + item.label + '），点击切换';
+    }
+
+    syncLabel();
+
+    btn.addEventListener('click', function () {
+      var next = list[(activeIndex() + 1) % list.length];
+      root.setAttribute('data-theme', next.id);
+      try { localStorage.setItem('aibox-theme', next.id); } catch (e) {}
+      syncLabel();
+    });
+  })();
+</script>
+
+<style>
+  .theme-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: 0.35rem;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    background: var(--bg-secondary);
+    color: var(--primary);
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .theme-switcher:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+    transform: translateY(-1px);
+  }
+
+  .theme-icon {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+  }
+
+  .theme-current {
+    white-space: nowrap;
+  }
+
+  @media (max-width: 768px) {
+    .theme-switcher {
+      padding: 0.38rem 0.6rem;
+      font-size: 0.78rem;
+    }
+  }
+</style>

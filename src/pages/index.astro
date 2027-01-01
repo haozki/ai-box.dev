@@ -81,23 +81,13 @@ const iconColors = [
     </div>
   </main>
   
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p>
-        <div class="footer-links">
-          <a href="https://github.com/haozki/ai-trends" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-      </div>
-    </div>
-  </footer>
 </BaseLayout>
 
 <style>
   .courses-section {
     padding: 4rem 0 6rem;
-    min-height: 100vh;
-    background: #f8fafc;
+    min-height: calc(100vh - 62px);
+    background: var(--home-bg);
   }
   
   .container {
@@ -114,25 +104,25 @@ const iconColors = [
   }
   
   .section-title {
-    font-size: clamp(2.5rem, 5vw, 3.5rem);
-    font-weight: 900;
+    font-size: var(--hero-size);
+    font-weight: var(--hero-weight);
     margin-bottom: 0.5rem;
-    letter-spacing: -0.03em;
+    letter-spacing: var(--hero-letter-spacing);
     line-height: 1.2;
-    font-family: 'Nunito', sans-serif;
+    font-family: var(--font-heading);
   }
   
   .title-dark {
-    color: #1e293b;
+    color: var(--hero-dark);
   }
   
   .title-green {
-    color: #22c55e;
+    color: var(--hero-accent);
   }
   
   .section-subtitle {
-    color: #64748b;
-    font-size: 1.1rem;
+    color: var(--hero-sub-color);
+    font-size: var(--hero-sub-size);
     font-weight: 400;
   }
   
@@ -143,9 +133,9 @@ const iconColors = [
   }
   
   .course-card {
-    background: #ffffff;
-    border: 2px solid #1e293b;
-    border-radius: 16px;
+    background: var(--card-bg);
+    border: var(--card-border-width) solid var(--card-border-color);
+    border-radius: var(--card-radius);
     padding: 1.25rem;
     display: flex;
     align-items: center;
@@ -156,14 +146,15 @@ const iconColors = [
   }
   
   .course-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    transform: translateY(var(--card-hover-y));
+    border-color: var(--card-hover-border-color);
+    box-shadow: var(--card-shadow-hover);
   }
   
   .course-icon {
     width: 56px;
     height: 56px;
-    border-radius: 12px;
+    border-radius: var(--icon-radius);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -189,9 +180,9 @@ const iconColors = [
   }
   
   .course-title {
-    font-size: 1rem;
+    font-size: var(--card-title-size);
     font-weight: 700;
-    color: #0f172a;
+    color: var(--card-title-color);
     margin-bottom: 0.25rem;
     line-height: 1.3;
   }
@@ -202,7 +193,7 @@ const iconColors = [
   }
   
   .course-title a:hover {
-    color: #7c3aed;
+    color: var(--card-title-hover);
   }
   
   /* 整卡可点击：标题链接的伪元素铺满整个卡片 */
@@ -214,8 +205,8 @@ const iconColors = [
   }
   
   .course-desc {
-    color: #64748b;
-    font-size: 0.8rem;
+    color: var(--card-desc-color);
+    font-size: var(--card-desc-size);
     line-height: 1.5;
     margin-bottom: 0.5rem;
     display: -webkit-box;
@@ -232,11 +223,11 @@ const iconColors = [
 
   .tag {
     display: inline-block;
-    background: #dcfce7;
-    color: #16a34a;
-    padding: 0.15rem 0.5rem;
-    border-radius: 9999px;
-    font-size: 0.7rem;
+    background: var(--tag-home-bg);
+    color: var(--tag-home-color);
+    padding: var(--tag-home-pad-y) var(--tag-home-pad-x);
+    border-radius: var(--tag-home-radius);
+    font-size: var(--tag-home-size);
     font-weight: 600;
     white-space: nowrap;
   }
@@ -265,39 +256,6 @@ const iconColors = [
     color: #94a3b8;
   }
   
-  .footer {
-    padding: 3rem 0;
-    background: #ffffff;
-    border-top: 1px solid #e2e8f0;
-  }
-  
-  .footer-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-  }
-  
-  .footer-text {
-    color: #64748b;
-    font-size: 0.9rem;
-  }
-  
-  .footer-links {
-    display: flex;
-    gap: 2rem;
-  }
-  
-  .footer-links a {
-    color: #64748b;
-    transition: color 0.2s ease;
-  }
-  
-  .footer-links a:hover {
-    color: #7c3aed;
-  }
-  
   @media (max-width: 768px) {
     .courses-section {
       padding: 3rem 0 4rem;
@@ -322,21 +280,16 @@ const iconColors = [
     }
     
     .course-title {
-      font-size: 0.9rem;
+      font-size: var(--card-title-size-mobile);
     }
 
     .course-desc {
-      font-size: 0.75rem;
+      font-size: var(--card-desc-size-mobile);
     }
 
     .tag {
-      font-size: 0.65rem;
+      font-size: var(--tag-home-size-mobile);
       padding: 0.1rem 0.4rem;
-    }
-    
-    .footer-content {
-      flex-direction: column;
-      text-align: center;
     }
   }
 </style>
