@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Andrej Karpathy Skills：用一份 CLAUDE.md 避开 LLM 编码的常见陷阱 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Andrej Karpathy Skills：用一份 CLAUDE.md 避开 LLM 编码的常见陷阱</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>编码规范</span><span class="tag" data-astro-cid-qohuf6np>Claude</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>用 AI 写代码久了会发现一类反复出现的问题：它总爱过度设计、擅自加抽象、把简单需求复杂化，改动一大堆却没解决核心问题。Andrej Karpathy 把这些 LLM 编码的典型毛病总结成几条准则，社区将其做成一份可直接放进项目的 <code>CLAUDE.md</code> 技能，让 Claude Code 等助手每次动手前先自我约束。</p>
+<h2 id="什么是-andrej-karpathy-skills">什么是 Andrej Karpathy Skills？</h2>
+<p>Andrej Karpathy Skills 是 multica-ai 整理发布的技能（仓库约 179K Star），核心是一个 <code>karpathy-guidelines</code> 技能，本质是一份面向 Claude Code 的 <code>CLAUDE.md</code> 规则文件。它把 Karpathy 对「LLM 为什么会写出糟糕代码」的观察转成可执行的禁令与建议，安装后直接影响 Claude Code 的编码行为，而不是等待某个关键词才触发。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>来自一线观察</strong>：针对 LLM 编码的真实失败模式，而非泛泛的最佳实践</li>
+<li><strong>常驻生效</strong>：CLAUDE.md 形态在会话开始即加载，持续约束每次改动</li>
+<li><strong>极简克制</strong>：规则不多，重点突出，不给上下文带来沉重负担</li>
+<li><strong>天然可改</strong>：纯文本规则，可按自己项目的口味增删条目</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>「约束 AI 编码行为」这一类技能近一年增长很快：</p>
+<ul>
+<li><strong>准则型</strong>：如本项与 <a href="/blog/ponytail/">ponytail</a>，用简短原则抑制过度设计</li>
+<li><strong>流程型</strong>：如 <a href="/blog/superpower/">superpower</a>（superpowers），用头脑风暴、TDD、代码审查等完整流程规范开发</li>
+</ul>
+<p>如果只想要一份「少犯错」的轻量底线，Karpathy Skills 比完整方法论更轻；若希望把整个开发流程管起来，则更适合 superpowers 这类框架。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> multica-ai/andrej-karpathy-skills</span></span></code></pre>
+<p>安装后按提示将规则放入项目根目录的 <code>CLAUDE.md</code>，或让 Claude Code 加载该技能。</p>
+<h3 id="验证效果">验证效果</h3>
+<p>用一个容易触发过度设计的任务对比安装前后的差异：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>给这个脚本加一个「按扩展名过滤文件」的功能，改动尽量小</span></span></code></pre>
+<p>观察助手是否克制住新增配置文件、抽象层与额外依赖，只做最小实现。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>与项目规则合并</strong>：把这份准则放在项目 <code>CLAUDE.md</code> 前半部分，后面接本团队的特有约定</li>
+<li><strong>配合审查类技能</strong>：写完让 <a href="/blog/grill-me/">grill-me</a> 或代码审查流程再过一遍，双重把关</li>
+<li><strong>逐步微调</strong>：遇到它反复犯的自家项目毛病，直接补一条针对性规则</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>仓库 star 数高，但 skills.sh 上的安装量相对不大；注意认准 <code>multica-ai/andrej-karpathy-skills</code> 原版，社区存在低星衍生版本</li>
+<li>规则对 Claude Code 最直接，换用其他助手时需确认其是否读取 <code>CLAUDE.md</code> 或等价规则文件</li>
+<li>过强的「少改动」约束在需要大规模重构时可能显得保守，可临时放宽</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Andrej Karpathy Skills 用一份克制的规则文件，帮 AI 编码助手改掉过度设计等常见坏习惯。它轻量、易改、见效快，适合作为任何 AI 编码项目的第一层行为底线。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

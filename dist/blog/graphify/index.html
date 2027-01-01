@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Graphify：把整个代码库连文档解析成可查询知识图谱 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Graphify：把整个代码库连文档解析成可查询知识图谱</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>知识图谱</span><span class="tag" data-astro-cid-qohuf6np>代码理解</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>理解一个陌生项目，最怕的是「文件之间的关系看不见」：文档说一套、配置藏一处、SQL 表被某段代码悄悄引用。Graphify 把代码库连同文档、SQL schema、配置甚至 PDF 一起解析成一张真实的知识图谱，让 Agent 和你都能直接沿着「连接路径」追问，而不是一遍遍翻文件。</p>
+<h2 id="什么是-graphify">什么是 Graphify？</h2>
+<p>Graphify 是 Graphify Labs 开源的代码知识图谱技能（Apache-2.0，约 118K Star，官网 graphify.com），以 <code>/graphify</code> 技能接入 Claude Code、Cursor、Codex 等 20 多个编码助手。代码走本地 tree-sitter AST 确定性解析（约 40 种语言、不调用 LLM、数据不出本机），文档与 PDF 走语义解析；每条边会标注 <code>EXTRACTED</code>（源码显式）或 <code>INFERRED</code>（推断得出），区分事实与推测。产物是 <code>graph.html</code>（可交互力导向图）、<code>GRAPH_REPORT.md</code> 与 <code>graph.json</code> 三份文件。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>本地确定性解析</strong>：约 40 种语言走 tree-sitter，无 LLM、代码不出本机</li>
+<li><strong>事实与推测可区分</strong>：边标记 <code>EXTRACTED</code> / <code>INFERRED</code>，查证更放心</li>
+<li><strong>真图遍历而非向量检索</strong>：支持 <code>graphify path A B</code> 追踪两个概念间的连接路径</li>
+<li><strong>材料范围广</strong>：除代码外还支持 Markdown、SQL、YAML、PDF、图片与在线 PostgreSQL</li>
+<li><strong>规则写入助手</strong>：自动把使用规则写进 <code>CLAUDE.md</code>、<code>.cursor/rules/</code> 等文件</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>「代码库 → 知识图谱」方向有几个代表：</p>
+<ul>
+<li><strong>多材料确定性图型</strong>：Graphify，强调本地解析 + 非向量图查询 + 覆盖文档/PDF/SQL</li>
+<li><strong>轻量索引型</strong>：<a href="/blog/codegraph/">codegraph</a>，AST + SQLite + MCP，主打工具调用与 token 节省</li>
+<li><strong>多 Agent 语义型</strong>：<a href="/blog/understand-anything/">understand-anything</a>，多 Agent 流水线 + 语义搜索</li>
+</ul>
+<p>想追踪「这个改动会影响哪些文档与表」这类跨材料关系，Graphify 更全面；只求最快、最省 token 的代码符号查询，codegraph 更轻。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<p>注意 PyPI 包名是 <code>graphifyy</code>（双 y），命令才是 <code>graphify</code>：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">uv</span><span style="color:#9ECBFF"> tool</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> graphifyy</span><span style="color:#6A737D">     # 或 pipx install graphifyy</span></span>
+<span class="line"><span style="color:#B392F0">graphify</span><span style="color:#9ECBFF"> claude</span><span style="color:#9ECBFF"> install</span><span style="color:#6A737D">        # 把使用规则写进 Claude Code</span></span></code></pre>
+<h3 id="生成图谱并提问">生成图谱并提问</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>/graphify .</span></span></code></pre>
+<p>产物落在 <code>graphify-out/</code>，随后可直接查图：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">graphify</span><span style="color:#9ECBFF"> query</span><span style="color:#9ECBFF"> "认证流程怎么走的"</span></span>
+<span class="line"><span style="color:#B392F0">graphify</span><span style="color:#9ECBFF"> path</span><span style="color:#9ECBFF"> AuthMiddleware</span><span style="color:#9ECBFF"> RateLimiter</span></span>
+<span class="line"><span style="color:#B392F0">graphify</span><span style="color:#9ECBFF"> explain</span><span style="color:#9ECBFF"> "RateLimiter"</span></span></code></pre>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先看 <code>graph.html</code></strong>：力导向图能直观看出模块簇与关键枢纽，再决定往哪深挖</li>
+<li><strong>留意边类型</strong>：做架构结论时优先采信 <code>EXTRACTED</code> 边，<code>INFERRED</code> 边当作线索再核实</li>
+<li><strong>随代码更新重建</strong>：大改后重新跑一次 <code>/graphify</code>，避免拿旧图谱下判断</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>安装时别把包名写成 <code>graphify</code>，正确是 <code>graphifyy</code></li>
+<li>文档/PDF 的语义解析与图构建在超大仓库上耗时较长，可先小范围试跑</li>
+<li>需按宿主把规则文件装到位（如 <code>CLAUDE.md</code>、<code>.cursor/rules/graphify.mdc</code>），否则 Agent 不会主动用图</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Graphify 把代码库及其周边材料变成一张真实可查的知识图谱，让「概念之间怎么连」变得一目了然。对需要快速吃下大型项目、厘清跨文件依赖的开发者，它是很有穿透力的一款技能。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

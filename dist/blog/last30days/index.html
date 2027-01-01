@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Last30Days：一条命令汇总全网近 30 天讨论 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Last30Days：一条命令汇总全网近 30 天讨论</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>深度研究</span><span class="tag" data-astro-cid-qohuf6np>多源检索</span><span class="tag" data-astro-cid-qohuf6np>舆情</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>想知道某个话题最近 30 天在社区里到底热不热、大家真实评价如何，得挨个刷 Reddit、X、Hacker News、YouTube……Last30Days 把这些来源的检索与汇总打包成一个斜杠命令：一次并行搜遍 20+ 平台，按真实互动量排序，逐条带引用给你一份可读简报。</p>
+<h2 id="什么是-last30days">什么是 Last30Days？</h2>
+<p>Last30Days 是 mvanhorn 开源的多来源调研技能（MIT 许可，约 62K Star，skills.sh 安装量约 4.1 万）。它用一个 <code>/last30days &#x3C;话题></code> 命令并行检索 Reddit（含高赞评论）、X、YouTube 转录、TikTok、Hacker News、Polymarket 赔率、GitHub、arXiv 等 20+ 来源，按真实互动量（Reddit 赞数、X likes、HN 点数、Polymarket 赔率）排序并带引用合成简报。其中 Reddit、Hacker News、Polymarket、GitHub 四条路径零配置、免 API key。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>20+ 来源并行</strong>：一次覆盖社交、视频、代码与预测市场，免于逐站手翻</li>
+<li><strong>按互动量排序</strong>：用真实赞数/点数/赔率衡量热度，而非随机罗列</li>
+<li><strong>逐条带引用</strong>：结论可溯源，方便回查原帖</li>
+<li><strong>多宿主原生打包</strong>：Claude Code 官方插件、Codex 插件、Grok、Gemini 扩展、OpenClaw 均有对应入口</li>
+<li><strong>可累积可订阅</strong>：<code>--store</code> 跨次累积研究库，支持产出 Atom 订阅与库内检索</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>研究类技能各有分工：</p>
+<ul>
+<li><strong>实时社媒舆情型</strong>：Last30Days，专做近 30 天多平台讨论与热度排序</li>
+<li><strong>结构化深研型</strong>：<a href="/blog/deep-research-skills/">deep-research-skills</a>，先定大纲再逐节调查，适合成文报告</li>
+<li><strong>搜索接口型</strong>：<a href="/blog/tavily-ai-skills/">tavily-ai-skills</a>，提供通用网页搜索与爬取能力</li>
+</ul>
+<p>追「最近大家怎么说」用 Last30Days，写「系统研究报告」用 deep-research-skills，两者可互补。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> mvanhorn/last30days-skill</span><span style="color:#79B8FF"> -g</span></span></code></pre>
+<h3 id="跑一次近-30-天调研">跑一次近 30 天调研</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>/last30days Peter Steinberger</span></span></code></pre>
+<p>首次运行会走 setup 向导；Reddit、Hacker News、Polymarket、GitHub 无需 key，YouTube 转录需先 <code>brew install yt-dlp</code>。想跨次累积可加 <code>--store</code>。另有 <code>doctor</code> 子命令逐来源体检，直接提示缺哪个 key 或 CLI。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先跑 <code>doctor</code></strong>：确认哪些来源已就绪、哪些需要补 key，避免结果缺半边</li>
+<li><strong>追问进专家模式</strong>：首份简报后继续追问，可针对某条线索深挖</li>
+<li><strong>用 <code>--store</code> 建研究库</strong>：持续跟踪同一主题时，把多次结果累积成可检索的档案</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>无独立官网，homepage 指向仓库自身；中文移植版 <code>Jesseovo/last30days-skill-cn</code>（接微博、知乎、B 站等）是不同仓库，别装混</li>
+<li>可选 API key 共 14 个，用于启用 LinkedIn、X、Perplexity 等来源，按需要配置即可</li>
+<li>检索结果受平台访问与 key 配置影响，热度排序是相对参考，非精确统计</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Last30Days 把「近 30 天全网讨论」压缩成一条命令与一份带引用的简报，是追踪行业动态、产品口碑与社区情绪的高效率工具。做竞品或趋势调研时，它能省下大量逐站翻找的时间。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

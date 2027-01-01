@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Handraw Style：用编号化图鉴把 AI 生图画风固定下来 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Handraw Style：用编号化图鉴把 AI 生图画风固定下来</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Skills</span><span class="tag" data-astro-cid-qohuf6np>提示词</span><span class="tag" data-astro-cid-qohuf6np>手绘</span><span class="tag" data-astro-cid-qohuf6np>图像生成</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>「画得文艺一点」「来点治愈感」——这类模糊描述是 AI 生图翻车的主要来源，同一个词每次出来的画风都可能不一样。Handraw Style 用编号把画风、版式、配色全部固化：告诉它 <code>FB-006</code> 风格、<code>SC-001</code> 图型、<code>C-01</code> 主题色，就能稳定拿到中英双语生图提示词。</p>
+<h2 id="什么是-handraw-style">什么是 Handraw Style？</h2>
+<p>Handraw Style 是 yang0 开源的技能与提示词图鉴（约 8.3K Star，MIT 附加署名条款）。它把「风格编号 + 排版图型 + 主题色」做成 Agent Skill：内含 372 种手绘与写实风格、170 种排版图型（社媒卡、信息图、漫画分镜、IP 设计、电商）与 36 种单色，覆盖海报、文章封面、长文批量配图与摄影企划。风格采用 FA–FI 分类号与传统流水号双轨引用，说 <code>FB-006</code> 或 <code>041号</code> 都可定位，避免画风漂移。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>编号化消歧</strong>：372 条风格带双轨编号，彻底告别「文艺一点」式漂移</li>
+<li><strong>七种工作模式</strong>：智能推荐、精准指定、海报设计、文章/视频封面、长文批量插图并回填 Markdown、摄影企划、图文/纯图切换</li>
+<li><strong>模型能力分层兜底</strong>：显式模型走关键词激发，通用模型自动附编号参考图保真</li>
+<li><strong>图鉴即文档</strong>：<code>STYLES.md</code>、<code>LAYOUTS.md</code>、<code>COLORS.md</code> 三份带效果图的编号目录，Agent 按编号直接取用</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>「给 Agent 定死画风」的提示词型技能还有 <a href="/blog/oil-visual/">oil-visual</a>：</p>
+<ul>
+<li><strong>Handraw Style</strong>：宽画风库 + 编号检索 + 产出提示词，真正出图交给 Midjourney / DALL·E 3 / SD / Flux 等模型</li>
+<li><strong>Oil Visual</strong>：只覆盖一种漫画墨线风格，交付物是配图本身</li>
+<li><strong>Screenshot Infographic Skill</strong>：走 HTML/CSS 确定性渲染，不调生图模型</li>
+</ul>
+<p>要「挑风格、拿提示词」，Handraw Style 覆盖最广；想要「直接的成品配图」，看后两者。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> clone</span><span style="color:#9ECBFF"> https://github.com/yang0/handraw-style.git</span></span></code></pre>
+<p>README 推荐把仓库地址直接发给 Codex 让它自动配置；注意需装在包根目录（路径为 <code>.</code>），否则 <code>images/</code> 与嵌套 Skill 会分离。</p>
+<h3 id="指定编号生成提示词">指定编号生成提示词</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>图型：SC-001，风格：FB-006，主题色：C-01，主题：秋天的第一杯奶茶</span></span></code></pre>
+<p>也可以不指定编号，让它代劳：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>帮我生成「猫咪在窗台晒太阳」的治愈插画提示词，你帮我选风格和主题色</span></span></code></pre>
+<p>智能推荐模式会附推荐理由，例如 <code>#FA-018 · Minimal Deadpan Dialogue Cartoon</code> 配 <code>C-26 · 柿子橙</code>，并说明为何贴合「温暖治愈的松弛感」。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>批量配图先定编号</strong>：长文多张插图统一沿用同一风格与主题色，视觉最协调</li>
+<li><strong>用智能推荐起头</strong>：不确定选哪个编号时先让它推荐，再记下编号供后续复用</li>
+<li><strong>注意署名条款</strong>：二次开发须在文档或界面保留作者 yang0 与原仓库链接</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>许可为 MIT 加附加署名条款（GitHub API 因此报 <code>NOASSERTION</code>），商用与二开需保留署名</li>
+<li>不同资料对风格数量口径不一（README 写 365、description 写 001–372、实测 <code>STYLES.md</code> 为 372），以实测编号为准</li>
+<li>无独立官网，<code>handraw-style.com</code> 是作者运营的同名创作社区，不是仓库官网</li>
+<li>视频制作与渲染已拆到独立项目 <code>handraw-video</code>，本包专注静态图片</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Handraw Style 用编号图鉴解决了 AI 生图「风格说不清、次次不一样」的老问题。对需要稳定视觉调性、批量产图的创作者，它把玄学提示词变成了一套可检索、可复用的工程化词典。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 
