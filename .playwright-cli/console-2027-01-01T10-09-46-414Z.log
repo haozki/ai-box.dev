@@ -1,3 +1,0 @@
-[    1624ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:61095/icons/langbot.png:0
-[    1625ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:61095/favicon.ico:0
-[    1638ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:61095/favicon.svg:0
