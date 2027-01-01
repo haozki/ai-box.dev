@@ -75,7 +75,7 @@ const formattedDate = post.data.pubDate.toLocaleDateString('zh-CN', {
   }
   
   .container {
-    max-width: 800px;
+    max-width: var(--article-container, 800px);
     margin: 0 auto;
     padding: 0 2rem;
     width: 100%;
