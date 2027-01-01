@@ -31,10 +31,13 @@ const { title } = Astro.props;
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#7C3AED" />
-  <!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） -->
+  <!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
   <style is:global>
     /* ============================================================
        共享常量：两风格通用（品牌色、圆角、阴影、字体、间距）
@@ -328,6 +331,122 @@ const { title } = Astro.props;
       --article-h3-size-mobile: 1.05rem;
       --article-h3-mt: 1.75rem;
       --article-icon-display: flex;
+    }
+
+    /* ============================================================
+       第四风格「纸墨 Paper」：独立电子杂志风
+       米白纸底 + 墨黑正文 + 赤陶橙强调，标题换衬线体（Playfair Display / Noto Serif SC）
+       细描边、小圆角、几乎无阴影，去掉文章标题前的图标
+       删除此块 + ThemeSwitcher 中对应选项即可彻底移除该风格
+       ============================================================ */
+    [data-theme="paper"] {
+      --switcher-bg: #f5e3d3;
+      --switcher-color: #c2410c;
+      --switcher-hover-bg: #c2410c;
+      --switcher-hover-color: #fffdf9;
+
+      /* 西文衬线 Playfair Display + 中文思源宋体；正文保留无衬线，形成杂志式的标题/正文对比 */
+      --font-heading: 'Playfair Display', 'Noto Serif SC', Georgia, 'Songti SC', 'SimSun', serif;
+      --font-body: 'DM Sans', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+      /* 全局配色：纸、墨、赤陶 */
+      --primary: #c2410c;
+      --primary-light: #ea580c;
+      --secondary: #9a3412;
+      --secondary-light: #fb923c;
+      --accent: #9f1239;
+      --accent-orange: #c2410c;
+      --accent-green: #15803d;
+      --bg: #faf7f2;
+      --bg-secondary: #f3ece1;
+      --surface: #fffdf9;
+      --surface-hover: #f7f1e7;
+      --text: #1c1917;
+      --text-muted: #6b6259;
+      --text-light: #9a9188;
+      --border: #e3d9cb;
+      --border-light: #efe7db;
+      --gradient-primary: linear-gradient(135deg, #c2410c, #9a3412);
+      --gradient-text: linear-gradient(135deg, #9a3412, #c2410c);
+
+      /* 圆角整体收紧，贴近印刷品的方正感 */
+      --radius-sm: 0.25rem;
+      --radius-md: 0.375rem;
+      --radius-lg: 0.5rem;
+      --radius-xl: 0.75rem;
+      --radius-2xl: 0.75rem;
+
+      /* 内页卡片：1px 墨线描边，悬停转为主色 */
+      --card-stroke-width: 1px;
+      --card-stroke-color: #1c1917;
+      --card-stroke-radius: 6px;
+      --card-stroke-shadow: none;
+      --card-stroke-hover-color: #c2410c;
+      --post-hover-shadow: 0 14px 30px -18px rgba(28, 25, 23, 0.35);
+
+      /* 首页 */
+      --home-bg: #faf7f2;
+      --hero-dark: #1c1917;
+      --hero-accent: #c2410c;
+      --hero-size: clamp(2.5rem, 5vw, 3.75rem);
+      --hero-weight: 700;
+      --hero-letter-spacing: -0.02em;
+      --hero-sub-color: #6b6259;
+      --hero-sub-size: 1.08rem;
+
+      --card-bg: #fffdf9;
+      --card-border-width: 1px;
+      --card-border-color: #1c1917;
+      --card-hover-border-color: #c2410c;
+      --card-radius: 6px;
+      --card-shadow-hover: 0 14px 30px -18px rgba(28, 25, 23, 0.35);
+      --card-hover-y: -2px;
+      --icon-radius: 8px;
+      --card-title-color: #1c1917;
+      --card-title-hover: #c2410c;
+      --card-title-size: 1.05rem;
+      --card-title-size-mobile: 0.95rem;
+      --card-desc-color: #6b6259;
+      --card-desc-size: 0.85rem;
+      --card-desc-size-mobile: 0.8rem;
+
+      --tag-home-bg: #f3ece1;
+      --tag-home-color: #9a3412;
+      --tag-home-radius: 3px;
+      --tag-home-size: 0.72rem;
+      --tag-home-size-mobile: 0.66rem;
+      --tag-home-pad-y: 0.2rem;
+      --tag-home-pad-x: 0.55rem;
+      --tag-hover-bg: #1c1917;
+      --tag-hover-color: #fffdf9;
+      --tag-hover-border: #1c1917;
+
+      /* 列表页 */
+      --blog-title-size: clamp(2.25rem, 4.5vw, 3.5rem);
+      --blog-sub-size: 1.15rem;
+      --post-card-hover-y: -2px;
+      --post-title-size: 1.35rem;
+      --post-title-size-mobile: 1.2rem;
+      --post-desc-size: 1rem;
+      --post-desc-size-mobile: 0.95rem;
+
+      /* 文章页：更宽的版心、衬线标题、去掉标题前图标 */
+      --article-container: 820px;
+      --article-pad: 2.5rem;
+      --article-pad-mobile: 1.25rem;
+      --article-title-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      --article-title-size-mobile: 1.6rem;
+      --article-title-lh: 1.25;
+      --article-body-size: 1.05rem;
+      --article-body-lh: 1.85;
+      --article-h2-size: 1.5rem;
+      --article-h2-size-mobile: 1.35rem;
+      --article-h2-mt: 2.75rem;
+      --article-h3-size: 1.25rem;
+      --article-h3-size-mobile: 1.15rem;
+      --article-h3-mt: 2.25rem;
+      --article-icon-display: none;
     }
 
     * {
