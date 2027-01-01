@@ -2,7 +2,7 @@
 title: "i18next：JavaScript 国际化的事实标准框架"
 name: "i18next"
 description: "成熟的 JS 国际化框架，覆盖多语言文案、复数、插值、命名空间与语言检测，插件化后端按需加载翻译资源，官方绑定 React/Vue 等框架。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:39:12+08:00
 author: "AIBOX"
 draft: false
 tags: ["国际化", "JavaScript", "Web", "开源"]

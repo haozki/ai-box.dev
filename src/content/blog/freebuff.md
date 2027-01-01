@@ -2,7 +2,7 @@
 title: "Freebuff：免费 AI 编码 Agent，覆盖终端、桌面、浏览器与 GitHub 仓库四种入口"
 name: "Freebuff"
 description: "全面解析 Freebuff 的零成本模式、专用 Agent 分工与五种使用入口，帮助开发者免订阅上手编码 Agent。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:20:30+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "CLI", "编码助手"]

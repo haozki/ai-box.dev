@@ -2,7 +2,7 @@
 title: "Planning With Files：用三个 Markdown 文件给 AI 装持久化记忆"
 name: "Planning With Files"
 description: "Manus 风格的文件持久化规划技能，用 task_plan、findings、progress 三文件对抗上下文丢失与目标漂移。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:13:14+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "规划", "持久化"]

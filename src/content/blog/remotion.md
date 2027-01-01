@@ -2,7 +2,7 @@
 title: "Remotion：用 React 写视频，逐帧精确控制的编程式视频框架"
 name: "Remotion"
 description: "把时间轴、动画与转场写成 React 组件，用 useCurrentFrame 逐帧控制画面的开源视频框架，配套官方 skills 供 AI 编程 Agent 直接出片。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:01:36+08:00
 author: "AIBOX"
 draft: false
 tags: ["视频生成", "React", "开发者工具", "AI Agent"]

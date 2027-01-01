@@ -2,7 +2,7 @@
 title: "impress.js：用 CSS3 写 3D 演示，HTML 即幻灯片"
 name: "impress.js"
 description: "基于 CSS3 3D 变换与过渡的网页演示框架，每个 .step 元素是一张幻灯片，可在三维空间任意布局并沿路径平滑切换，灵感来自 Prezi。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:39:29+08:00
 author: "AIBOX"
 draft: false
 tags: ["网页演示", "JavaScript", "CSS3", "开源"]

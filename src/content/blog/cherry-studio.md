@@ -2,7 +2,7 @@
 title: "Cherry Studio：多模型 AI 桌面工作台，集成对话、智能体、知识库与 AI 绘画"
 name: "Cherry Studio"
 description: "全面解析 Cherry Studio 的多模型聚合、本地知识库、智能体派驻与 MCP 扩展，帮助用户搭建一体化 AI 桌面工作台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:19:06+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "多模型对话", "桌面应用", "知识库", "MCP"]

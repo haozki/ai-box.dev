@@ -2,7 +2,7 @@
 title: "COSE：doocs/md 配套的 30+ 平台 Markdown 一键同步扩展"
 name: "COSE"
 description: "Create Once, Sync Everywhere——Doocs 出品的浏览器扩展，在 doocs/md 编辑器内把文章同步到 30+ 内容平台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:35:29+08:00
 author: "AIBOX"
 draft: false
 tags: ["浏览器", "多平台分发", "Markdown"]

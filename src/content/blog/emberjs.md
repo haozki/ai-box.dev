@@ -2,7 +2,7 @@
 title: "Ember.js：约定优于配置的全家桶框架，为长期项目而生"
 name: "Ember.js"
 description: "面向大型长期项目的完整前端框架，约定优先，内置路由、Ember Data 数据层与 Ember CLI 工具链，LTS 发布节奏保障长期维护稳定。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:37:51+08:00
 author: "AIBOX"
 draft: false
 tags: ["前端框架", "JavaScript", "SPA", "开源"]

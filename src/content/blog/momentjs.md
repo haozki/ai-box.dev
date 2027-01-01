@@ -2,7 +2,7 @@
 title: "Moment.js：经典日期库的辉煌与退场提示"
 name: "Moment.js"
 description: "曾是 JavaScript 日期处理事实标准的经典库，提供解析、校验、操作、格式化与相对时间，内置多语言支持；官方已列为遗留项目，新项目建议迁移。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:41:58+08:00
 author: "AIBOX"
 draft: false
 tags: ["日期时间", "JavaScript", "遗留项目", "开源"]

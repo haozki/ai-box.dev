@@ -2,7 +2,7 @@
 title: "Answer Me With HTML：让 AI 把复杂回答渲染成一页图文 HTML"
 name: "Answer Me With HTML"
 description: "模型只写 Markdown 草稿，由自带 CLI 套模板生成带图表的一页离线 HTML，省下大量输出 token，替代满屏终端文字。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:11:45+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "HTML", "可视化"]

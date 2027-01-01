@@ -2,7 +2,7 @@
 title: "MultiPost：一次编辑把图文视频发到 10+ 社交平台的开源扩展"
 name: "MultiPost"
 description: "支持 Chrome/Edge 的开源社交分发扩展，免登录免 API Key 一键发布多平台，并提供扩展 API 与 RESTful API。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:35:31+08:00
 author: "AIBOX"
 draft: false
 tags: ["浏览器", "多平台分发", "API"]

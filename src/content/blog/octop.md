@@ -2,7 +2,7 @@
 title: "Octop：腾讯云开源的自托管 AI 助手，支持多用户多智能体协作，工作区后端可换本地磁盘、Docker 或对象存储"
 name: "Octop"
 description: "全面解析 Octop 的多用户多智能体架构与可插拔工作区后端，帮助团队自托管可隔离的 AI 助手平台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:21:14+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "自托管", "Python"]

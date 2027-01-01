@@ -2,7 +2,7 @@
 title: "ChatsNow：浏览器侧边栏里的多模型 AI 助手"
 name: "ChatsNow"
 description: "全面解析 ChatsNow 的侧边栏模式、模板生态与订阅方式，帮助用户把 AI 嵌入日常网页浏览与写作流程。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:25:52+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "多模型对话", "浏览器扩展", "写作助手", "订阅制"]

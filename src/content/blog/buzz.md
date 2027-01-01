@@ -2,7 +2,7 @@
 title: "Buzz：人与 AI Agent 在同一空间协作的自托管工作区"
 name: "Buzz"
 description: "全面解析 Buzz 的身份模型、事件日志与自托管 relay 架构，帮助团队把 Agent 作为一等成员纳入协作流程。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:18:52+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "协作", "自托管"]

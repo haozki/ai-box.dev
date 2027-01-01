@@ -2,7 +2,7 @@
 title: "Find Skills：在开放技能生态里搜索并安装需要的 Agent Skill"
 name: "Find Skills"
 description: "Vercel 官方技能搜索与安装入口，用 npx skills find 交互式检索，再把匹配的技能一键装进编码 Agent。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:12:24+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "工具", "搜索", "Vercel"]

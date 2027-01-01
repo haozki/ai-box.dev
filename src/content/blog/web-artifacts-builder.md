@@ -2,7 +2,7 @@
 title: "Web Artifacts Builder：用现代前端栈构建复杂 HTML Artifacts"
 name: "Web Artifacts Builder"
 description: "基于 React 18、TypeScript、Vite、Tailwind 与 shadcn/ui，把多组件交互应用自动打包为单个自包含 HTML 文件。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:14:49+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "前端", "Web", "Anthropic"]

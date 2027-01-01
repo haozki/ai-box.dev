@@ -2,7 +2,7 @@
 title: "Canvas Design：用设计哲学驱动 AI 生成博物馆级视觉作品"
 name: "Canvas Design"
 description: "Anthropic 官方视觉艺术技能，以设计哲学为核心输出 PNG / PDF 海报与艺术品，强调极简美学与专业排版。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:11:47+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "设计", "艺术创作", "Anthropic"]

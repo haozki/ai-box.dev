@@ -2,7 +2,7 @@
 title: "Midjourney：以艺术审美与风格一致性著称的 AI 图像平台"
 name: "Midjourney"
 description: "以艺术化文生图和风格一致性闻名的 AI 图像平台，提供 --sref 风格参考、Moodboard、Omni Reference 角色一致、局部重绘、2K 高清与 V1 视频模型。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:00:37+08:00
 author: "AIBOX"
 draft: false
 tags: ["图像生成", "设计", "视频生成", "商业工具"]

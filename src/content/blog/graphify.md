@@ -2,7 +2,7 @@
 title: "Graphify：把整个代码库连文档解析成可查询知识图谱"
 name: "Graphify"
 description: "用本地 tree-sitter 确定性解析代码库连同文档、SQL 与 PDF，生成可交互知识图谱，以非向量图查询追踪概念连接。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:12:26+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "知识图谱", "代码理解"]

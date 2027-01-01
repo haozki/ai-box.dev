@@ -2,7 +2,7 @@
 title: "Chatbox：跨平台桌面 AI 客户端，多模型统管与本地优先存储"
 name: "Chatbox"
 description: "全面解析 Chatbox 的多模型接入、本地存储与安装方式，帮助用户打造以桌面为中心的 AI 工作台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:25:50+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "客户端", "多模型", "跨平台", "开源"]

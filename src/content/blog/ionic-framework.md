@@ -2,7 +2,7 @@
 title: "Ionic Framework：一套代码打通 iOS、Android 与 PWA 的 UI 工具包"
 name: "Ionic Framework"
 description: "基于 Web Components 的跨平台 UI 工具包，上百个贴近原生体验的组件，官方适配 Angular/React/Vue，搭配 Capacitor 可打包为原生应用。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:39:46+08:00
 author: "AIBOX"
 draft: false
 tags: ["跨平台", "UI", "移动开发", "开源"]

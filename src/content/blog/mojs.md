@@ -2,7 +2,7 @@
 title: "mo·js：声明式 API 的网页动效工具带"
 name: "mojs"
 description: "面向网页动效的动态图形库，以声明式 API 定义形状、缓动与时间轴，内置 Burst、ShapeSwirl 等模块，适合按钮反馈、加载动画与粒子微交互。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:41:42+08:00
 author: "AIBOX"
 draft: false
 tags: ["动画", "JavaScript", "动效", "开源"]

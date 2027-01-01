@@ -2,7 +2,7 @@
 title: "Video.js：最流行的开源 HTML5 视频播放器框架"
 name: "Video.js"
 description: "39.9K Star 的 HTML5 视频播放器框架，统一跨浏览器播放行为，支持字幕、自适应码率与画中画，插件与皮肤体系让控制条和外观完全可定制。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:43:54+08:00
 author: "AIBOX"
 draft: false
 tags: ["视频播放器", "HTML5", "JavaScript", "开源"]

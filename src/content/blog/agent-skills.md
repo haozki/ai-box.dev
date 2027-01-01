@@ -2,7 +2,7 @@
 title: "Vercel Agent Skills：把官方前端最佳实践装进 AI 编码助手"
 name: "Agent Skills"
 description: "Vercel 官方维护的 Agent Skills 集合，覆盖 React 最佳实践、Web 设计与部署流程，让编码 Agent 按官方规范写出更稳的前端代码。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:11:43+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "前端", "Vercel", "工具集"]

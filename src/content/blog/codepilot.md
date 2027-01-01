@@ -2,7 +2,7 @@
 title: "CodePilot：多模型 AI Agent 桌面客户端，支持 MCP 与手机远程控制"
 name: "CodePilot"
 description: "全面解析 CodePilot 的多模型切换、远程桥接与技能系统，帮助用户用桌面 Agent 联动手机与 IM 渠道。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:19:43+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "桌面应用", "MCP"]

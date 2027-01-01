@@ -2,7 +2,7 @@
 title: "Metabot：在飞书 / Telegram / 微信里遥控本地 Coding Agent"
 name: "Metabot"
 description: "全面解析 Metabot 的 IM 桥接、自托管架构与安装方式，帮助开发者用手机远程驱动本地 AI 编程代理。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:12+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "IM", "远程开发"]

@@ -2,7 +2,7 @@
 title: "Rows：用自然语言做数据分析的 AI 协作电子表格"
 name: "Rows"
 description: "全面解析 Rows 的 AI 数据分析、Python 与数据集成能力，帮助用户判断它能否替代传统表格处理数据任务。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:51+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "电子表格", "数据分析"]

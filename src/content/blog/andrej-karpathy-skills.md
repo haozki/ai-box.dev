@@ -2,7 +2,7 @@
 title: "Andrej Karpathy Skills：用一份 CLAUDE.md 避开 LLM 编码的常见陷阱"
 name: "Karpathy Skills"
 description: "基于 Andrej Karpathy 对大模型编码陷阱的观察整理的 CLAUDE.md 规则，用简洁准则约束 AI 编码助手的行为。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:11:44+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "编码规范", "Claude"]

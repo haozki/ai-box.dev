@@ -2,7 +2,7 @@
 title: "Motion Canvas：把动画写成 TypeScript 代码，配实时预览编辑器"
 name: "Motion Canvas"
 description: "用 TypeScript 生成器函数把动画写成代码并带实时预览编辑器的开源框架，专为矢量信息动画与配音同步设计，可导出图像序列或 FFmpeg 视频。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:00:58+08:00
 author: "AIBOX"
 draft: false
 tags: ["动画", "TypeScript", "视频创作", "可视化", "开源"]

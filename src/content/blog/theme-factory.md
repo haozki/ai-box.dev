@@ -2,7 +2,7 @@
 title: "Theme Factory：给演示稿、文档与 Web 作品套专业配色主题"
 name: "Theme Factory"
 description: "Anthropic 官方字体与配色主题工具包，含 10 套预设主题并支持自定义生成，统一幻灯片、文档与网页视觉。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:14:24+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "设计", "主题", "Anthropic"]

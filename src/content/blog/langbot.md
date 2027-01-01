@@ -2,7 +2,7 @@
 title: "LangBot：生产级多平台智能机器人开发平台"
 name: "LangBot"
 description: "全面解析 LangBot 的 IM 适配、Agent 与知识库编排及部署方式，帮助团队搭建可运维的聊天机器人。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:10+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "聊天机器人", "平台", "Agent"]

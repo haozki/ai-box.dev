@@ -2,7 +2,7 @@
 title: "MatrixMedia：国内 8 平台视频矩阵批量发布，带 GUI、CLI 与 MCP"
 name: "MatrixMedia"
 description: "基于 Electron + Puppeteer 的国内视频矩阵分发工具，一次发布 8 个平台，提供 GUI、CLI、HTTP API 与 MCP 四种入口。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:35:30+08:00
 author: "AIBOX"
 draft: false
 tags: ["视频创作", "MCP", "CLI", "Electron", "分发"]

@@ -2,7 +2,7 @@
 title: "Xiaohu WeChat Format：Markdown 一键排版并推送微信草稿箱"
 name: "Xiaohu WeChat Format"
 description: "Claude Code 公众号排版发布技能，把 Markdown 转为微信兼容 HTML，提供 30 套主题与可视化画廊，一键推送草稿箱。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:15:09+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "公众号", "排版"]

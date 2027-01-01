@@ -2,7 +2,7 @@
 title: "Cursor：基于 VS Code 的 AI 原生代码编辑器，Tab 补全 + Cmd+K 内联编辑 + Cmd+L 对话"
 name: "Cursor"
 description: "全面解析 Cursor 的三种核心交互与 Composer 多文件编辑，帮助开发者把 AI 深度融入编码流程。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:20:01+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "编程", "编辑器", "IDE"]

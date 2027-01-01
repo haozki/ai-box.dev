@@ -2,7 +2,7 @@
 title: "LiblibAI：本土 AI 图像创作平台与 10 万+ 模型分享社区"
 name: "LiblibAI"
 description: "哩布哩布 AI 是面向中文创作者的在线 Stable Diffusion 平台与模型社区，聚合 10 万+ 开源模型、支持在线训练专属 LoRA，并可一键复用社区工作流。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:00:09+08:00
 author: "AIBOX"
 draft: false
 tags: ["图像生成", "模型社区", "LoRA", "商业工具"]

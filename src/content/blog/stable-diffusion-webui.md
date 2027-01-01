@@ -2,7 +2,7 @@
 title: "Stable Diffusion WebUI：最流行的本地 AI 绘画入门前端"
 name: "Stable Diffusion WebUI"
 description: "基于 Gradio 的 Stable Diffusion 网页界面，无需命令行即可文生图、图生图，内置 XYZ plot 与高清修复，并有庞大的扩展插件生态。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:01:55+08:00
 author: "AIBOX"
 draft: false
 tags: ["图像生成", "Stable-Diffusion", "开源"]

@@ -2,7 +2,7 @@
 title: "Understand Anything：把任意代码库变成可提问的交互式知识图谱"
 name: "Understand Anything"
 description: "用多 Agent 流水线分析项目，构建文件、函数、类与依赖的可视化知识结构，支持语义搜索与上下文问答。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:14:47+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "代码理解", "知识图谱"]

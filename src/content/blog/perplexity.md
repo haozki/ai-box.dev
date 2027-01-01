@@ -2,7 +2,7 @@
 title: "Perplexity：把搜索和回答合并的 AI 搜索引擎"
 name: "Perplexity"
 description: "全面解析 Perplexity 的搜索问答机制、适用场景与局限，帮助用户把 AI 搜索用进研究与日常查证。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:33+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "搜索", "研究"]

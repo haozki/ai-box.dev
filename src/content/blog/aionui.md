@@ -2,7 +2,7 @@
 title: "AionUi：本地优先的开源 AI 协作工作台，统一调度多款 Agent CLI"
 name: "AionUi"
 description: "全面解析 AionUi 的多 Agent 统一调度、远程控制与定时自动化能力，帮助用户在本地搭建自己的 AI 协作中心。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:18:42+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "桌面应用", "自动化"]

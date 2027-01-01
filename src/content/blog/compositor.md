@@ -2,7 +2,7 @@
 title: "Compositor：工程即文件夹、AI Agent 能直接改写的开源 Photoshop 替代"
 name: "Compositor"
 description: "面向 Mac 的开源位图编辑器，图层、蒙版与调整层齐全，工程文件是普通 PNG 文件夹，可被 Claude Code 等 Agent 直接改写并实时重载。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T21:58:55+08:00
 author: "AIBOX"
 draft: false
 tags: ["图像编辑", "macOS", "开源", "AI Agent"]

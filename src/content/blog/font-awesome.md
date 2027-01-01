@@ -2,7 +2,7 @@
 title: "Font Awesome：被数百万项目使用的图标库与工具包"
 name: "Font Awesome"
 description: "以 SVG、字体与 CSS 三种形态分发的老牌图标库，同一图标提供 Solid/Regular/Brands 多风格，Free 版可商用，官方配套主流框架组件。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:38:07+08:00
 author: "AIBOX"
 draft: false
 tags: ["图标", "SVG", "设计", "开源"]

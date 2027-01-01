@@ -2,7 +2,7 @@
 title: "Tavily AI Skills：给 Agent 装上搜索、提取与深度研究能力"
 name: "Tavily AI Skills"
 description: "Tavily 官方 7 个子技能，基于 tvly CLI 提供 LLM 优化的网页搜索、内容提取、站点爬取、URL 发现与多源研究。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:14:23+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "搜索", "研究"]

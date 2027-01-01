@@ -2,7 +2,7 @@
 title: "PixiJS：高性能 2D WebGL 渲染引擎，浏览器里的图形舞台"
 name: "PixiJS"
 description: "默认走 WebGL、自动回退 Canvas 的高性能 2D 渲染引擎，提供场景图、精灵、滤镜与粒子系统，广泛用于网页游戏、交互动画与数据可视化。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:42:31+08:00
 author: "AIBOX"
 draft: false
 tags: ["WebGL", "2D 渲染", "游戏开发", "开源"]

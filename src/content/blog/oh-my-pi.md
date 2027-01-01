@@ -2,7 +2,7 @@
 title: "oh-my-pi：终端 AI 编程 Agent，开箱即用的全功能 Rust 编码工作台"
 name: "oh-my-pi"
 description: "全面解析 oh-my-pi 的 Rust 内核、持久运行时与 LSP 深度集成，帮助开发者获得编辑命中率高的终端编码体验。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:21:42+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "CLI", "编程"]

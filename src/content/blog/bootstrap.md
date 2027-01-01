@@ -2,7 +2,7 @@
 title: "Bootstrap：最经典的响应式前端框架，栅格与组件开箱即用"
 name: "Bootstrap"
 description: "175K Star 的 HTML/CSS/JS 响应式前端框架，提供十二列栅格、三十余个内置组件与 Sass 定制能力，v5 起零 jQuery 依赖并支持暗色模式。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:36:42+08:00
 author: "AIBOX"
 draft: false
 tags: ["前端框架", "CSS", "响应式", "开源"]

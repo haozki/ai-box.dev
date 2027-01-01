@@ -2,7 +2,7 @@
 title: "Nano Banana 2：基于 Gemini 图像能力的快速高分辨率生图工具"
 name: "Nano Banana 2"
 description: "依托 Gemini 系列图像能力的 AI 图像生成工具，几秒内产出高分辨率专业级画面，支持中英双语、文化感知与任意宽高比，适合营销与社媒素材。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:01:08+08:00
 author: "AIBOX"
 draft: false
 tags: ["图像生成", "Gemini", "商业工具"]

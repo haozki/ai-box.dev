@@ -2,7 +2,7 @@
 title: "Bootstrap-Admin-Template：基于 Bootstrap 5 的免费后台模板 Metis"
 name: "Bootstrap-Admin-Template"
 description: "Colorlib 出品的免费 Bootstrap 5 后台管理模板 Metis，内置仪表盘、表单、表格、图表与登录页成套页面，Vite 构建并全量自托管第三方资源。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:36:59+08:00
 author: "AIBOX"
 draft: false
 tags: ["后台模板", "Bootstrap", "Web", "开源"]

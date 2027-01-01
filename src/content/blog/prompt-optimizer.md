@@ -2,7 +2,7 @@
 title: "Prompt Optimizer：把一句粗糙提示词改写成结构化的好提示词"
 name: "Prompt Optimizer"
 description: "全面解析 Prompt Optimizer 的优化模式、多平台形态与 MCP 集成，帮助用户系统性提升提示词质量。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:34+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "提示词", "写作", "跨平台", "多模型"]

@@ -2,7 +2,7 @@
 title: "OpenCut：正在用 Rust 重写、面向多端的开源视频剪辑器"
 name: "OpenCut"
 description: "定位为剪映自托管替代的免费开源多端视频编辑器，现以 Rust 核心重写，规划插件架构、Editor API、MCP Server 与无头批量渲染。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:01:18+08:00
 author: "AIBOX"
 draft: false
 tags: ["视频创作", "视频编辑", "Web", "开源"]

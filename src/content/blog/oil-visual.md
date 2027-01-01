@@ -2,7 +2,7 @@
 title: "Oil Visual：一套墨线漫画风格贯穿所有文章配图"
 name: "Oil Visual"
 description: "用统一漫画墨线风格产出带短标签的解释图与透明背景角色、物件插画，让整篇内容的配图调性保持一致。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:13:13+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "插画", "配图", "漫画"]

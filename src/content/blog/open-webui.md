@@ -2,7 +2,7 @@
 title: "Open WebUI：可自托管的 AI 交互界面，数据与模型都在自己手里"
 name: "Open WebUI"
 description: "全面解析 Open WebUI 的自托管部署、多模型接入与扩展体系，帮助用户搭建属于自己的 AI 工作台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:32+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "自托管", "多模型", "Web", "RAG"]

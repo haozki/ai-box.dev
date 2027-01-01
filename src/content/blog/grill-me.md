@@ -2,7 +2,7 @@
 title: "Grill Me：写代码前反复盘问方案直到想清楚"
 name: "Grill Me"
 description: "让 AI 沿决策树一次一题地盘问你的方案，可查证的事实自行核实，只把真正需要拍板的决策留给你。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:12:27+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "方案设计", "提问"]

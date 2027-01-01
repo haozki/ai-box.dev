@@ -2,7 +2,7 @@
 title: "Ionicons：Ionic 出品的 1300+ 双风格开源图标集"
 name: "Ionicons"
 description: "Ionic 团队维护的开源图标集，1300 余枚图标每枚含 iOS 与 Material 两套风格，以 Web Component 按需加载 SVG，可独立于 Ionic 框架使用。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:40:03+08:00
 author: "AIBOX"
 draft: false
 tags: ["图标", "SVG", "Web Components", "开源"]

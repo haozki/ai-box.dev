@@ -2,7 +2,7 @@
 title: "ChatHub：一次提问看 20+ 模型同屏回答的多模型聚合客户端"
 name: "ChatHub"
 description: "全面解析 ChatHub 的多模型对比、全平台使用与 API 接入方式，帮助用户快速搭建多模型对比工作台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:25:51+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "多模型对话", "浏览器扩展", "桌面应用"]

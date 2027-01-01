@@ -2,7 +2,7 @@
 title: "Lovart：从一条提示词生成整套品牌套件的 AI 设计 Agent"
 name: "Lovart"
 description: "基于 MCoT 推理的 AI 设计 Agent 平台，在无限画布上从单条提示词生成 Logo、矢量图形与完整品牌营销素材，支持 Touch Edit 与 SVG 导出。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:00:28+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI 设计", "矢量图形", "品牌设计", "商业工具"]

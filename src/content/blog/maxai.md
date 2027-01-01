@@ -2,7 +2,7 @@
 title: "MaxAI：任意网页一键呼叫 GPT / Claude / Gemini 的侧边栏助手"
 name: "MaxAI"
 description: "全面解析 MaxAI 的网页嵌入、多模型对话与订阅方案，帮助用户评估浏览器里的 AI 生产力工具。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:11+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "多模型对话", "浏览器扩展", "写作助手", "订阅制"]

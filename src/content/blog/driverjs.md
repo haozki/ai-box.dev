@@ -2,7 +2,7 @@
 title: "driver.js：5KB 的零依赖页面引导库，高亮元素做产品导览"
 name: "driver.js"
 description: "零依赖的轻量 JavaScript 页面引导库，高亮任意元素、逐步弹出气泡说明，用于产品导览、新功能引导与上下文帮助，压缩后仅约 5KB。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:37:34+08:00
 author: "AIBOX"
 draft: false
 tags: ["页面引导", "JavaScript", "交互", "开源"]

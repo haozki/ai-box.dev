@@ -2,7 +2,7 @@
 title: "AstrBot：一站式 LLM 聊天机器人平台，把大模型接入你的 IM"
 name: "AstrBot"
 description: "全面解析 AstrBot 的机器人框架、平台适配与部署方式，帮助用户快速把大模型接入 QQ、微信、飞书等 IM 平台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:25:32+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "聊天机器人", "Agent", "框架"]

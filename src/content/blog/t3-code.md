@@ -2,7 +2,7 @@
 title: "T3 Code：开源编码 Agent 控制台，桌面/Web/手机统一调度 Claude Code、Codex 等"
 name: "T3 Code"
 description: "全面解析 T3 Code 的多端同屏、不捆绑 harness 与线程级 worktree 隔离，帮助用户统一管理已装的各类 Agent。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:23:19+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "编排", "移动端", "TypeScript"]

@@ -2,7 +2,7 @@
 title: "SyncCaster：采集网页或自写文章，统一转 Markdown 同步 17+ 博客平台"
 name: "SyncCaster"
 description: "Chrome 扩展，把网页采集或内置编辑器写作的内容统一转为 Markdown，一键同步到掘金、CSDN、知乎、公众号等 17+ 平台。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:36:00+08:00
 author: "AIBOX"
 draft: false
 tags: ["浏览器", "多平台分发", "Markdown"]

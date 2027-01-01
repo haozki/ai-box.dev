@@ -2,7 +2,7 @@
 title: "OpenHands：开源 AI 编码 Agent 平台，为开发者提供自托管控制中心"
 name: "OpenHands"
 description: "全面解析 OpenHands 的多 Agent 控制台、自动化工作流与沙箱执行，帮助团队把编码 Agent 变成常驻工程力量。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:21:59+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "编程", "开发工具"]

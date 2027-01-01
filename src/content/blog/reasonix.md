@@ -2,7 +2,7 @@
 title: "Reasonix：DeepSeek 原生的终端编码 Agent，围绕前缀缓存稳定性设计，可长期挂机运行"
 name: "Reasonix"
 description: "全面解析 Reasonix 的前缀缓存优化、Go 单二进制分发与逐轮 checkpoint，帮助开发者低成本长期挂机编码。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:23:09+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "CLI", "编程", "DeepSeek"]

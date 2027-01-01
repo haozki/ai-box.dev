@@ -2,7 +2,7 @@
 title: "Highlight.js：190+ 语言的零依赖语法高亮库"
 name: "Highlight.js"
 description: "零依赖的 JavaScript 语法高亮库，自动识别 190+ 种语言并着色，内置多种主题，浏览器与 Node 端通用，可按需构建减小体积。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:38:39+08:00
 author: "AIBOX"
 draft: false
 tags: ["代码高亮", "JavaScript", "文档站", "开源"]

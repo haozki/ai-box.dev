@@ -2,7 +2,7 @@
 title: "WeChat Article Skills：公众号选题到发布的 9 技能运营套件"
 name: "WeChat Article Skills"
 description: "覆盖选题、写稿、审稿、排版、配图、发布全流程的 9 个子技能，支持 OpenClaw、Claude Code、Cursor 与 Codex。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:15:07+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "公众号", "运营"]

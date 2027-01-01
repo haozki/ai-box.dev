@@ -2,7 +2,7 @@
 title: "Hypit：让 Agent 把爆款视频克隆成可复用的生成工作流"
 name: "Hypit"
 description: "以自研 SVML 语言描述视频结构，把画面、字幕与特效锚定到台词词位而非时间轴，让编码 Agent 把参考视频克隆成可批量变体的工作流。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T21:59:41+08:00
 author: "AIBOX"
 draft: false
 tags: ["视频创作", "AI Agent", "Skills", "开源"]

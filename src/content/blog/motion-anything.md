@@ -2,7 +2,7 @@
 title: "motion-anything：一句话生成动效页面，还能在页面上逐个组件改动画"
 name: "motion-anything"
 description: "本地优先、对话式的动效引擎，由编码 Agent 产出动效页面或视频，内置 403 套动效配方，支持在运行页面上按组件微调并导出多种格式。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:00:48+08:00
 author: "AIBOX"
 draft: false
 tags: ["动效", "AI Agent", "Web", "视频创作", "开源"]

@@ -2,7 +2,7 @@
 title: "宝玉 Skills：把公众号写作与内容创作流程装进 AI Agent"
 name: "Baoyu Skills"
 description: "宝玉分享的 25 个效率技能合集，覆盖公众号排版发布、AI 配图、Markdown 转换、封面与信息图制作等内容创作全流程。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:11:46+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "内容创作", "公众号", "效率"]

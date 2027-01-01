@@ -2,7 +2,7 @@
 title: "WebChatGPT：给 ChatGPT 等对话模型装上联网搜索"
 name: "WebChatGPT"
 description: "全面解析 WebChatGPT 的联网检索、Prompt 库与安装方式，帮助用户给对话模型补上实时信息能力。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:53+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "浏览器扩展", "联网搜索", "ChatGPT"]

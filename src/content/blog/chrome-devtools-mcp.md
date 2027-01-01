@@ -2,7 +2,7 @@
 title: "Chrome DevTools MCP：让编码 Agent 直接调试浏览器"
 name: "Chrome DevTools MCP"
 description: "Google 官方 MCP 服务与技能集合，把 Chrome DevTools 的调试、性能、无障碍与内存分析能力交给编码 Agent。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:11:48+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "MCP", "Skills", "Chrome", "调试"]

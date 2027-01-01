@@ -2,7 +2,7 @@
 title: "video-use：把素材丢进文件夹，用对话让 Agent 剪完视频"
 name: "video-use"
 description: "以 Agent Skill 形态接入 Codex 或 Claude Code 的视频剪辑工作流，素材放同一文件夹即可用自然语言去口癖、调色、加转场与烧字幕，输出 final.mp4。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:02:12+08:00
 author: "AIBOX"
 draft: false
 tags: ["视频创作", "视频编辑", "AI Agent", "Skills", "开源"]

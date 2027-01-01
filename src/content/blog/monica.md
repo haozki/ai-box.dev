@@ -2,7 +2,7 @@
 title: "Monica：聚合主流大模型的一站式 AI 助手，从浏览器做到桌面与 IDE"
 name: "Monica"
 description: "全面解析 Monica 的多模型聚合、全平台覆盖与国内版差异，帮助用户了解这款一站式 AI 助手的能力边界。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:26:31+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "多模型对话", "浏览器扩展", "订阅制"]

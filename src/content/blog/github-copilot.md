@@ -2,7 +2,7 @@
 title: "GitHub Copilot：GitHub 出品的 AI 编程助手，以 IDE 插件形式提供代码补全与聊天"
 name: "GitHub Copilot"
 description: "全面解析 GitHub Copilot 的补全、聊天与 Agent 模式及 GitHub 生态整合，帮助开发者融入日常开发流程。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:20:39+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "编程", "助手", "IDE"]

@@ -2,7 +2,7 @@
 title: "WeWrite：从热点抓取到微信草稿箱的公众号全流程 Skill"
 name: "WeWrite"
 description: "覆盖热点抓取、选题、写作、SEO、视觉 AI 配图、排版并直推微信草稿箱的公众号全流程技能。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:15:08+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "公众号", "写作"]

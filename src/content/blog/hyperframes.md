@@ -2,7 +2,7 @@
 title: "HyperFrames：用 HTML/CSS 写视频，原生面向 AI Agent 的开源框架"
 name: "HyperFrames"
 description: "HeyGen 官方开源的编程式视频框架，用熟悉的 HTML/CSS 描述画面、布局与动画并渲染成视频，原生为 AI Agent 调用设计，安装量达数百万。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T21:59:32+08:00
 author: "AIBOX"
 draft: false
 tags: ["视频生成", "HTML", "AI Agent", "开发者工具"]

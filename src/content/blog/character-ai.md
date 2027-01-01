@@ -2,7 +2,7 @@
 title: "Character.AI：和千万个虚拟角色聊天，消费级 AI 角色扮演平台"
 name: "Character.AI"
 description: "全面解析 Character.AI 的角色生态、订阅方案与使用方式，帮助用户了解这个 AI 角色聊天平台的玩法与边界。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:25:33+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "角色扮演", "虚拟陪伴", "订阅制", "聊天平台"]

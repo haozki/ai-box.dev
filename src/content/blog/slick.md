@@ -2,7 +2,7 @@
 title: "slick：经典的 jQuery 响应式轮播插件"
 name: "slick"
 description: "28.5K Star 的 jQuery 轮播插件，支持响应式断点、无限循环、自动播放、懒加载与主缩略图联动，是使用最广的传统轮播方案之一。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T22:43:05+08:00
 author: "AIBOX"
 draft: false
 tags: ["轮播", "jQuery", "JavaScript", "开源"]

@@ -2,7 +2,7 @@
 title: "UI/UX Pro Max：给 AI 装上跨平台 UI/UX 设计数据库"
 name: "UI/UX Pro Max"
 description: "内置 67 种 UI 风格、161 个行业配色、57 种字体配对与 99 条 UX 指南，支持 15 种技术栈的跨平台设计智能。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:14:26+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "设计", "UI", "UX"]

@@ -2,7 +2,7 @@
 title: "Claude-to-IM Skill：在 Telegram、Discord、飞书里远程指挥编码 Agent"
 name: "Claude-to-IM"
 description: "把 Claude Code / Codex 桥接到 IM 平台，支持从 Telegram、Discord、飞书聊天窗口远程派发编码任务。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:11:49+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "IM", "桥接", "远程控制"]

@@ -2,7 +2,7 @@
 title: "Remotion Best Practices：让 AI 按官方规范写 Remotion 视频代码"
 name: "Remotion Best Practices"
 description: "Remotion 官方视频制作最佳实践技能，把基于 React 的视频编码规范与技巧交给 AI，减少性能和兼容性问题。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:13:31+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "视频创作", "Remotion"]

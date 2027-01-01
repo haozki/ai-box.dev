@@ -2,7 +2,7 @@
 title: "AskManyAI：一次提问，并行对比 20+ 大模型的回答"
 name: "AskManyAI"
 description: "全面解析 AskManyAI 的多模型并行对话、套餐形态与适用场景，帮助用户用一次提问完成多模型交叉验证。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T17:25:31+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "多模型", "对话", "聚合平台"]

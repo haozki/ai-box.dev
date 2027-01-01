@@ -2,7 +2,7 @@
 title: "MonkeyCode：面向团队的开源企业级 AI 开发平台，云端环境与 AI 编码任务管理"
 name: "MonkeyCode"
 description: "全面解析 MonkeyCode 的云端开发环境、需求与任务管理、私有化部署能力，帮助工程团队把 AI 编码纳入可管理流程。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T18:21:05+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Agent", "编码助手", "自托管"]

@@ -2,7 +2,7 @@
 title: "Last30Days：一条命令汇总全网近 30 天讨论"
 name: "Last30Days"
 description: "并行检索 Reddit、X、YouTube、Hacker News 等 20+ 来源近 30 天讨论，按真实互动量排序并逐条带引用合成研究简报。"
-pubDate: 2027-01-01
+pubDate: 2027-01-01T19:13:11+08:00
 author: "AIBOX"
 draft: false
 tags: ["AI", "Skills", "深度研究", "多源检索", "舆情"]
