@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Prompt Optimizer：把一句粗糙提示词改写成结构化的好提示词 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Prompt Optimizer：把一句粗糙提示词改写成结构化的好提示词</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>提示词</span><span class="tag" data-astro-cid-qohuf6np>写作</span><span class="tag" data-astro-cid-qohuf6np>跨平台</span><span class="tag" data-astro-cid-qohuf6np>多模型</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>大家都知道提示词重要，但让每个人都学会写「角色 + 任务 + 约束 + 示例」的系统提示词并不现实。Prompt Optimizer 把这件事自动化：你负责说需求，它负责把提示词改写成完整、可复用的版本。</p>
+<h2 id="什么是-prompt-optimizer">什么是 Prompt Optimizer？</h2>
+<p>Prompt Optimizer 是一个开源的 AI 提示词优化工具，能把粗糙的提示词一键优化为精准提示词——从角色定义、任务拆解、输出约束到上下文注入做结构化改造。它支持系统与用户提示词双模式、多轮迭代、多结果对比评估，集成 OpenAI、Gemini、DeepSeek、Grok、智谱 AI 等多家模型；纯客户端处理、直连厂商，适合打磨提示词的开发者与内容创作者。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>多平台覆盖</strong>：Web 应用、桌面应用、Chrome 扩展、Docker 部署并行</li>
+<li><strong>图像生成模式</strong>：文生图（T2I）、图生图（I2I）与多图生成，支持风格迁移</li>
+<li><strong>高级测试模式</strong>：上下文变量管理、多轮对话测试、Function Calling 集成</li>
+<li><strong>MCP 集成</strong>：提供 <code>optimize-user-prompt</code>、<code>optimize-system-prompt</code>、<code>iterate-prompt</code> 三个工具，可接入 Claude Desktop 等 MCP 应用</li>
+<li><strong>可复用的收藏</strong>：带版本历史、可复现示例与来源绑定，支持本地导入与 Prompt Garden 导入</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>提示词工具通常分两类：</p>
+<ul>
+<li><strong>提示词库类</strong>：如 AiShort，帮你「找到现成的提示词」</li>
+<li><strong>提示词优化类</strong>：如 Prompt Optimizer，帮你「把想法改成好的提示词」</li>
+</ul>
+<p>两者并不冲突：可以先优化出自己满意的提示词，再沉淀成收藏反复使用。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="方式一docker">方式一：Docker</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">docker</span><span style="color:#9ECBFF"> run</span><span style="color:#79B8FF"> -d</span><span style="color:#79B8FF"> -p</span><span style="color:#9ECBFF"> 8081:80</span><span style="color:#79B8FF"> --restart</span><span style="color:#9ECBFF"> unless-stopped</span><span style="color:#9ECBFF"> linshen/prompt-optimizer</span></span></code></pre>
+<h3 id="方式二本地运行">方式二：本地运行</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pnpm</span><span style="color:#9ECBFF"> install</span><span style="color:#E1E4E8"> &#x26;&#x26; </span><span style="color:#B392F0">pnpm</span><span style="color:#9ECBFF"> dev</span></span></code></pre>
+<p>打开 Web 应用后，先在「模型管理」里配置一个可用的文本模型，输入原始提示词点击优化，即可在双栏对比中查看优化前后的版本。系统提示词模式适合优化角色设定，多结果对比模式则可以挑出更优的产出。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>从用户提示词开始</strong>：先把一句需求优化成结构清晰的用户提示词，再考虑系统提示词</li>
+<li><strong>多迭代几轮</strong>：把第一版结果再喂回去继续优化，通常会明显改善</li>
+<li><strong>对比评估</strong>：同一提示词让不同模型各优化一版，比较哪版更符合预期</li>
+<li><strong>接入 MCP</strong>：在 Claude Desktop 等支持 MCP 的应用里直接调用优化能力</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>许可为 <strong>AGPL-3.0</strong>：可自由使用、修改与商用，但若做成面向他人的网站或服务须公开源代码（早期曾用 MIT / ISC，后迁移）</li>
+<li>站点族：在线优化器 <code>prompt.always200.com</code>、文档与 Prompt Garden 等均在 always200.com 下</li>
+<li>GitHub Stars 约 36.1K（2026-10 快照）</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Prompt Optimizer 把「提示词工程」从一门手艺变成了一个可以反复使用的工具：输入粗糙想法，得到结构完整的提示词，并能版本化收藏、接入 MCP 工作流。想系统提升提示词质量的人，值得把它放进工具箱。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Open WebUI：可自托管的 AI 交互界面，数据与模型都在自己手里 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Open WebUI：可自托管的 AI 交互界面，数据与模型都在自己手里</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>自托管</span><span class="tag" data-astro-cid-qohuf6np>多模型</span><span class="tag" data-astro-cid-qohuf6np>Web</span><span class="tag" data-astro-cid-qohuf6np>RAG</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>不想把对话记录和文件交给云端？给团队搭一个「自己的 ChatGPT 网页版」，是不少人的第一反应。Open WebUI 就是这类需求里最成熟的开源自托管界面：一个网页，接上本地或云端任意模型，数据留在自己机器上。</p>
+<h2 id="什么是-open-webui">什么是 Open WebUI？</h2>
+<p>Open WebUI 是一个可自托管的 AI 交互界面，可连接 Ollama、OpenAI、Anthropic 等本地或云端任意兼容模型，支持语音、视觉、检索增强（RAG）、图像生成与联网搜索。数据与模型完全由自己掌握，可用 Python 扩展功能，适合个人搭建私人 AI 工作台，也支持企业级 SSO、RBAC 与本地化部署。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>一条命令启动</strong>：<code>pip install open-webui</code> 即可，Docker 同样开箱即用</li>
+<li><strong>三层扩展体系</strong>：Tools 赋予模型新能力、Functions 改写平台行为、Pipelines 做 UI 无关的插件框架</li>
+<li><strong>社区资源丰富</strong>：社区库可共享提示词、模型、工具与函数，官网社区成员 50 万+</li>
+<li><strong>多模态齐备</strong>：语音、视觉、RAG、图像生成、联网搜索开箱可用</li>
+<li><strong>企业能力</strong>：SSO、RBAC、审计日志、数据驻留，支持本地与气隙部署</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>同样面向「多模型 AI 客户端」的用户，可以这样选：</p>
+<ul>
+<li><strong>Open WebUI</strong>：自托管 Web 服务，可多用户、可扩展，适合团队与内网</li>
+<li><strong>Chatbox</strong>：桌面原生应用，本地优先，适合个人单机使用</li>
+</ul>
+<p>Open WebUI 的优势在于：浏览器访问即可用、可多人共用、扩展能力强。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="方式一pip-安装">方式一：pip 安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> open-webui</span></span>
+<span class="line"><span style="color:#B392F0">open-webui</span><span style="color:#9ECBFF"> serve</span></span></code></pre>
+<h3 id="方式二docker">方式二：Docker</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">docker</span><span style="color:#9ECBFF"> run</span><span style="color:#79B8FF"> -d</span><span style="color:#79B8FF"> -p</span><span style="color:#9ECBFF"> 3000:8080</span><span style="color:#79B8FF"> -v</span><span style="color:#9ECBFF"> open-webui:/app/backend/data</span><span style="color:#79B8FF"> --name</span><span style="color:#9ECBFF"> open-webui</span><span style="color:#9ECBFF"> ghcr.io/open-webui/open-webui:main</span></span></code></pre>
+<p>启动后访问 <code>http://localhost:8080</code> 注册管理员账号，在设置里添加模型连接——指向本机 Ollama，或填入 OpenAI / Anthropic 等服务的 API Key——即可开始对话。需要更多能力时，从社区库一键安装提示词、工具与函数。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>本地模型优先</strong>：搭配 Ollama 做隐私对话，云端模型处理复杂任务</li>
+<li><strong>知识库补私有数据</strong>：把团队文档接入 RAG，比往提示词里塞资料更稳</li>
+<li><strong>按需装工具</strong>：联网搜索、代码执行、图像生成通过 Tools / Functions 挂载</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li><strong>许可非标准</strong>：当前代码库包含「Open WebUI License + 保留 Open WebUI 品牌的要求」，并混有历史贡献者的原许可，条款详见仓库中的 <code>LICENSE_HISTORY</code> / <code>LICENSE_NOTICE</code></li>
+<li>官网称 398M+ 下载量、501K+ 社区成员（官网口径，2026-10 快照）；GitHub Stars 约 153.8K</li>
+<li>配套生态：官方组织还有 <code>mcpo</code>（MCP-to-OpenAPI 代理）、<code>pipelines</code>、<code>open-terminal</code>、<code>desktop</code> 等</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Open WebUI 是「自托管 AI 界面」里少见的全能选手：安装简单、模型不限、扩展自由，还能撑起小型团队的多用户使用。如果你想真正拥有一套数据在自己手里的 AI 工作台，它几乎是绕不开的起点。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

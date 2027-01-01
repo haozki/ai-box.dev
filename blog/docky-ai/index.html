@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Docky AI：用 @group 让多个模型同屏作答的侧边栏助手 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Docky AI：用 @group 让多个模型同屏作答的侧边栏助手</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>多模型对话</span><span class="tag" data-astro-cid-qohuf6np>浏览器扩展</span><span class="tag" data-astro-cid-qohuf6np>写作助手</span><span class="tag" data-astro-cid-qohuf6np>文生图</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>大多数侧边栏助手都是「问一个模型、得一个答案」。Docky AI 加了一点新东西：在输入框里 @ 一下，把多个模型拉进同一场对话，同屏给出各自答案。对于常要做方案对比的人来说，这个交互很省事。</p>
+<h2 id="什么是-docky-ai">什么是 Docky AI？</h2>
+<p>Docky AI 是一款浏览器侧边栏多模型 AI 助手（docky.ai），把 GPT、Claude、Gemini 等 12+ 模型聚合进同一个侧边栏，支持 @mention 多模型同屏对比作答。它覆盖网页与 PDF / Word / PPT 总结、OCR 图文提取、邮件写作与语法润色、AI 文生图（Flux / DALL·E / SDXL / Ideogram）以及搜索结果增强。按 Cmd/Alt+K 即可唤出。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>@group 多模型同屏对比</strong>：输入 <code>@gpt</code>、<code>@claude</code>、<code>@gemini</code> 可同时提问，并排比较各家答案挑最优</li>
+<li><strong>阅读写作全覆盖</strong>：网页 / PDF / Word / PPT 一键总结、OCR 图文提取、邮件撰写、语法润色、划词翻译续写</li>
+<li><strong>一站式文生图</strong>：同侧边栏切换 Flux / DALL·E / SDXL / Ideogram 出图</li>
+<li><strong>搜索增强</strong>：在侧边栏内增强 Google / Bing 搜索结果</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>同类产品不少（Sider、Monica、MaxAI、ChatsNow、WebChatGPT 等），Docky AI 的差异化主要在<strong>交互方式</strong>上：用 @mention 把多模型对比做成一种「对话内的操作」，而不是另开对比页面。团队多模型路由第三方模型，不自训底座。</p>
+<h2 id="快速上手">快速上手</h2>
+<ol>
+<li>在浏览器安装 Docky 扩展并登录</li>
+<li>任意网页按 <code>Cmd/Alt+K</code> 唤出侧边栏</li>
+<li>选中文本可解释、翻译、续写；输入 <code>@gpt @claude</code> 可让多模型同屏作答</li>
+<li>需要出图时切换到图像功能，选择 Flux 等模型</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>多模型对比</strong>：方案选型、关键问题用 @group 一次问 2~3 个模型，交叉比对</li>
+<li><strong>文档处理</strong>：把 PDF / Word / PPT 丢进侧边栏做摘要与要点提取</li>
+<li><strong>划词即用</strong>：阅读外文资料时直接选中文本翻译、解释或续写</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>闭源商业工具，采用 Freemium 订阅（具体档位以官网为准）</li>
+<li>官方没有公开源码仓库，多模型能力依赖第三方模型路由</li>
+<li>注意与同名项目区分：Linux 桌面的 Docky（GTK dock）、<code>j0u1/docky</code>（Docker 配置搜索）都不是这个项目</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Docky AI 把「多模型对比」变成了侧边栏里的一个 @ 操作，同时覆盖总结、写作、翻译、文生图等高频场景。如果你希望浏览器里常驻一个多面手，又喜欢同屏看多家答案，它可以是一个省心的选择。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 
