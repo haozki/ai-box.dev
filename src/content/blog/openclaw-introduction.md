@@ -6,6 +6,7 @@ pubDate: 2026-06-19
 author: "AIBOX"
 draft: false
 tags: ["AI", "个人助手", "本地化", "开源"]
+icon: "/icons/openclaw.png"
 ---
 
 在 AI 工具日益云端化的今天，数据隐私和自主可控成为越来越多用户关注的焦点。OpenClaw 作为一个本地优先的个人 AI 助手，让你在自己的设备上运行完整的 AI 系统，真正实现数据不离手。

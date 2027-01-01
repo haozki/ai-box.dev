@@ -12,6 +12,7 @@ const blog = defineCollection({
     author: z.string().default('AIBOX'),
     draft: z.boolean().default(false),
     tags: z.array(z.string()).default([]),
+    icon: z.string().optional(),
   }),
 });
 

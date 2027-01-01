@@ -6,6 +6,7 @@ pubDate: 2026-06-17
 author: "AIBOX"
 draft: false
 tags: ["AI", "编程工具", "OpenAI", "Codex"]
+icon: "/icons/codex.png"
 ---
 
 随着 GPT-5-Codex 模型的发布，OpenAI 在代码生成与自动化编程领域再次树立了新的标杆。Codex 不仅在上下文理解能力上有了质的飞跃，其独立任务执行能力更是达到了惊人的 7 小时时长。
