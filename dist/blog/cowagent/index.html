@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>CowAgent：开源超级 AI 助理与 Agent Harness，多智能体、长期记忆与多通道接入 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>CowAgent：开源超级 AI 助理与 Agent Harness，多智能体、长期记忆与多通道接入</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>Bot</span><span class="tag" data-astro-cid-qohuf6np>Multi-Agent</span><span class="tag" data-astro-cid-qohuf6np>MCP</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>想要一个常驻本机或服务器、能在微信飞书钉钉里随时应答、还会自己拆解任务、记长期记忆、组团队干活的私人助理？CowAgent 前身是知名的 chatgpt-on-wechat，2026 年正式升级更名为 CowAgent，从「微信机器人」进化成了一套完整的 Agent Harness。</p>
+<h2 id="什么是-cowagent">什么是 CowAgent？</h2>
+<p>CowAgent 是 zhayujie 开源的超级 AI 助理与 Agent Harness（MIT，约 47K Star）：能理解复杂任务并自主分解执行，内置文件、终端、浏览器、定时任务、联网搜索等 10+ 工具并支持 MCP；具备三层长期记忆与自动整理的知识库，可组建多智能体团队分工协作，并通过 Skill Hub 一键安装或对话创造技能。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>多智能体团队</strong>：创建多个 Agent 组成团队，成员各有独立记忆、能力与知识，分工完成复杂任务</li>
+<li><strong>三层长期记忆</strong>：上下文 → 天级 → 核心三层架构，每日「梦境蒸馏」自动整理为长期记忆与叙事日记</li>
+<li><strong>多通道接入</strong>：单个实例同时接入 Web 控制台、微信、飞书、钉钉、企微、QQ、公众号、Telegram、Slack、Discord</li>
+<li><strong>一键安装</strong>：安装脚本自动完成依赖、配置与启动，Web 控制台（<code>http://localhost:9899</code>）统一管理模型、渠道与技能</li>
+<li><strong>工具与技能扩展</strong>：10+ 内置工具 + MCP 协议，Skill Hub 一键装技能</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>IM 助理与 Agent 平台里：</p>
+<ul>
+<li><strong>对话助理型</strong>：如 <a href="/blog/cowagent/">CowAgent</a>、<a href="/blog/weclaw/">WeClaw</a>，核心是把 AI 接进日常聊天渠道、随时应答并逐步积累记忆</li>
+<li><strong>研发编排型</strong>：如 <a href="/blog/paperclip/">Paperclip</a>、<a href="/blog/buzz/">Buzz</a>，核心面向工程团队的目标/代码协作</li>
+</ul>
+<p>CowAgent 的差异化在于「从 chatgpt-on-wechat 沉淀而来的多渠道接入成熟度 + 多智能体团队 + 三层记忆蒸馏」，非常适合个人和小团队搭建一个全渠道、长期陪伴的私有 AI 助理。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="一键安装">一键安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">bash</span><span style="color:#9ECBFF"> &#x3C;(</span><span style="color:#B392F0">curl</span><span style="color:#79B8FF"> -fsSL</span><span style="color:#9ECBFF"> https://cdn.link-ai.tech/code/cow/run.sh)</span></span></code></pre>
+<h3 id="配置模型与渠道">配置模型与渠道</h3>
+<ol>
+<li>安装启动后访问 <code>http://localhost:9899</code> 进入 Web 控制台</li>
+<li>在控制台填写模型 API Key，并接入需要的消息通道（微信 / 飞书 / 钉钉等）</li>
+<li>在技能广场搜索技能，用 <code>/skill install &#x3C;名称></code> 一键安装</li>
+<li>需要分工时，在控制台创建多个 Agent 组成团队并分配职责</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>从单 Agent 起步</strong>：先把一个助理和常用渠道跑顺，再逐步加成员组团队</li>
+<li><strong>重视记忆整理</strong>：三层记忆与梦境蒸馏需要一定运行时间，长期用下来优势才明显</li>
+<li><strong>按需装技能</strong>：技能广场按场景安装，避免一次性加载过多影响响应</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>项目前身为 <code>chatgpt-on-wechat</code>，2026-04-13 更名 CowAgent，旧 GitHub 地址会自动重定向</li>
+<li>商业侧由 LinkAI（link-ai.tech）提供云端托管与企业级支持，开源版可完全自建</li>
+<li>同作者相关项目还有 cow-skill-hub（开源技能广场）、bot-on-anything、AgentMesh（多智能体框架）</li>
+<li>接入公众号、企微等渠道需按各平台要求配置相应凭证与回调</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>CowAgent 把一个全渠道聊天机器人升级成了带多智能体、长期记忆与技能生态的 Agent Harness。想在本机或服务器上养一个 7×24、跨微信飞书钉钉随时可召唤的私有助理，它是最成熟的开源方案之一。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Paperclip：开源 AI 智能体团队编排平台，以看板方式为目标指派 Agent、分配预算并追踪工作与成本 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Paperclip：开源 AI 智能体团队编排平台，以看板方式为目标指派 Agent、分配预算并追踪工作与成本</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>多智能体</span><span class="tag" data-astro-cid-qohuf6np>平台</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>让 Agent 真正「上班」，光能跑任务还不够：得有人定目标、分配预算、审批动作、看花了多少钱、按组织层级管理。Paperclip 把自己定位成「Agent 的公司」——若 OpenClaw 是员工，Paperclip 就是公司：把一组 Agent 当团队成员管理，按目标而非逐条指令来推进。</p>
+<h2 id="什么是-paperclip">什么是 Paperclip？</h2>
+<p>Paperclip 是 paperclipai 开源的 AI 智能体团队编排平台（MIT，约 100K Star），由 Node.js 服务与 React 界面组成：把一组 AI Agent 当作团队成员管理，可设定业务目标、为每个 Agent 单独选择模型与运行框架、分配预算并审批，从统一看板追踪任务进度与成本。适合希望把 Agent 真正投入业务运行的团队自托管使用。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>目标驱动</strong>：主流程是「设定目标 → 组建团队 → 审批运行」，按下目标而非拉取请求来管理</li>
+<li><strong>Agent 独立配置</strong>：每个 Agent 可单独指定模型与运行框架（harness）</li>
+<li><strong>组织与治理</strong>：内置组织架构、预算、治理与目标对齐机制</li>
+<li><strong>自托管</strong>：无需 Paperclip 账号，数据与流程自主掌控</li>
+<li><strong>成本可视化</strong>：统一看板追踪各 Agent 的任务进度与花费</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>Agent 编排平台里，<a href="/blog/buzz/">Buzz</a> 侧重「人与 Agent 平等协作的房间」，<a href="/blog/octop/">Octop</a> 侧重「多用户与工作区后端隔离」，而 Paperclip 的独特点是「<strong>公司化的目标 / 预算 / 治理层</strong>」：</p>
+<ul>
+<li>官方自述：「若 OpenClaw 是员工，Paperclip 就是公司」</li>
+<li>与 <a href="/blog/monkeycode/">MonkeyCode</a>、<a href="/blog/openhands/">OpenHands</a> 相比，Paperclip 更偏业务目标与成本治理，而非具体开发环境</li>
+</ul>
+<p>适合已经有一批 Agent、需要把它们纳入预算与审批体系来规模化运营的团队。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="本地初始化">本地初始化</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> paperclipai@latest</span><span style="color:#9ECBFF"> onboard</span><span style="color:#79B8FF"> --yes</span></span></code></pre>
+<h3 id="创建目标与团队">创建目标与团队</h3>
+<ol>
+<li>运行上述命令完成本地初始化（默认绑定本机回环地址）</li>
+<li>浏览器打开 Web 控制台，新建业务目标、添加 Agent 并为每个 Agent 指定模型与运行框架</li>
+<li>给 Agent 分配预算并指派任务，在看板上跟踪进度与花费，逐步审批推进目标</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>从单一目标试点</strong>：先跑通一个目标与两三个 Agent，再扩展到完整组织架构</li>
+<li><strong>设好预算上限</strong>：给每个 Agent 配预算与审批门槛，避免无人值守时成本失控</li>
+<li><strong>按角色选模型与框架</strong>：不同岗位配不同能力与价位的模型，兼顾效果与成本</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>开源 MIT，创建于 2026-03-02，文档见 <a href="https://docs.paperclip.ing">docs.paperclip.ing</a></li>
+<li>需自备模型 API Key（支持 Anthropic、OpenAI、OpenRouter 等）；官方另提供云端版等待名单</li>
+<li>自托管部署时注意 Web 控制台的访问控制与密钥保管</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Paperclip 补上了 Agent 规模化落地最缺的一层：目标、组织、预算、审批与成本看板。如果你已经不满足于「让一个 Agent 跑任务」，而是想带一支有预算、有治理的 Agent 团队，Paperclip 是很契合的框架。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

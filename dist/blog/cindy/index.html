@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cindy：开源 AI Agent 客户端，桌面与手机同用，可切换 Claude Code、Codex、Pi 引擎 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Cindy：开源 AI Agent 客户端，桌面与手机同用，可切换 Claude Code、Codex、Pi 引擎</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>桌面端</span><span class="tag" data-astro-cid-qohuf6np>移动端</span><span class="tag" data-astro-cid-qohuf6np>TypeScript</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>在电脑前开了一个 Agent 任务，出门就想接着看进度、补一句话；更麻烦的是，同一个任务有时想用 Claude Code，有时又想换 Codex，换了就得从头重来。Cindy 把「电脑当服务端、手机续聊」和「任务中途换引擎并交接上下文」做成了同一套开源客户端。</p>
+<h2 id="什么是-cindy">什么是 Cindy？</h2>
+<p>Cindy 是 makecindy 开源的 AI Agent 客户端（Apache-2.0，约 11.9K Star），桌面端与 iOS / Android 共用同一会话，可驱动 Claude Code、Codex、Pi 执行编码与日常工作，任务中途可换引擎并交接上下文。它支持 Lead+Workers 并行、独立 Git worktree、远程桌面、浏览器与电脑操作、定时自动化、持久记忆、Skills 与 SkillHub、MCP，并接入微信、飞书、钉钉、Slack、Telegram、Discord 等聊天渠道。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>多端同一会话</strong>：电脑当服务端，手机续聊、看文件，内置远程桌面可直接操作电脑</li>
+<li><strong>中途换引擎</strong>：Claude Code / Codex / Pi 随客户端安装，换 harness 时交接已有上下文</li>
+<li><strong>Lead + Workers 并行</strong>：主 Agent 拆活给 Worker，本地 Worker 可选独立 Git worktree，混合引擎并设 reviewer / tester</li>
+<li><strong>跟进 PR</strong>：GitHub / GitLab 的 CI 失败、评审意见与合并冲突在后台持续处理</li>
+<li><strong>不止编码</strong>：computer use 操作桌面应用、内置浏览器、生成 Office 文档与图像视频、语音对话</li>
+<li><strong>自动化与扩展</strong>：cron / interval / webhook 定时任务、持久记忆、SkillHub、插件与 MCP</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>多端 Agent 控制台是近期热点，可横向参照：</p>
+<ul>
+<li><strong>并行 worktree 型</strong>：如 <a href="/blog/orca/">Orca</a>、<a href="/blog/paseo/">Paseo</a>，强调一条提示扇出多个 Agent 对比</li>
+<li><strong>多端同会话 + 换引擎型</strong>：如 Cindy，强调手机与电脑接力、中途切换 harness 且保留上下文</li>
+</ul>
+<p>同层的还有 <a href="/blog/t3-code/">T3 Code</a>。Cindy 的差异点是「换引擎不丢上下文 + computer use 操作桌面 + 自带远程桌面」，更像一个随身的全能 Agent 遥控器。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<p>桌面端（Electron）与移动端（Expo / React Native）可从 <a href="https://cindy.app/download">cindy.app/download</a> 下载。开发者从源码运行需 Node.js ≥ 22.13、pnpm 11.x 与 Git LFS：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> clone</span><span style="color:#9ECBFF"> https://github.com/makecindy/cindy.git</span></span>
+<span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> cindy</span></span>
+<span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> lfs</span><span style="color:#9ECBFF"> pull</span></span>
+<span class="line"><span style="color:#B392F0">pnpm</span><span style="color:#9ECBFF"> install</span></span></code></pre>
+<h3 id="开始一个跨端任务">开始一个跨端任务</h3>
+<ol>
+<li>安装后登录 Cindy 账号（或在登录页选 <strong>Skip Sign-In</strong> 走纯本地模式）</li>
+<li>接入已有 Claude / ChatGPT 订阅或自备 API Key，新建任务并选工作目录</li>
+<li>同一账号在手机端打开，即可接着同一任务续聊、看文件或远程操作桌面</li>
+<li>需要并行开发时，启用 Lead + Workers 并给 Worker 分配独立 worktree 与 reviewer</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先确定主引擎</strong>：把最常用的 Claude Code / Codex 配好，再体验中途切换的上下文交接</li>
+<li><strong>手机端用于跟进与审批</strong>：长任务在电脑跑，通勤时用手机看进度、补指令，效率最高</li>
+<li><strong>并行任务开独立 worktree</strong>：多个 Worker 同时改代码时务必隔离工作树，避免互相覆盖</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>仓库只包含桌面/移动<strong>客户端</strong>（pnpm monorepo：<code>apps/desktop</code>、<code>apps/mobile</code>、<code>packages/*</code>），后端服务在另一仓库、未包含其中；不登录可纯本地使用，但依赖服务端的能力不可用</li>
+<li>大陆网络访问 <code>cindy.app</code> 会 302 到 <code>cindy.cn/region-notice</code>——官方分国际版与国内版（README 的 <code>--region=cn|global</code>）</li>
+<li>官方构建带 TapDB 使用统计（设置里可关，本地模式不上报），不含对话、提示词与文件数据</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Cindy 把「跨端接力」和「引擎可换」这两个高频痛点放在了同一个开源客户端里，再叠上并行 Worker、computer use 与多 IM 接入。如果你经常在电脑和手机之间切换、又不想被单一 Agent 引擎绑死，Cindy 很值得试。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

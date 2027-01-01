@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>CodePilot：多模型 AI Agent 桌面客户端，支持 MCP 与手机远程控制 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>CodePilot：多模型 AI Agent 桌面客户端，支持 MCP 与手机远程控制</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>桌面应用</span><span class="tag" data-astro-cid-qohuf6np>MCP</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>一个桌面 Agent，如果能随时切换十几家模型、装技能、连 MCP，还能从 Telegram 或微信用手机远程发指令，就等于把「办公室里的 AI 工位」随身带着走。CodePilot 正是这样一款 Electron + Next.js 构建的多模型 Agent 桌面客户端。</p>
+<h2 id="什么是-codepilot">什么是 CodePilot？</h2>
+<p>CodePilot 是 op7418 开源的多模型 AI Agent 桌面客户端（BSL-1.1，约 6.5K Star），可连接 Anthropic、OpenRouter、Bedrock、智谱 GLM、Kimi、Ollama 等 17+ 提供商，对话中随时切换模型且不丢上下文。它支持 MCP 服务器、自定义与市场技能、远程桥接（Telegram / 飞书 / Discord / QQ / 微信）及手机远程控制，并内置生成式 UI 与媒体工作室。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>17+ 提供商、切换不丢上下文</strong>：对话中途换模型，保留已有对话脉络</li>
+<li><strong>助手工作区</strong>：人格文件、持久记忆、每日签到，可养成一个长期助手</li>
+<li><strong>远程桥接</strong>：从 Telegram / 飞书 / Discord / QQ / 微信控制桌面 Agent</li>
+<li><strong>技能与 MCP</strong>：支持自定义技能、技能市场与 MCP 服务器扩展</li>
+<li><strong>会话检查点</strong>：支持暂停 / 恢复 / 回退检查点，本地 SQLite 存储</li>
+<li><strong>生成式 UI 与媒体工作室</strong>：内置 Gemini 生图等能力</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>多模型 Agent 桌面客户端里，<a href="/blog/cherry-studio/">Cherry Studio</a> 走「知识库 + 工作台」路线，<a href="/blog/aionui/">AionUi</a> 主打「本地多 CLI + 定时自动化」，而 CodePilot 的侧重是：</p>
+<ul>
+<li><strong>模型自由 + 远程桥接</strong>：17+ 提供商随时切换，多个 IM 渠道远程遥控桌面 Agent</li>
+<li><strong>人格与技能体系</strong>：把助手当长期伙伴来养成，配合技能市场与检查点回退</li>
+</ul>
+<p>如果你的核心诉求是「手机/IM 远程指挥一台桌面多模型 Agent」，CodePilot 会更对味。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装客户端">安装客户端</h3>
+<p>从 <a href="https://github.com/op7418/CodePilot/releases">GitHub Releases</a> 下载 macOS / Windows / Linux 桌面安装包并安装。</p>
+<h3 id="配置模型并开始对话">配置模型并开始对话</h3>
+<ol>
+<li>打开客户端，在设置中添加 AI 提供商的 API Key（如 Anthropic、智谱 GLM 或本地 Ollama）</li>
+<li>新建会话，通过 <code>@</code> 调用技能，或直接用自然语言下达任务</li>
+<li>需要手机控制时，在远程桥接中绑定 Telegram / 飞书等渠道，随后即可远程追加指令、查看运行状态</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>善用检查点</strong>：执行多步改动前留一个检查点，回退比重做省事</li>
+<li><strong>给助手写人格文件</strong>：明确输出风格与偏好，长期对话体验更稳定</li>
+<li><strong>远程渠道加白名单</strong>：绑定 IM 遥控时限制可触发的用户，避免误操作</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>许可为 <strong>Business Source License 1.1</strong>：个人 / 学术 / 非商用免费且不受限，商用需单独授权；变更日期 2029-03-16 后转为 Apache-2.0。源码公开但非 OSI 标准开源许可</li>
+<li>远程控制依赖桌面端保持在线，电脑关机后无法响应手机指令</li>
+<li>接入多家提供商时需自行管理各平台密钥与计费</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>CodePilot 把「多模型自由切换 + 技能/MCP 扩展 + IM 远程遥控」装进了一个桌面客户端，适合想拥有一台可随时从手机指挥的多模型 Agent 的用户。商用场景请先核对 BSL-1.1 的授权要求。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

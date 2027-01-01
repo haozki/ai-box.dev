@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>OpenHands：开源 AI 编码 Agent 平台，为开发者提供自托管控制中心 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>OpenHands：开源 AI 编码 Agent 平台，为开发者提供自托管控制中心</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>编程</span><span class="tag" data-astro-cid-qohuf6np>开发工具</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>把编码 Agent 当成「常驻团队」而不是「临时工具」，需要的不只是一个能聊天的界面：还得有统一调度台、能接 Slack/GitHub/Linear、按日程或 Webhook 自动触发、在沙箱里安全执行。OpenHands 前身是 OpenDevin，如今已发展成一套自托管的编码 Agent 控制中心。</p>
+<h2 id="什么是-openhands">什么是 OpenHands？</h2>
+<p>OpenHands 是面向编码 Agent 的自托管开发控制中心（MIT，约 88K Star），可同时调度 OpenHands、Claude Code、Codex、Gemini 等任意 ACP 兼容 Agent，在本地、远程与云端后端运行。它支持把日常任务编排为自动化工作流，连接 Slack、GitHub、Linear 等工具，按日程或 Webhook 触发，让编码 Agent 成为常驻的工程团队。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>Agent Canvas</strong>：统一调度多后端、多框架 Agent 的自托管控制台</li>
+<li><strong>自动化工作流</strong>：连接 Slack / GitHub / Linear，按日程或 Webhook 触发任务</li>
+<li><strong>自带开源 Agent</strong>：提供 OpenHands Agent，同时可接入任意第三方 ACP Agent</li>
+<li><strong>多后端运行</strong>：本地、远程与云端后端灵活选择，配合沙箱执行</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>团队级 Agent 平台里，<a href="/blog/monkeycode/">MonkeyCode</a> 偏「在线云端开发环境 + 需求管理」，<a href="/blog/paperclip/">Paperclip</a> 偏「目标与预算看板」，而 OpenHands 的特点是：</p>
+<ul>
+<li><strong>ACP 兼容 + 自动化工作流</strong>：不限于自家 Agent，重点在把任意 Agent 接进 Slack/GitHub/Linear 并定时/事件触发</li>
+<li><strong>老牌开源积累</strong>：前身 OpenDevin，社区与工程沉淀较久</li>
+</ul>
+<p>想把「修 issue、跑巡检、定时处理 PR」这类 recurring 工作交给常驻 Agent，OpenHands 的自动化编排是很合适的载体。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="docker-启动">Docker 启动</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">docker</span><span style="color:#9ECBFF"> run</span><span style="color:#79B8FF"> -it</span><span style="color:#79B8FF"> --rm</span><span style="color:#79B8FF"> --pull=always</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#79B8FF">  -e</span><span style="color:#9ECBFF"> SANDBOX_RUNTIME_CONTAINER_IMAGE=docker.all-hands.dev/all-hands-ai/runtime:latest</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#79B8FF">  -e</span><span style="color:#9ECBFF"> LOG_TO_FILE=</span><span style="color:#79B8FF">true</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#79B8FF">  -v</span><span style="color:#9ECBFF"> /var/run/docker.sock:/var/run/docker.sock</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#79B8FF">  -v</span><span style="color:#9ECBFF"> ~/.openhands-state:/.openhands-state</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#79B8FF">  -p</span><span style="color:#9ECBFF"> 3000:3000</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#9ECBFF">  docker.all-hands.dev/all-hands-ai/openhands:latest</span></span></code></pre>
+<h3 id="配置模型并新建会话">配置模型并新建会话</h3>
+<ol>
+<li>容器启动后在浏览器打开 <code>http://localhost:3000</code></li>
+<li>配置 LLM 提供商，新建会话并用自然语言描述开发任务</li>
+<li>Agent 在沙箱中自动读写代码、执行命令、运行测试并反馈；把常见任务保存为自动化工作流按日程或 Webhook 触发</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>沙箱隔离必开</strong>：给 Agent 容器化运行环境，限制其对宿主机的访问</li>
+<li><strong>从高频重复任务切入</strong>：如每日依赖检查、issue 初筛，更容易体现自动化价值</li>
+<li><strong>接好通知渠道</strong>：连上 Slack / GitHub，任务结果与审批能及时触达团队</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>前身 OpenDevin，组织由 <code>All-Hands-AI</code> 更名为 <code>OpenHands</code>，两者指向同一仓库</li>
+<li>Docker 部署需要挂载 <code>docker.sock</code> 以拉起沙箱运行时，注意相应的宿主机权限风险</li>
+<li>自动化工作流会真实改动仓库与发起操作，触发条件与权限要配置谨慎</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>OpenHands 把编码 Agent 升级为一套可自托管、可编排、可自动触发的「常驻工程控制中心」，且兼容 ACP 生态、不锁定单一 Agent。适合想把重复性开发工作系统化交给 Agent 团队的开发者与团队。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

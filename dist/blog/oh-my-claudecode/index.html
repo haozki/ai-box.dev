@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>oh-my-claudecode：Claude Code 的团队优先多智能体编排层，内部分发 19 个 Agent、47 个技能与 55 个 MCP 工具 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>oh-my-claudecode：Claude Code 的团队优先多智能体编排层，内部分发 19 个 Agent、47 个技能与 55 个 MCP 工具</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>CLI</span><span class="tag" data-astro-cid-qohuf6np>多智能体</span><span class="tag" data-astro-cid-qohuf6np>Claude-Code</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>Claude Code 单兵作战已经很强，但遇到大型任务，一个人排队做还是慢。oh-my-claudecode 给它加了一层「团队编排」：把复杂任务拆给多个子代理分工并行，内置 19 个专用代理、47 个技能与 55 个 MCP 工具，还能协调 Claude、Gemini、Codex 三家 CLI 一起干活。</p>
+<h2 id="什么是-oh-my-claudecode">什么是 oh-my-claudecode？</h2>
+<p>oh-my-claudecode 是 Yeachan-Heo 开源的 Claude Code 多智能体编排 CLI + 插件（MIT，约 39.5K Star）。它提供<strong>终端 CLI（<code>omc</code>）与会话内技能（<code>/...</code>）两套界面</strong>，把复杂任务拆给多个子代理分工执行；内部包含 19 个专用代理、47 个技能与 55 个 MCP 工具，覆盖规划、钩子、HUD、通知与代码图谱等环节。产品本体是可独立运行的 CLI，npm 安装后不必依附 Claude Code。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>双界面并存</strong>：终端 <code>omc</code> 命令与 Claude Code 会话内斜杠技能两套入口，可独立安装使用</li>
+<li><strong>丰富的内部分发</strong>：19 个专用 agent、47 个 skill、55 个 MCP 工具，开箱即有分工体系</li>
+<li><strong>多模型协同</strong>：官网自述可协调 Claude、Gemini 与 Codex 三家 CLI 并行工作</li>
+<li><strong>完整运行时模块</strong>：<code>src/</code> 覆盖 cli、installer、hooks、hud、mcp、notifications、planning、graph</li>
+<li><strong>双安装路径</strong>：既可按 npm 独立装，也可作为 Claude Code 插件安装</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>同作者还有面向 Codex 的 <a href="/blog/oh-my-codex/">oh-my-codex</a> 与面向 Pi 的 <a href="/blog/oh-my-pi/">oh-my-pi</a>；它们都是「给某款终端 Agent 叠加多智能体编排」的增强层：</p>
+<ul>
+<li><strong>oh-my-claudecode</strong>：服务 Claude Code，团队优先的多智能体编排</li>
+<li><strong>oh-my-codex</strong>：服务 Codex CLI，按阶段拆分的团队流水线</li>
+<li><strong>oh-my-pi</strong>：基于 Pi 的开箱即用 Rust 工作台</li>
+</ul>
+<p>若你主力用 Claude Code 且想并行化大型任务，oh-my-claudecode 是最直接的搭配；与 <a href="/blog/freebuff/">Freebuff</a> 的差异在于它专注编排层而非免费模型。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装二选一">安装（二选一）</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#6A737D"># 路径一：CLI 原生安装（可脱离 Claude Code 独立运行）</span></span>
+<span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> install</span><span style="color:#79B8FF"> -g</span><span style="color:#9ECBFF"> oh-my-claude-sisyphus@latest</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D"># 路径二：作为 Claude Code 插件安装（会话内使用）</span></span>
+<span class="line"><span style="color:#B392F0">/plugin</span><span style="color:#9ECBFF"> marketplace</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> Yeachan-Heo/oh-my-claudecode</span></span>
+<span class="line"><span style="color:#B392F0">/plugin</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> oh-my-claudecode</span></span></code></pre>
+<h3 id="启动编排">启动编排</h3>
+<ol>
+<li>安装后在终端用 <code>omc</code> 命令启动，或在 Claude Code 会话中用斜杠命令调用</li>
+<li>描述复杂任务，编排层将其拆给多个子代理并行或协作处理</li>
+<li>通过 HUD 与通知跟踪各子代理进度与结果</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>优先走 CLI 路径</strong>：<code>omc</code> 可独立运行、能力最完整，插件路径适合只在会话内使用的人</li>
+<li><strong>任务粒度划清</strong>：把可并行的子任务（如不同模块改造）拆开，收益比串行更明显</li>
+<li><strong>关注成本</strong>：多代理并行会成倍增加模型调用，长任务注意额度</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>npm 包名为 <code>oh-my-claude-sisyphus</code>（全局安装后得到 <code>omc</code> / <code>omc-cli</code> 命令），与仓库名不同，安装时别搞混</li>
+<li>19 agent / 47 skill / 55 MCP 工具是<strong>内部分发形态</strong>，skills 只是打包方式之一，并非产品本体</li>
+<li>安装量（skills.sh）会随时间波动，官网 2026-10-01 实测约 17.5k/月</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>oh-my-claudecode 为 Claude Code 补上了「多智能体团队编排」这一层，让大型开发任务可以拆给多个子代理并行推进。如果你是 Claude Code 重度用户、常嫌单线执行太慢，它值得装来提效。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>OpenHarness：用少量 Python 代码复刻编码 Agent 核心骨架的可读式 Agent 运行底座 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>OpenHarness：用少量 Python 代码复刻编码 Agent 核心骨架的可读式 Agent 运行底座</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>CLI</span><span class="tag" data-astro-cid-qohuf6np>Python</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>产品级编码 Agent 越强，主干逻辑被封装得越深：想知道「模型输出 → 调工具 → 回注结果 → 下一轮」到底怎么转，往往得翻几万行。香港大学数据科学研究院开源的 OpenHarness 反其道而行，用约万行量级的 Python 把编码 Agent 的核心骨架摊开成可读代码，既方便研究，也能直接当自定义工作流的起点。</p>
+<h2 id="什么是-openharness">什么是 OpenHarness？</h2>
+<p>OpenHarness 是 HKUDS（香港大学数据科学研究院）开源的 Agent 框架 / CLI（MIT，约 15.9K Star）。它用约万行量级 Python 复刻编码 Agent 的核心骨架——查询循环、工具注册与执行、权限校验、技能与记忆装载、后台任务与多 Agent 协调，定位为可拆解、可改造的 Agent 运行底座，适合研究 Agent 实现细节，也适合作为自定义工作流的起点。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>主链直接暴露</strong>：<code>src/openharness/engine/query.py</code> 把「模型流式输出 → 工具调用 → 结果回注 → 下一轮」摊开，支持单工具顺序与多工具并发</li>
+<li><strong>清晰分层目录</strong>：<code>tools/</code> 注册、<code>permissions/</code> 权限与路径规则、<code>skills/</code>+<code>plugins/</code>+<code>memory/</code> 扩展装载、<code>tasks/</code>+<code>coordinator/</code> 后台任务与多代理</li>
+<li><strong>内置个人 Agent「ohmo」</strong>：预置多套可切换的工作流 profile</li>
+<li><strong>Provider 兼容层</strong>：覆盖 Anthropic / OpenAI 兼容 API、Ollama 本地模型与 GitHub Copilot API 格式</li>
+<li><strong>非交互与调试友好</strong>：支持单次提示、JSON 结果与 stream-json 实时事件，<code>--dry-run</code> 可预览执行路径而不实际调用</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>终端 Agent 里，<a href="/blog/pi/">Pi</a> 强调极简可扩展、<a href="/blog/oh-my-pi/">oh-my-pi</a> 强调开箱即用，而 OpenHarness 的独特点是「<strong>教学/研究导向的可读内核</strong>」：</p>
+<ul>
+<li><strong>产品型 Agent</strong>：Claude Code、Codex、OpenCode，追求开箱体验与性能</li>
+<li><strong>可读底座型</strong>：OpenHarness，追求「看得懂、改得动」，适合学习实现原理或二次开发</li>
+</ul>
+<p>如果你不满足于「会用」，想知道 Agent 内部到底怎么转、并想在此基础上改自己的 harness，它比黑盒产品更合适。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#6A737D"># Linux / macOS / WSL 一键安装</span></span>
+<span class="line"><span style="color:#B392F0">curl</span><span style="color:#79B8FF"> -fsSL</span><span style="color:#9ECBFF"> https://raw.githubusercontent.com/HKUDS/OpenHarness/main/scripts/install.sh</span><span style="color:#F97583"> |</span><span style="color:#B392F0"> bash</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D"># 或通过 pip 安装</span></span>
+<span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> openharness-ai</span></span></code></pre>
+<h3 id="配置并启动会话">配置并启动会话</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">openh</span><span style="color:#9ECBFF"> setup</span><span style="color:#6A737D">   # 配置 provider（Anthropic / OpenAI / Ollama / Copilot 等）</span></span>
+<span class="line"><span style="color:#B392F0">openh</span><span style="color:#6A737D">         # 启动交互式 Agent 会话</span></span></code></pre>
+<p>进入会话后可让它读代码、改文件、执行检查；配合非交互模式，用 JSON 或 stream-json 把同一条链路接进脚本与管道。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先读 <code>query.py</code></strong>：理解主循环后再看工具与权限模块，能最快建立整体认知</li>
+<li><strong>用 <code>--dry-run</code> 调试</strong>：改工作流前先预览执行路径，避免误调模型或工具</li>
+<li><strong>当作二次开发起点</strong>：按 <code>tools/</code>、<code>permissions/</code>、<code>skills/</code> 分层往里加自己的扩展</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>仓库 <code>homepage</code> 为空，无独立官网，文档以仓库 README、<code>docs/SHOWCASE.md</code>、<code>CONTRIBUTING.md</code>、<code>CHANGELOG.md</code> 为准</li>
+<li>与 cli-anything 等 HKUDS 项目同属一个组织；本项目侧重可读的 Agent harness</li>
+<li>定位是「小型、可检视的 harness」，生产级高并发/强隔离场景仍需自行加固</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>OpenHarness 把编码 Agent 的主干骨架写成了一份可运行、可读、可改的 Python 代码。想深入理解 Agent 运行机制、或需要一个轻便底座来搭自定义工作流，它比黑盒产品更有价值。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

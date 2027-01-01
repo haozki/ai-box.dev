@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>oh-my-pi：终端 AI 编程 Agent，开箱即用的全功能 Rust 编码工作台 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>oh-my-pi：终端 AI 编程 Agent，开箱即用的全功能 Rust 编码工作台</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>CLI</span><span class="tag" data-astro-cid-qohuf6np>编程</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>极简 Agent 好看但啥都得自己配，全功能 Agent 好用又常常笨重。oh-my-pi（命令 <code>omp</code>）走的是中间路线：它派生自极简的 Pi，却内置 30+ 工具开箱即用，用约 8 万行 Rust 内核换来「编辑一次命中、读取智能摘要」的效率。</p>
+<h2 id="什么是-oh-my-pi">什么是 oh-my-pi？</h2>
+<p>oh-my-pi（<code>omp</code>）是 can1357 开源的终端 AI 编程 Agent（MIT，约 31K Star），派生自极简 Agent <a href="/blog/pi/">Pi</a> 并内置 30+ 工具开箱即用。它提供持久 Python/Bun 运行时、LSP 深度集成、调试适配器、浏览器/桌面自动化与子 Agent 并行分解，支持 40+ 模型提供商，以约 80k 行 Rust 内核保证编辑一次命中、读取智能摘要。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>Rust 高性能内核</strong>：约 80k 行 Rust，编辑格式优化使 pass rate 提升约 10 倍，减少反复重试</li>
+<li><strong>持久 Python/Bun 内核</strong>：可在 Agent 工具之间回调闭环，适合连续执行复杂脚本</li>
+<li><strong>LSP 每次写操作联动</strong>：重命名 / 重构自动同步，降低改错风险</li>
+<li><strong>子 Agent 并行分解</strong>：大任务拆给子 Agent，在隔离 worktree 中返回结构化结果</li>
+<li><strong>40+ 模型提供商</strong>：不绑定单一模型厂商</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>终端编码 Agent 光谱里：</p>
+<ul>
+<li><strong>极简可扩展型</strong>：如 <a href="/blog/pi/">Pi</a>，默认只给四个工具，靠扩展拼装</li>
+<li><strong>开箱即用全功能型</strong>：如 oh-my-pi，内置 30+ 工具、LSP、运行时一步到位</li>
+</ul>
+<p>它和同作者的 <a href="/blog/oh-my-claudecode/">oh-my-claudecode</a>、<a href="/blog/oh-my-codex/">oh-my-codex</a> 名字相近但并非同一体系——后两者是给特定 Agent 加编排层，oh-my-pi 本身就是一个完整终端 Agent。与 <a href="/blog/reasonix/">Reasonix</a>、<a href="/blog/opencode/">OpenCode</a> 同属终端编码 Agent 赛道。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">curl</span><span style="color:#79B8FF"> -fsSL</span><span style="color:#9ECBFF"> https://omp.sh/install</span><span style="color:#F97583"> |</span><span style="color:#B392F0"> sh</span></span></code></pre>
+<h3 id="下达任务">下达任务</h3>
+<ol>
+<li>在终端执行 <code>omp</code>，按引导配置模型提供商</li>
+<li>输入任务描述，例如「修复登录接口的空指针异常」</li>
+<li>Agent 读写代码、运行命令并反馈；复杂任务自动拆子 Agent 并行处理</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>开启 LSP 集成</strong>：大项目重构前确认 LSP 已就绪，重命名与引用联动更可靠</li>
+<li><strong>善用持久运行时</strong>：连续的数据处理/脚本任务可交给持久内核，避免反复冷启动</li>
+<li><strong>大任务交给子 Agent</strong>：让主 Agent 做分解、子 Agent 在隔离 worktree 执行，结果更整洁</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>是 Mario Zechner 极简 Agent <code>pi</code> 的「开箱即用」分支，CLI 命令为 <code>omp</code>，运行于 Bun 运行时</li>
+<li>内置工具多、功能全，初次上手建议先看默认配置，按需裁剪</li>
+<li>涉及自动重构时仍建议在有版本管理的分支上操作，便于审阅 diff</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>oh-my-pi 把「极简 Pi 的基因」和「开箱即用的全功能工具箱」结合起来，靠 Rust 内核与 LSP 联动提升编辑命中率。想要一个不折腾、装完就能干活的终端编码 Agent，它很值得试；偏爱自己拼装工作流则可看 <a href="/blog/pi/">Pi</a>。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 

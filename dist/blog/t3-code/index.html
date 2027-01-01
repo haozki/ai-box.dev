@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>T3 Code：开源编码 Agent 控制台，桌面/Web/手机统一调度 Claude Code、Codex 等 - AIBOX</title><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: Nunito + DM Sans --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--primary: #7C3AED;--primary-light: #A78BFA;--secondary: #06B6D4;--secondary-light: #22D3EE;--accent: #F43F5E;--accent-orange: #F97316;--accent-green: #22C55E;--bg: #FAF5FF;--bg-secondary: #F3E8FF;--surface: #FFFFFF;--surface-hover: #F8FAFC;--text: #1E1B4B;--text-muted: #6B7280;--text-light: #9CA3AF;--border: #E5E7EB;--border-light: #F3F4F6;--glow-primary: 0 0 20px rgba(124, 58, 237, .3);--glow-secondary: 0 0 20px rgba(6, 182, 212, .3);--glow-primary-strong: 0 0 30px rgba(124, 58, 237, .5);--glow-secondary-strong: 0 0 30px rgba(6, 182, 212, .5);--gradient-primary: linear-gradient(135deg, var(--primary), var(--secondary));--gradient-text: linear-gradient(135deg, var(--primary), var(--secondary));--radius-sm: .375rem;--radius-md: .5rem;--radius-lg: 1rem;--radius-xl: 1.5rem;--radius-2xl: 1.25rem;--shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--shadow-card: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1);--shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);--font-heading: "Space Grotesk", sans-serif;--font-body: "DM Sans", sans-serif;--font-mono: "JetBrains Mono", monospace}*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:var(--primary);text-decoration:none;transition:color .2s ease}a:hover{color:var(--secondary)}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:600;line-height:1.3;color:var(--text)}html{scroll-behavior:smooth}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<link rel="stylesheet" href="/_astro/_id_.DwqCvZ4Q.css"></head> <body>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T00:00:00.000Z" data-astro-cid-qohuf6np> 2027年1月1日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>T3 Code：开源编码 Agent 控制台，桌面/Web/手机统一调度 Claude Code、Codex 等</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>AI</span><span class="tag" data-astro-cid-qohuf6np>Agent</span><span class="tag" data-astro-cid-qohuf6np>编排</span><span class="tag" data-astro-cid-qohuf6np>移动端</span><span class="tag" data-astro-cid-qohuf6np>TypeScript</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>电脑上已经登录了 Claude Code、Codex、OpenCode、Copilot，却要在不同终端来回切？T3 Code 的思路很干脆：不捆绑任何 Agent，而是跑一个 server，把所有已装的 CLI 和任意 ACP Agent 收进同一界面，桌面、Web、手机共享同一批线程，手机上还能审批命令、看 diff、开 PR。</p>
+<h2 id="什么是-t3-code">什么是 T3 Code？</h2>
+<p>T3 Code 是 pingdotgg（Ping.gg，Theo 的团队）开源的编码 Agent 控制台 / control plane（MIT 仅覆盖源码，约 119.7K Star）。在本机或服务器上跑一个 T3 Code server，把已登录的 Claude Code、Codex、Grok Build、Antigravity、OpenCode、Kiro、Pi、Muse Code、fx、GitHub Copilot 及任意 ACP Agent 收进同一界面；桌面端、Web 与 iOS / Android 共享同一批线程，支持线程级 worktree、权限模式、diff 审阅与一键开 PR，可经局域网、Tailscale 或 T3 Connect 远程接入。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>一个 server，多端同屏</strong>：Electron 桌面端、Web（app.t3.codes 或本地）、iOS 与 Android 共享同一批线程</li>
+<li><strong>不捆绑 harness</strong>：复用已装的 Claude Code、Codex、OpenCode 等与任意 ACP provider，线程中途可换模型</li>
+<li><strong>线程 + worktree</strong>：每个任务独立 thread，可选 New worktree 隔离并行；支持 Subagents 与委派</li>
+<li><strong>四档权限模式</strong>：Supervised、Auto-accept edits、Auto、Full access</li>
+<li><strong>远程就绪</strong>：<code>t3 up</code>、Tailscale、T3 Connect 隧道，手机端可审批命令与查看 diff</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>多端 Agent 控制台里，<a href="/blog/orca/">Orca</a> 主打并行扇出择优、<a href="/blog/paseo/">Paseo</a> 主打可编程 Hub、<a href="/blog/cindy/">Cindy</a> 主打换引擎与 computer use，而 T3 Code 的特点是「<strong>纯控制平面 + 不捆绑 harness + 四档权限模式</strong>」：</p>
+<ul>
+<li>你装什么 Agent 它就接什么，不强迫换工具链</li>
+<li>同层还有 <a href="/blog/orca/">Orca</a>、<a href="/blog/paseo/">Paseo</a>、<a href="/blog/cindy/">Cindy</a></li>
+</ul>
+<p>若你已有一堆常用 CLI、只想给它们套一个多端统一的控制界面，T3 Code 的侵入性最低。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<p>桌面端从 <a href="https://t3.codes/download">t3.codes/download</a> 下载（macOS / Windows / Linux，或 <code>brew install --cask t3-code</code>、<code>winget</code>）；命令行：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">curl</span><span style="color:#79B8FF"> -fsSL</span><span style="color:#9ECBFF"> https://t3.codes/install.sh</span><span style="color:#F97583"> |</span><span style="color:#B392F0"> sh</span></span>
+<span class="line"><span style="color:#6A737D"># Windows PowerShell: irm https://t3.codes/install.ps1 | iex</span></span>
+<span class="line"><span style="color:#6A737D"># 免安装试用: npx t3@latest</span></span></code></pre>
+<h3 id="启动并接入-agent">启动并接入 Agent</h3>
+<ol>
+<li>运行 <code>t3</code> 启动服务并打开 Web 应用</li>
+<li>在 Welcome 页或「设置 → Providers」登录至少一个已安装 Agent（如 Claude Code 或 Codex）</li>
+<li>打开文件夹后新建 thread 下发任务；需要隔离并行时勾选 New worktree</li>
+<li>手机端装 App 后连接同一 host，即可远程审批命令、看 diff 与合并 PR</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>从 Supervised 权限起步</strong>：熟悉后再按信任程度放宽到 Auto-accept 或 Full access</li>
+<li><strong>一任务一线程 + 可选 worktree</strong>：并行改动开独立 worktree，避免相互覆盖</li>
+<li><strong>手机端用于审批与审阅</strong>：离开工位时审批下一条命令、快速看 diff，节奏不断</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>由 pingdotgg（Ping.gg，Theo 团队）开源；README 声明 T3 Code 名称、字标与图标属 T3 Tools, Inc.，<strong>MIT 仅覆盖源码</strong>，fork 需换品牌并注明非官方； GitHub 上汉化 fork 均非官方</li>
+<li>2026-02-08 创建，增长极快；官网 t3.codes，另有在线 Web 端 app.t3.codes 与 T3 Connect 隧道</li>
+<li>需自行安装并登录至少一个 Agent CLI 才能实际派发任务</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>T3 Code 以「不捆绑、多端同屏、权限分档」把散落各处的编码 Agent 收进一个统一控制平面。若你不想更换已有工具链、只想要一个能从桌面和手机共同调度的总控台，它是最轻的选择之一。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  </body></html> 
