@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Univer：在自有产品里内嵌表格、文档与幻灯片的开源 Office SDK - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!-- Google Fonts: 默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载） --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.Bxk2FV71.css">
+<link rel="stylesheet" href="/_astro/_id_.BPb729cY.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/blog/" class="nav-link">博客</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索文章" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-qohuf6np> <div class="container" data-astro-cid-qohuf6np> <article class="article" data-pagefind-body data-astro-cid-qohuf6np> <header class="article-header" data-astro-cid-qohuf6np> <img class="article-icon" src="/icons/univer.png" alt="Univer 图标" width="56" height="56" data-astro-cid-qohuf6np> <div class="article-meta" data-astro-cid-qohuf6np> <time datetime="2027-01-01T16:25:00.000Z" data-astro-cid-qohuf6np> 2027年1月2日 </time> <span class="article-author" data-astro-cid-qohuf6np>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-qohuf6np>Univer：在自有产品里内嵌表格、文档与幻灯片的开源 Office SDK</h1> <div class="article-tags" data-astro-cid-qohuf6np> <span class="tag" data-astro-cid-qohuf6np>办公</span><span class="tag" data-astro-cid-qohuf6np>SDK</span><span class="tag" data-astro-cid-qohuf6np>TypeScript</span><span class="tag" data-astro-cid-qohuf6np>开源</span> </div> </header> <div class="article-content" data-astro-cid-qohuf6np> <p>很多产品都想内置一块类似 Excel 或腾讯文档的编辑区：在线表格、报表编辑器、文档协作。自己写公式引擎和 Canvas 渲染几乎是不可能的任务，Univer 把这件事做成了可嵌入的开源 SDK——而且不止表格，文档、幻灯片、画板都共用一套运行时。</p>
+<h2 id="什么是-univer">什么是 Univer？</h2>
+<p>Univer 是 dream-num（势象科技）开源（Apache-2.0 OSS 部分，约 22.5K Star，官网 univer.ai）的 Office 文档 SDK，用于在自有产品里内嵌生产力体验。电子表格、文档、幻灯片、数据库表（Bases）、画板与 PDF 共用同一套存储与计算运行时，内容可跨形态自由组合与嵌入；插件化架构 + Canvas 渲染 + 公式引擎 + Facade API，浏览器与 Node.js 同跑；提供预设模式快速起步与插件模式按需组合。官方称其为「AI Agent 的 Office Harness」——让 Agent 直接在结构化办公文档上工作，另有 AI SDK 文档与开源衍生项目 Univer Workspace。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>一套运行时打通六种形态</strong>：表格、文档、幻灯片、Bases、画板、PDF 可跨形态组合嵌入</li>
+<li><strong>同构运行</strong>：浏览器与 Node.js 同跑，前端展示与服务端计算一致</li>
+<li><strong>插件化 + Canvas 渲染</strong>：包体按需控制，公式引擎与渲染层无需自研</li>
+<li><strong>为 Agent 设计</strong>：AI SDK 文档适配 Agent 场景</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>办公文档技术方案对比：</p>
+<ul>
+<li><strong>开发者内嵌 SDK</strong>：Univer，在自有产品里造表格/文档编辑器</li>
+<li><strong>成品命令行后端</strong>：<a href="/blog/officecli/">OfficeCLI</a>，给 Agent 读写 office 文件</li>
+<li><strong>桌面办公套件</strong>：<a href="/blog/genoffice/">GenOffice</a>，终端用户直接用的应用</li>
+<li><strong>AI 生成演示文稿</strong>：<a href="/blog/presenton/">presenton</a>、<a href="/blog/ppt-master/">ppt-master</a>，内容生成而非编辑内核</li>
+</ul>
+<p>需要「自己产品的表格编辑能力」，Univer 是开源圈少有的完整选项。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> @univerjs/</span><span style="color:#79B8FF">*</span></span></code></pre>
+<p>按官方安装文档引入 <code>@univerjs/*</code> 系列包并用 <code>createUniver</code> 创建实例；同一系列包须保持在同一条 Univer 发布线的同一版本上。</p>
+<h3 id="两种模式">两种模式</h3>
+<ul>
+<li><strong>预设模式</strong>：快速起步，开箱获得完整编辑器</li>
+<li><strong>插件模式</strong>：按需组合插件，控制包体或做深度集成</li>
+</ul>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>版本对齐</strong>：所有 <code>@univerjs/*</code> 包必须同版本，升版整批升</li>
+<li><strong>从预设模式起步</strong>：先跑通再逐步拆插件定制</li>
+<li><strong>Node 侧做重计算</strong>：公式与结构可在服务端跑，前端只负责交互</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li><strong>官网与文档站不同</strong>：仓库 homepage 是 docs.univer.ai（文档），官网为 univer.ai</li>
+<li>OSS 按 Apache-2.0 授权，Univer Pro 为可选商业产品，开源部分不需要 Pro</li>
+<li>集成深度较高，需要扎实的 TypeScript / 前端工程能力</li>
+<li>公式、渲染等行为与 Microsoft Office 存在细节差异，需实测验收</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Univer 把「做一款在线 Office」拆成了可嵌入的积木，用统一运行时解决了多形态文档协作的技术门槛。对要自研表格/文档编辑能力的产品团队，这是目前开源阵营里最值得评估的 SDK。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 2 日</em></p> </div> <footer class="article-footer" data-astro-cid-qohuf6np> <nav class="back-link" data-astro-cid-qohuf6np> <a href="/" class="btn btn-secondary" data-astro-cid-qohuf6np> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-qohuf6np> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-qohuf6np></path> </svg>
+返回首页
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/blog/">博客文章</a> </div> </div> </footer> <script type="module">const t=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),s=document.getElementById("search-panel");let l=!1,i=!1;async function d(){if(!(l||i||!s)){i=!0;try{await new Promise((a,c)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>a(),n.onerror=()=>c(new Error("css")),document.head.appendChild(n)}),await new Promise((a,c)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>a(),n.onerror=()=>c(new Error("js")),document.body.appendChild(n)});const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索文章…",search:"搜索",zero_results:"未找到「[QUERY]」相关文章",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0}catch{s.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{i=!1}}}function o(e){!t||!r||!s||(t.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),s.hidden=!e,e&&d())}t&&r&&s&&(r.addEventListener("click",e=>{e.stopPropagation(),o(!t.classList.contains("open"))}),document.addEventListener("click",e=>{t.classList.contains("open")&&!t.contains(e.target)&&o(!1)}),document.addEventListener("keydown",e=>{e.key==="Escape"&&t.classList.contains("open")&&o(!1)}));</script> </body> </html> 
