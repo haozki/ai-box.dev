@@ -5,7 +5,10 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "ops:stars": "node ops/fetch-stars.mjs",
+    "ops:trending": "node ops/build-trending.mjs",
+    "ops:refresh": "node ops/fetch-stars.mjs && node ops/build-trending.mjs"
   },
   "dependencies": {
     "astro": "^5.10.1"

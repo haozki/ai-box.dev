@@ -1,8 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { featured } from '../data/featured';
-import type { FeaturedItem } from '../data/featured';
+import trendingJson from '../../ops/data/trending.json';
 
 const posts = await getCollection('blog', ({ data }) => {
   return import.meta.env.PROD ? !data.draft : true;
@@ -16,21 +15,40 @@ const sortedPosts = posts.sort(
 
 const byId = new Map(sortedPosts.map((post) => [post.id, post]));
 
-function resolveFeatured(item: FeaturedItem) {
+const trending = trendingJson as {
+  date: string;
+  mode: 'total' | 'delta';
+  windowDays: number | null;
+  items: { slug: string; stars: number; delta: number | null }[];
+};
+
+const HOT_LIMIT = 8;
+const hotItems: { post: (typeof sortedPosts)[number]; stars: number; delta: number | null }[] = [];
+for (const item of trending.items) {
   const post = byId.get(item.slug);
-  if (!post) throw new Error(`featured 配置了不存在的项目 slug: ${item.slug}`);
-  return { post, note: item.note };
+  if (!post) continue;
+  hotItems.push({ post, stars: item.stars, delta: item.delta });
+  if (hotItems.length >= HOT_LIMIT) break;
 }
 
-const spotlight = resolveFeatured(featured.spotlight);
-const picks = featured.picks.map(resolveFeatured);
+const isDelta = trending.mode === 'delta';
+const hotTitle = isDelta ? '近期热门' : '热门榜';
+const hotNote = isDelta
+  ? `GitHub 开源项目 · 较 ${trending.windowDays} 天前 star 增量`
+  : 'GitHub 开源项目 · 按总 star 排序';
 
 const recentPosts = sortedPosts.slice(0, 5);
 const totalCount = sortedPosts.length;
 const categoryCount = new Set(posts.map((post) => post.data.category)).size;
+const allSlugs = sortedPosts.map((post) => post.id);
 
 function formatShortDate(date: Date) {
   return date.toLocaleDateString('zh-CN', { month: 'numeric', day: 'numeric' });
+}
+
+function formatStars(n: number) {
+  if (n >= 1000) return `${(n / 1000).toFixed(1)}k`;
+  return String(n);
 }
 ---
 
@@ -38,59 +56,56 @@ function formatShortDate(date: Date) {
   <main class="home-page">
     <div class="container">
       <header class="hero">
-        <h1 class="hero-title">
-          <span class="title-dark">Explore</span>
-          <span class="title-green">AI</span>
-          <span class="title-dark">World</span>
-        </h1>
-        <p class="hero-sub">AI 科技领域技术 &amp; 项目分享</p>
-        <p class="hero-stats">
-          <span><strong>{totalCount}</strong> 个项目</span>
-          <span class="stat-sep" aria-hidden="true">/</span>
-          <span><strong>{categoryCount}</strong> 个分类</span>
-          <span class="stat-sep" aria-hidden="true">·</span>
-          <span>持续收录更新</span>
-        </p>
+        <div class="hero-main">
+          <h1 class="hero-title">
+            <span class="title-dark">Explore</span>
+            <span class="title-green">AI</span>
+            <span class="title-dark">World</span>
+          </h1>
+          <p class="hero-sub">AI 科技领域技术 &amp; 项目分享</p>
+          <p class="hero-stats">
+            <span><strong>{totalCount}</strong> 个项目</span>
+            <span class="stat-sep" aria-hidden="true">/</span>
+            <span><strong>{categoryCount}</strong> 个分类</span>
+            <span class="stat-sep" aria-hidden="true">·</span>
+            <span>持续收录更新</span>
+          </p>
+        </div>
+        <button type="button" class="random-btn" id="random-btn" title="随机看一个项目">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="16 3 21 3 21 8" />
+            <line x1="4" y1="20" x2="21" y2="3" />
+            <polyline points="21 16 21 21 16 21" />
+            <line x1="15" y1="15" x2="21" y2="21" />
+            <line x1="4" y1="4" x2="9" y2="9" />
+          </svg>
+          随机逛逛
+        </button>
       </header>
 
-      <section class="spotlight" aria-labelledby="spotlight-name">
-        <div class="spotlight-body">
-          <p class="spotlight-kicker">本期主推 · 01</p>
-          <h2 class="spotlight-name" id="spotlight-name">
-            <a href={`/project/${spotlight.post.id}/`}>{spotlight.post.data.name}</a>
-          </h2>
-          <p class="spotlight-note">{spotlight.note}</p>
-          <div class="spotlight-foot">
-            {spotlight.post.data.tags.slice(0, 3).map((tag) => (
-              <span class="spotlight-tag">{tag}</span>
-            ))}
-            <span class="spotlight-link">查看项目 <span aria-hidden="true">→</span></span>
-          </div>
-        </div>
-        <div class="spotlight-icon" aria-hidden="true">
-          {spotlight.post.data.icon && (
-            <img src={spotlight.post.data.icon} alt="" width="112" height="112" />
-          )}
-        </div>
-      </section>
-
-      <section class="picks" aria-labelledby="picks-title">
+      <section class="hot" aria-labelledby="hot-title">
         <div class="section-head">
-          <h2 class="section-heading" id="picks-title">编辑精选</h2>
-          <p class="section-note">只讲为什么值得看</p>
+          <h2 class="section-heading" id="hot-title">{hotTitle}</h2>
+          <p class="section-note">{hotNote}</p>
         </div>
-        <div class="picks-grid">
-          {picks.map(({ post, note }, index) => (
-            <a class="pick" href={`/project/${post.id}/`}>
-              <span class="pick-num" aria-hidden="true">{String(index + 2).padStart(2, '0')}</span>
-              <span class="pick-icon" aria-hidden="true">
+        <div class="hot-grid">
+          {hotItems.map(({ post, stars, delta }, index) => (
+            <a class="hot-item" href={`/project/${post.id}/`}>
+              <span class="hot-rank" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <span class="hot-icon" aria-hidden="true">
                 {post.data.icon && (
                   <img src={post.data.icon} alt="" width="32" height="32" loading="lazy" />
                 )}
               </span>
-              <span class="pick-body">
-                <span class="pick-name">{post.data.name}</span>
-                <span class="pick-note">{note}</span>
+              <span class="hot-body">
+                <span class="hot-name">{post.data.name}</span>
+                <span class="hot-desc">{post.data.description}</span>
+              </span>
+              <span class="hot-meta">
+                {isDelta && delta !== null && (
+                  <span class="hot-delta">+{formatStars(delta)} ★</span>
+                )}
+                <span class="hot-stars">★ {formatStars(stars)}</span>
               </span>
             </a>
           ))}
@@ -119,6 +134,17 @@ function formatShortDate(date: Date) {
   </main>
 </BaseLayout>
 
+<script is:inline define:vars={{ allSlugs }}>
+  (function () {
+    var btn = document.getElementById('random-btn');
+    if (!btn || !Array.isArray(allSlugs) || allSlugs.length === 0) return;
+    btn.addEventListener('click', function () {
+      var slug = allSlugs[Math.floor(Math.random() * allSlugs.length)];
+      window.location.href = '/project/' + slug + '/';
+    });
+  })();
+</script>
+
 <style>
   .home-page {
     padding: 3.5rem 0 5rem;
@@ -135,7 +161,16 @@ function formatShortDate(date: Date) {
 
   /* ---------- Hero ---------- */
   .hero {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    flex-wrap: wrap;
     margin-bottom: 2rem;
+  }
+
+  .hero-main {
+    min-width: 0;
   }
 
   .hero-title {
@@ -180,120 +215,37 @@ function formatShortDate(date: Date) {
     color: var(--text-light);
   }
 
-  /* ---------- 本期主推 Spotlight ---------- */
-  .spotlight {
-    position: relative;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 2rem;
-    align-items: center;
-    background: var(--bg-secondary);
-    border: var(--card-border-width) solid var(--card-border-color);
-    border-radius: var(--card-radius);
-    padding: 1.9rem 2rem;
-    margin-bottom: 2.75rem;
-    transition: all 0.3s ease;
-  }
-
-  .spotlight:hover {
-    transform: translateY(var(--card-hover-y));
-    box-shadow: var(--card-shadow-hover);
-    border-color: var(--card-hover-border-color);
-  }
-
-  .spotlight-body {
-    min-width: 0;
-  }
-
-  .spotlight-kicker {
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    color: var(--primary);
-    margin-bottom: 0.7rem;
-  }
-
-  .spotlight-name {
-    font-size: clamp(1.8rem, 3.4vw, 2.4rem);
-    font-weight: 800;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    color: var(--hero-dark);
-    margin-bottom: 0.65rem;
-    font-family: var(--font-heading);
-  }
-
-  .spotlight-name a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  /* 整块可点击 */
-  .spotlight-name a::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-  }
-
-  .spotlight-note {
-    font-size: 1.08rem;
-    line-height: 1.55;
-    color: var(--text);
-    opacity: 0.82;
-    max-width: 34rem;
-  }
-
-  .spotlight-foot {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem;
-    margin-top: 1.1rem;
-  }
-
-  .spotlight-tag {
-    display: inline-block;
-    padding: 0.18rem 0.6rem;
-    border-radius: var(--tag-home-radius);
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: var(--primary);
-    font-size: 0.72rem;
-    font-weight: 600;
-    line-height: 1.5;
-  }
-
-  .spotlight-link {
+  .random-btn {
     display: inline-flex;
     align-items: center;
-    gap: 0.25rem;
-    margin-left: 0.35rem;
+    gap: 0.45rem;
+    padding: 0.55rem 1.05rem;
+    border-radius: var(--tag-home-radius);
+    background: var(--surface);
+    border: var(--card-border-width) solid var(--card-border-color);
+    color: var(--hero-dark);
+    font-family: inherit;
     font-size: 0.85rem;
     font-weight: 700;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 0.15rem;
+  }
+
+  .random-btn:hover {
+    border-color: var(--card-hover-border-color);
     color: var(--primary);
-    transition: transform 0.2s ease;
+    transform: translateY(-1px);
   }
 
-  .spotlight:hover .spotlight-link {
-    transform: translateX(3px);
+  .random-btn:active {
+    transform: translateY(0);
   }
 
-  .spotlight-icon {
-    width: 112px;
-    height: 112px;
-    border-radius: 20px;
-    overflow: hidden;
-    border: 1px solid var(--border);
-    box-shadow: var(--shadow-sm);
-    flex-shrink: 0;
-  }
-
-  .spotlight-icon img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+  .random-btn svg {
+    width: 15px;
+    height: 15px;
   }
 
   /* ---------- 区块标题 ---------- */
@@ -330,20 +282,20 @@ function formatShortDate(date: Date) {
     text-decoration: underline;
   }
 
-  /* ---------- 编辑精选：无框编号编目 ---------- */
-  .picks {
+  /* ---------- 热门榜：两列无框编号列表 ---------- */
+  .hot {
     margin-bottom: 2.5rem;
   }
 
-  .picks-grid {
+  .hot-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 2.25rem;
   }
 
-  .pick {
+  .hot-item {
     display: grid;
-    grid-template-columns: 2rem 32px minmax(0, 1fr);
+    grid-template-columns: 2rem 32px minmax(0, 1fr) auto;
     align-items: center;
     gap: 0.8rem;
     padding: 0.8rem 0.1rem;
@@ -351,7 +303,7 @@ function formatShortDate(date: Date) {
     text-decoration: none;
   }
 
-  .pick-num {
+  .hot-rank {
     font-size: 1.3rem;
     font-weight: 700;
     color: var(--text-light);
@@ -361,7 +313,7 @@ function formatShortDate(date: Date) {
     transition: color 0.2s ease;
   }
 
-  .pick-icon {
+  .hot-icon {
     width: 32px;
     height: 32px;
     border-radius: 8px;
@@ -369,21 +321,21 @@ function formatShortDate(date: Date) {
     flex-shrink: 0;
   }
 
-  .pick-icon img {
+  .hot-icon img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
   }
 
-  .pick-body {
+  .hot-body {
     display: flex;
     flex-direction: column;
     gap: 2px;
     min-width: 0;
   }
 
-  .pick-name {
+  .hot-name {
     font-size: 0.95rem;
     font-weight: 700;
     color: var(--card-title-color);
@@ -391,17 +343,42 @@ function formatShortDate(date: Date) {
     transition: color 0.2s ease;
   }
 
-  .pick-note {
+  .hot-desc {
     font-size: 0.78rem;
     color: var(--text-muted);
     line-height: 1.45;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
-  .pick:hover .pick-num {
+  .hot-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1px;
+    white-space: nowrap;
+    padding-left: 0.5rem;
+  }
+
+  .hot-delta {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--primary);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hot-stars {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hot-item:hover .hot-rank {
     color: var(--primary);
   }
 
-  .pick:hover .pick-name {
+  .hot-item:hover .hot-name {
     color: var(--card-title-hover);
   }
 
@@ -469,36 +446,25 @@ function formatShortDate(date: Date) {
 
     .hero {
       margin-bottom: 1.5rem;
+      align-items: center;
     }
 
-    .spotlight {
-      gap: 1rem;
-      padding: 1.25rem;
-      margin-bottom: 2rem;
-    }
-
-    .spotlight-note {
-      font-size: 0.98rem;
-    }
-
-    .spotlight-icon {
-      width: 76px;
-      height: 76px;
-      border-radius: 14px;
-    }
-
-    .picks-grid {
+    .hot-grid {
       grid-template-columns: 1fr;
     }
 
-    .pick {
-      grid-template-columns: 1.75rem 30px minmax(0, 1fr);
-      gap: 0.65rem;
+    .hot-item {
+      grid-template-columns: 1.65rem 30px minmax(0, 1fr) auto;
+      gap: 0.6rem;
       padding: 0.7rem 0.1rem;
     }
 
-    .pick-num {
+    .hot-rank {
       font-size: 1.15rem;
+    }
+
+    .hot-desc {
+      display: none;
     }
 
     .section-note {

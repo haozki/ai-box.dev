@@ -1,0 +1,1979 @@
+{
+  "generatedAt": "2027-01-02T15:10:55.608Z",
+  "date": "2027-01-02",
+  "mode": "total",
+  "windowDays": null,
+  "baselineDate": null,
+  "source": "ungh.cc",
+  "compared": 246,
+  "items": [
+    {
+      "slug": "public-apis",
+      "repo": "public-apis/public-apis",
+      "stars": 507809,
+      "delta": null,
+      "pushedAt": "2027-01-01T19:20:01Z",
+      "forks": 58174
+    },
+    {
+      "slug": "grill-me",
+      "repo": "mattpocock/skills",
+      "stars": 365604,
+      "delta": null,
+      "pushedAt": "2027-01-02T11:00:57Z",
+      "forks": 30900
+    },
+    {
+      "slug": "superpower",
+      "repo": "obra/superpowers",
+      "stars": 347137,
+      "delta": null,
+      "pushedAt": "2027-01-01T00:50:39Z",
+      "forks": 30761
+    },
+    {
+      "slug": "andrej-karpathy-skills",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "stars": 244675,
+      "delta": null,
+      "pushedAt": "2026-04-20T10:05:04Z",
+      "forks": 24329
+    },
+    {
+      "slug": "opencode",
+      "repo": "anomalyco/opencode",
+      "stars": 238816,
+      "delta": null,
+      "pushedAt": "2027-01-02T09:45:48Z",
+      "forks": 33163
+    },
+    {
+      "slug": "orca",
+      "repo": "stablyai/orca",
+      "stars": 230625,
+      "delta": null,
+      "pushedAt": "2027-01-02T09:30:35Z",
+      "forks": 15124
+    },
+    {
+      "slug": "firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "stars": 228734,
+      "delta": null,
+      "pushedAt": "2027-01-02T07:57:04Z",
+      "forks": 11945
+    },
+    {
+      "slug": "ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 223827,
+      "delta": null,
+      "pushedAt": "2026-12-14T17:44:57Z",
+      "forks": 13388
+    },
+    {
+      "slug": "n8n",
+      "repo": "n8n-io/n8n",
+      "stars": 216288,
+      "delta": null,
+      "pushedAt": "2027-01-02T12:43:10Z",
+      "forks": 62099
+    },
+    {
+      "slug": "canvas-design",
+      "repo": "anthropics/skills",
+      "stars": 214405,
+      "delta": null,
+      "pushedAt": "2026-12-22T19:50:01Z",
+      "forks": 25017
+    },
+    {
+      "slug": "markitdown",
+      "repo": "microsoft/markitdown",
+      "stars": 205934,
+      "delta": null,
+      "pushedAt": "2026-12-14T08:12:46Z",
+      "forks": 15909
+    },
+    {
+      "slug": "microsoft-activation-scripts",
+      "repo": "massgravel/Microsoft-Activation-Scripts",
+      "stars": 205505,
+      "delta": null,
+      "pushedAt": "2026-11-11T14:30:12Z",
+      "forks": 19189
+    },
+    {
+      "slug": "ollama",
+      "repo": "ollama/ollama",
+      "stars": 192211,
+      "delta": null,
+      "pushedAt": "2027-01-02T06:26:38Z",
+      "forks": 20092
+    },
+    {
+      "slug": "ui-ux-pro-max",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 178234,
+      "delta": null,
+      "pushedAt": "2027-01-02T07:04:44Z",
+      "forks": 18396
+    },
+    {
+      "slug": "gitignore",
+      "repo": "github/gitignore",
+      "stars": 177721,
+      "delta": null,
+      "pushedAt": "2026-12-31T00:25:06Z",
+      "forks": 81784
+    },
+    {
+      "slug": "bootstrap",
+      "repo": "twbs/bootstrap",
+      "stars": 175716,
+      "delta": null,
+      "pushedAt": "2026-12-31T06:49:44Z",
+      "forks": 78559
+    },
+    {
+      "slug": "hugging-face",
+      "repo": "huggingface/transformers",
+      "stars": 170623,
+      "delta": null,
+      "pushedAt": "2027-01-01T22:52:30Z",
+      "forks": 35683
+    },
+    {
+      "slug": "graphify",
+      "repo": "Graphify-Labs/graphify",
+      "stars": 167805,
+      "delta": null,
+      "pushedAt": "2026-12-30T18:31:34Z",
+      "forks": 16190
+    },
+    {
+      "slug": "cc-switch",
+      "repo": "farion1231/cc-switch",
+      "stars": 165680,
+      "delta": null,
+      "pushedAt": "2027-01-01T15:36:19Z",
+      "forks": 10713
+    },
+    {
+      "slug": "stable-diffusion-webui",
+      "repo": "AUTOMATIC1111/stable-diffusion-webui",
+      "stars": 165533,
+      "delta": null,
+      "pushedAt": "2026-03-02T07:00:53Z",
+      "forks": 30320
+    },
+    {
+      "slug": "dify",
+      "repo": "langgenius/dify",
+      "stars": 164117,
+      "delta": null,
+      "pushedAt": "2026-12-31T09:52:14Z",
+      "forks": 26103
+    },
+    {
+      "slug": "open-webui",
+      "repo": "open-webui/open-webui",
+      "stars": 162731,
+      "delta": null,
+      "pushedAt": "2027-01-02T05:18:59Z",
+      "forks": 23560
+    },
+    {
+      "slug": "comfyui",
+      "repo": "Comfy-Org/ComfyUI",
+      "stars": 154393,
+      "delta": null,
+      "pushedAt": "2027-01-02T12:05:07Z",
+      "forks": 18708
+    },
+    {
+      "slug": "free-for-dev",
+      "repo": "ripienaar/free-for-dev",
+      "stars": 146823,
+      "delta": null,
+      "pushedAt": "2027-01-02T06:05:29Z",
+      "forks": 16035
+    },
+    {
+      "slug": "codex",
+      "repo": "openai/codex",
+      "stars": 140929,
+      "delta": null,
+      "pushedAt": "2026-12-28T18:09:12Z",
+      "forks": 22346
+    },
+    {
+      "slug": "voicestudio",
+      "repo": "debpalash/VoiceStudio",
+      "stars": 139588,
+      "delta": null,
+      "pushedAt": "2027-01-02T06:47:31Z",
+      "forks": 15662
+    },
+    {
+      "slug": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "stars": 136420,
+      "delta": null,
+      "pushedAt": "2027-01-02T03:47:37Z",
+      "forks": 9309
+    },
+    {
+      "slug": "agent-reach",
+      "repo": "Panniantong/Agent-Reach",
+      "stars": 132472,
+      "delta": null,
+      "pushedAt": "2026-12-28T09:25:09Z",
+      "forks": 11898
+    },
+    {
+      "slug": "pi",
+      "repo": "earendil-works/pi",
+      "stars": 131140,
+      "delta": null,
+      "pushedAt": "2027-01-02T09:31:16Z",
+      "forks": 17100
+    },
+    {
+      "slug": "paperclip",
+      "repo": "paperclipai/paperclip",
+      "stars": 126080,
+      "delta": null,
+      "pushedAt": "2027-01-01T11:45:47Z",
+      "forks": 20963
+    },
+    {
+      "slug": "browser-use",
+      "repo": "browser-use/browser-use",
+      "stars": 124897,
+      "delta": null,
+      "pushedAt": "2026-12-28T19:28:53Z",
+      "forks": 14072
+    },
+    {
+      "slug": "t3-code",
+      "repo": "pingdotgg/t3code",
+      "stars": 121032,
+      "delta": null,
+      "pushedAt": "2027-01-02T12:58:47Z",
+      "forks": 19598
+    },
+    {
+      "slug": "free-programming-books-zh-cn",
+      "repo": "justjavac/free-programming-books-zh_CN",
+      "stars": 119891,
+      "delta": null,
+      "pushedAt": "2026-07-29T00:39:06Z",
+      "forks": 28168
+    },
+    {
+      "slug": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "stars": 117919,
+      "delta": null,
+      "pushedAt": "2027-01-01T12:59:45Z",
+      "forks": 11564
+    },
+    {
+      "slug": "scrapling",
+      "repo": "D4Vinci/Scrapling",
+      "stars": 111338,
+      "delta": null,
+      "pushedAt": "2027-01-01T17:05:30Z",
+      "forks": 11761
+    },
+    {
+      "slug": "localsend",
+      "repo": "localsend/localsend",
+      "stars": 107764,
+      "delta": null,
+      "pushedAt": "2026-12-25T20:56:49Z",
+      "forks": 6358
+    },
+    {
+      "slug": "fastapi",
+      "repo": "fastapi/fastapi",
+      "stars": 106053,
+      "delta": null,
+      "pushedAt": "2027-01-01T12:24:08Z",
+      "forks": 10390
+    },
+    {
+      "slug": "playwright",
+      "repo": "microsoft/playwright",
+      "stars": 104179,
+      "delta": null,
+      "pushedAt": "2027-01-02T03:02:49Z",
+      "forks": 7435
+    },
+    {
+      "slug": "dsh-our-free-model",
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "stars": 104140,
+      "delta": null,
+      "pushedAt": "2027-01-01T10:36:36Z",
+      "forks": 3061
+    },
+    {
+      "slug": "opencut",
+      "repo": "OpenCut-app/OpenCut",
+      "stars": 101531,
+      "delta": null,
+      "pushedAt": "2026-09-24T09:24:44Z",
+      "forks": 10205
+    },
+    {
+      "slug": "omniroute",
+      "repo": "diegosouzapw/OmniRoute",
+      "stars": 99001,
+      "delta": null,
+      "pushedAt": "2027-01-02T09:54:12Z",
+      "forks": 15899
+    },
+    {
+      "slug": "understand-anything",
+      "repo": "Egonex-AI/Understand-Anything",
+      "stars": 98660,
+      "delta": null,
+      "pushedAt": "2026-12-27T10:13:40Z",
+      "forks": 8365
+    },
+    {
+      "slug": "openhands",
+      "repo": "OpenHands/OpenHands",
+      "stars": 96855,
+      "delta": null,
+      "pushedAt": "2027-01-02T10:56:35Z",
+      "forks": 13072
+    },
+    {
+      "slug": "puppeteer",
+      "repo": "puppeteer/puppeteer",
+      "stars": 96023,
+      "delta": null,
+      "pushedAt": "2026-12-31T09:16:23Z",
+      "forks": 9611
+    },
+    {
+      "slug": "last30days",
+      "repo": "mvanhorn/last30days-skill",
+      "stars": 89435,
+      "delta": null,
+      "pushedAt": "2027-01-02T06:25:40Z",
+      "forks": 7995
+    },
+    {
+      "slug": "ppt-master",
+      "repo": "hugohe3/ppt-master",
+      "stars": 88129,
+      "delta": null,
+      "pushedAt": "2027-01-02T11:35:35Z",
+      "forks": 6764
+    },
+    {
+      "slug": "lobehub",
+      "repo": "lobehub/lobe-chat",
+      "stars": 87046,
+      "delta": null,
+      "pushedAt": "2027-01-02T00:33:17Z",
+      "forks": 16520
+    },
+    {
+      "slug": "remotion",
+      "repo": "remotion-dev/remotion",
+      "stars": 83017,
+      "delta": null,
+      "pushedAt": "2027-01-02T10:58:58Z",
+      "forks": 7452
+    },
+    {
+      "slug": "awesome-claude-skills",
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "stars": 82655,
+      "delta": null,
+      "pushedAt": "2026-09-18T07:16:11Z",
+      "forks": 10710
+    },
+    {
+      "slug": "codegraph",
+      "repo": "colbymchenry/codegraph",
+      "stars": 81587,
+      "delta": null,
+      "pushedAt": "2027-01-01T11:18:43Z",
+      "forks": 5467
+    },
+    {
+      "slug": "hoppscotch",
+      "repo": "hoppscotch/hoppscotch",
+      "stars": 81302,
+      "delta": null,
+      "pushedAt": "2026-12-30T16:53:10Z",
+      "forks": 6370
+    },
+    {
+      "slug": "hindsight",
+      "repo": "vectorize-io/hindsight",
+      "stars": 78599,
+      "delta": null,
+      "pushedAt": "2026-12-31T21:23:56Z",
+      "forks": 9521
+    },
+    {
+      "slug": "font-awesome",
+      "repo": "FortAwesome/Font-Awesome",
+      "stars": 77119,
+      "delta": null,
+      "pushedAt": "2026-07-15T18:15:53Z",
+      "forks": 12109
+    },
+    {
+      "slug": "cli-anything",
+      "repo": "HKUDS/CLI-Anything",
+      "stars": 76697,
+      "delta": null,
+      "pushedAt": "2026-11-20T10:05:15Z",
+      "forks": 6915
+    },
+    {
+      "slug": "stable-diffusion",
+      "repo": "CompVis/stable-diffusion",
+      "stars": 73626,
+      "delta": null,
+      "pushedAt": "2024-06-18T01:53:49Z",
+      "forks": 10568
+    },
+    {
+      "slug": "strata",
+      "repo": "Niko1221/Strata",
+      "stars": 73151,
+      "delta": null,
+      "pushedAt": "2027-01-01T18:37:05Z",
+      "forks": 8238
+    },
+    {
+      "slug": "freellmapi",
+      "repo": "tashfeenahmed/freellmapi",
+      "stars": 71574,
+      "delta": null,
+      "pushedAt": "2027-01-01T15:08:24Z",
+      "forks": 11194
+    },
+    {
+      "slug": "chartjs",
+      "repo": "chartjs/Chart.js",
+      "stars": 67936,
+      "delta": null,
+      "pushedAt": "2027-01-01T17:30:20Z",
+      "forks": 12125
+    },
+    {
+      "slug": "gpt4free",
+      "repo": "xtekky/gpt4free",
+      "stars": 67289,
+      "delta": null,
+      "pushedAt": "2026-12-30T21:54:06Z",
+      "forks": 13397
+    },
+    {
+      "slug": "litellm",
+      "repo": "BerriAI/litellm",
+      "stars": 66500,
+      "delta": null,
+      "pushedAt": "2027-01-01T11:43:11Z",
+      "forks": 14614
+    },
+    {
+      "slug": "astro",
+      "repo": "withastro/astro",
+      "stars": 65152,
+      "delta": null,
+      "pushedAt": "2027-01-01T20:10:36Z",
+      "forks": 4034
+    },
+    {
+      "slug": "chrome-devtools-mcp",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 65125,
+      "delta": null,
+      "pushedAt": "2026-12-30T12:28:44Z",
+      "forks": 4639
+    },
+    {
+      "slug": "plane",
+      "repo": "makeplane/plane",
+      "stars": 64937,
+      "delta": null,
+      "pushedAt": "2027-01-01T16:43:46Z",
+      "forks": 6877
+    },
+    {
+      "slug": "html5-boilerplate",
+      "repo": "h5bp/html5-boilerplate",
+      "stars": 57735,
+      "delta": null,
+      "pushedAt": "2027-01-01T08:44:48Z",
+      "forks": 12185
+    },
+    {
+      "slug": "agent-browser",
+      "repo": "vercel-labs/agent-browser",
+      "stars": 57245,
+      "delta": null,
+      "pushedAt": "2026-12-30T21:12:20Z",
+      "forks": 3975
+    },
+    {
+      "slug": "requests",
+      "repo": "psf/requests",
+      "stars": 55141,
+      "delta": null,
+      "pushedAt": "2026-12-28T18:52:27Z",
+      "forks": 10623
+    },
+    {
+      "slug": "cherry-studio",
+      "repo": "CherryHQ/cherry-studio",
+      "stars": 55076,
+      "delta": null,
+      "pushedAt": "2027-01-02T12:31:05Z",
+      "forks": 5540
+    },
+    {
+      "slug": "clawskills-sh",
+      "repo": "VoltAgent/awesome-openclaw-skills",
+      "stars": 54557,
+      "delta": null,
+      "pushedAt": "2026-12-31T11:28:21Z",
+      "forks": 5125
+    },
+    {
+      "slug": "new-api",
+      "repo": "QuantumNous/new-api",
+      "stars": 54519,
+      "delta": null,
+      "pushedAt": "2027-01-01T08:42:10Z",
+      "forks": 13353
+    },
+    {
+      "slug": "magpie",
+      "repo": "yetone/magpie",
+      "stars": 54333,
+      "delta": null,
+      "pushedAt": "2027-01-02T13:04:05Z",
+      "forks": 5214
+    },
+    {
+      "slug": "ionic-framework",
+      "repo": "ionic-team/ionic-framework",
+      "stars": 52899,
+      "delta": null,
+      "pushedAt": "2027-01-01T02:44:27Z",
+      "forks": 13304
+    },
+    {
+      "slug": "localai",
+      "repo": "mudler/LocalAI",
+      "stars": 51277,
+      "delta": null,
+      "pushedAt": "2027-01-02T09:56:32Z",
+      "forks": 4773
+    },
+    {
+      "slug": "pixijs",
+      "repo": "pixijs/pixijs",
+      "stars": 49417,
+      "delta": null,
+      "pushedAt": "2026-12-23T20:35:37Z",
+      "forks": 5310
+    },
+    {
+      "slug": "astrbot",
+      "repo": "AstrBotDevs/AstrBot",
+      "stars": 49073,
+      "delta": null,
+      "pushedAt": "2027-01-01T18:41:35Z",
+      "forks": 3942
+    },
+    {
+      "slug": "cowagent",
+      "repo": "zhayujie/CowAgent",
+      "stars": 48661,
+      "delta": null,
+      "pushedAt": "2027-01-01T04:01:25Z",
+      "forks": 10554
+    },
+    {
+      "slug": "obscura",
+      "repo": "h4ckf0r0day/obscura",
+      "stars": 47894,
+      "delta": null,
+      "pushedAt": "2026-12-31T16:20:58Z",
+      "forks": 3947
+    },
+    {
+      "slug": "momentjs",
+      "repo": "moment/moment",
+      "stars": 47839,
+      "delta": null,
+      "pushedAt": "2026-10-08T16:26:56Z",
+      "forks": 6975
+    },
+    {
+      "slug": "find-skills",
+      "repo": "vercel-labs/skills",
+      "stars": 46142,
+      "delta": null,
+      "pushedAt": "2026-12-29T10:14:17Z",
+      "forks": 4273
+    },
+    {
+      "slug": "postiz",
+      "repo": "gitroomhq/postiz-app",
+      "stars": 45029,
+      "delta": null,
+      "pushedAt": "2027-01-02T08:48:21Z",
+      "forks": 8765
+    },
+    {
+      "slug": "prompt-optimizer",
+      "repo": "linshenkx/prompt-optimizer",
+      "stars": 44399,
+      "delta": null,
+      "pushedAt": "2027-01-02T07:06:32Z",
+      "forks": 4966
+    },
+    {
+      "slug": "maigret",
+      "repo": "soxoj/maigret",
+      "stars": 44089,
+      "delta": null,
+      "pushedAt": "2027-01-02T11:47:55Z",
+      "forks": 3650
+    },
+    {
+      "slug": "openhuman",
+      "repo": "tinyhumansai/openhuman",
+      "stars": 43410,
+      "delta": null,
+      "pushedAt": "2026-12-15T11:30:52Z",
+      "forks": 4252
+    },
+    {
+      "slug": "chatbox",
+      "repo": "chatboxai/chatbox",
+      "stars": 42924,
+      "delta": null,
+      "pushedAt": "2026-12-30T13:30:16Z",
+      "forks": 4470
+    },
+    {
+      "slug": "oh-my-pi",
+      "repo": "can1357/oh-my-pi",
+      "stars": 42401,
+      "delta": null,
+      "pushedAt": "2027-01-02T12:38:04Z",
+      "forks": 5160
+    },
+    {
+      "slug": "oh-my-claudecode",
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "stars": 41491,
+      "delta": null,
+      "pushedAt": "2027-01-01T14:11:50Z",
+      "forks": 3695
+    },
+    {
+      "slug": "videojs",
+      "repo": "videojs/video.js",
+      "stars": 40366,
+      "delta": null,
+      "pushedAt": "2026-12-31T09:25:00Z",
+      "forks": 7512
+    },
+    {
+      "slug": "insomnia",
+      "repo": "Kong/insomnia",
+      "stars": 40242,
+      "delta": null,
+      "pushedAt": "2027-01-01T11:10:39Z",
+      "forks": 2398
+    },
+    {
+      "slug": "fastchat",
+      "repo": "lm-sys/FastChat",
+      "stars": 39550,
+      "delta": null,
+      "pushedAt": "2026-05-01T00:25:53Z",
+      "forks": 4760
+    },
+    {
+      "slug": "awesome-agent-skills",
+      "repo": "VoltAgent/awesome-agent-skills",
+      "stars": 38777,
+      "delta": null,
+      "pushedAt": "2026-12-31T17:07:58Z",
+      "forks": 4665
+    },
+    {
+      "slug": "buzz",
+      "repo": "block/buzz",
+      "stars": 38304,
+      "delta": null,
+      "pushedAt": "2027-01-01T09:06:20Z",
+      "forks": 4983
+    },
+    {
+      "slug": "impressjs",
+      "repo": "impress/impress.js",
+      "stars": 38140,
+      "delta": null,
+      "pushedAt": "2026-07-23T07:05:16Z",
+      "forks": 6536
+    },
+    {
+      "slug": "1panel",
+      "repo": "1Panel-dev/1Panel",
+      "stars": 37727,
+      "delta": null,
+      "pushedAt": "2027-01-01T06:05:27Z",
+      "forks": 3443
+    },
+    {
+      "slug": "cua",
+      "repo": "trycua/cua",
+      "stars": 37698,
+      "delta": null,
+      "pushedAt": "2027-01-02T11:28:59Z",
+      "forks": 2885
+    },
+    {
+      "slug": "awesome-gpt-image-2",
+      "repo": "freestylefly/awesome-gpt-image-2",
+      "stars": 37061,
+      "delta": null,
+      "pushedAt": "2026-12-17T00:26:42Z",
+      "forks": 3495
+    },
+    {
+      "slug": "agent-skills",
+      "repo": "vercel-labs/agent-skills",
+      "stars": 36615,
+      "delta": null,
+      "pushedAt": "2026-12-28T20:39:10Z",
+      "forks": 3234
+    },
+    {
+      "slug": "reasonix",
+      "repo": "esengine/DeepSeek-Reasonix",
+      "stars": 35791,
+      "delta": null,
+      "pushedAt": "2026-11-12T08:30:31Z",
+      "forks": 2643
+    },
+    {
+      "slug": "hiddify",
+      "repo": "hiddify/hiddify-app",
+      "stars": 35691,
+      "delta": null,
+      "pushedAt": "2027-01-02T00:22:28Z",
+      "forks": 3417
+    },
+    {
+      "slug": "dbx",
+      "repo": "t8y2/dbx",
+      "stars": 35661,
+      "delta": null,
+      "pushedAt": "2027-01-01T17:57:04Z",
+      "forks": 3200
+    },
+    {
+      "slug": "fullpagejs",
+      "repo": "alvarotrigo/fullPage.js",
+      "stars": 35329,
+      "delta": null,
+      "pushedAt": "2026-12-04T17:31:06Z",
+      "forks": 7017
+    },
+    {
+      "slug": "aionui",
+      "repo": "iOfficeAI/AionUi",
+      "stars": 35110,
+      "delta": null,
+      "pushedAt": "2026-11-05T05:31:20Z",
+      "forks": 3683
+    },
+    {
+      "slug": "officecli",
+      "repo": "iOfficeAI/OfficeCLI",
+      "stars": 34438,
+      "delta": null,
+      "pushedAt": "2026-12-29T09:09:53Z",
+      "forks": 2374
+    },
+    {
+      "slug": "telegram",
+      "repo": "telegramdesktop/tdesktop",
+      "stars": 34102,
+      "delta": null,
+      "pushedAt": "2027-01-01T10:43:51Z",
+      "forks": 8053
+    },
+    {
+      "slug": "codex-plusplus",
+      "repo": "BigPizzaV3/CodexPlusPlus",
+      "stars": 34048,
+      "delta": null,
+      "pushedAt": "2027-01-02T07:54:43Z",
+      "forks": 2252
+    },
+    {
+      "slug": "opencli",
+      "repo": "jackwener/OpenCLI",
+      "stars": 34027,
+      "delta": null,
+      "pushedAt": "2026-12-30T21:25:51Z",
+      "forks": 3343
+    },
+    {
+      "slug": "oh-my-codex",
+      "repo": "Yeachan-Heo/oh-my-codex",
+      "stars": 34022,
+      "delta": null,
+      "pushedAt": "2027-01-02T04:57:39Z",
+      "forks": 2548
+    },
+    {
+      "slug": "hypit",
+      "repo": "hypit-ai/hypit",
+      "stars": 34013,
+      "delta": null,
+      "pushedAt": "2026-12-31T21:01:47Z",
+      "forks": 4078
+    },
+    {
+      "slug": "video-use",
+      "repo": "browser-use/video-use",
+      "stars": 32971,
+      "delta": null,
+      "pushedAt": "2026-10-08T22:17:01Z",
+      "forks": 3802
+    },
+    {
+      "slug": "univer",
+      "repo": "dream-num/univer",
+      "stars": 32819,
+      "delta": null,
+      "pushedAt": "2027-01-01T05:03:07Z",
+      "forks": 2851
+    },
+    {
+      "slug": "watermarks-remover",
+      "repo": "guillaumemeyer/watermarks-remover",
+      "stars": 31589,
+      "delta": null,
+      "pushedAt": "2026-12-29T19:03:49Z",
+      "forks": 3485
+    },
+    {
+      "slug": "aitoearn",
+      "repo": "yikart/AiToEarn",
+      "stars": 31491,
+      "delta": null,
+      "pushedAt": "2026-12-31T06:30:43Z",
+      "forks": 5460
+    },
+    {
+      "slug": "jspdf",
+      "repo": "parallax/jsPDF",
+      "stars": 31307,
+      "delta": null,
+      "pushedAt": "2026-12-31T10:52:00Z",
+      "forks": 4797
+    },
+    {
+      "slug": "pixelle-video",
+      "repo": "ATH-MaaS/Pixelle-Video",
+      "stars": 31222,
+      "delta": null,
+      "pushedAt": "2026-06-14T12:40:58Z",
+      "forks": 4496
+    },
+    {
+      "slug": "ego-lite",
+      "repo": "citrolabs/ego-lite",
+      "stars": 30945,
+      "delta": null,
+      "pushedAt": "2027-01-01T04:24:30Z",
+      "forks": 1740
+    },
+    {
+      "slug": "maple-font",
+      "repo": "subframe7536/maple-font",
+      "stars": 30628,
+      "delta": null,
+      "pushedAt": "2027-01-01T07:26:37Z",
+      "forks": 1261
+    },
+    {
+      "slug": "clash-rules",
+      "repo": "Loyalsoldier/clash-rules",
+      "stars": 29945,
+      "delta": null,
+      "pushedAt": "2027-01-01T22:35:32Z",
+      "forks": 2239
+    },
+    {
+      "slug": "smsforwarder",
+      "repo": "pppscn/SmsForwarder",
+      "stars": 29943,
+      "delta": null,
+      "pushedAt": "2027-01-01T01:18:08Z",
+      "forks": 3655
+    },
+    {
+      "slug": "page-agent",
+      "repo": "alibaba/page-agent",
+      "stars": 29931,
+      "delta": null,
+      "pushedAt": "2026-12-30T07:17:00Z",
+      "forks": 2647
+    },
+    {
+      "slug": "yeti",
+      "repo": "foundation/yeti",
+      "stars": 29840,
+      "delta": null,
+      "pushedAt": "2027-01-02T02:34:40Z",
+      "forks": 5359
+    },
+    {
+      "slug": "paseo",
+      "repo": "getpaseo/paseo",
+      "stars": 29537,
+      "delta": null,
+      "pushedAt": "2027-01-01T13:00:38Z",
+      "forks": 3724
+    },
+    {
+      "slug": "planning-with-files",
+      "repo": "OthmanAdi/planning-with-files",
+      "stars": 28913,
+      "delta": null,
+      "pushedAt": "2026-12-31T16:34:37Z",
+      "forks": 2392
+    },
+    {
+      "slug": "baoyu-skills",
+      "repo": "JimLiu/baoyu-skills",
+      "stars": 28896,
+      "delta": null,
+      "pushedAt": "2026-11-20T05:47:41Z",
+      "forks": 3126
+    },
+    {
+      "slug": "ai-sdk",
+      "repo": "vercel/ai",
+      "stars": 28855,
+      "delta": null,
+      "pushedAt": "2027-01-02T11:01:13Z",
+      "forks": 6155
+    },
+    {
+      "slug": "ungoogled-chromium",
+      "repo": "ungoogled-software/ungoogled-chromium",
+      "stars": 28636,
+      "delta": null,
+      "pushedAt": "2026-12-31T14:21:58Z",
+      "forks": 1324
+    },
+    {
+      "slug": "langbot",
+      "repo": "langbot-app/LangBot",
+      "stars": 28507,
+      "delta": null,
+      "pushedAt": "2027-01-02T03:40:06Z",
+      "forks": 2668
+    },
+    {
+      "slug": "slick",
+      "repo": "kenwheeler/slick",
+      "stars": 28491,
+      "delta": null,
+      "pushedAt": "2026-12-30T17:08:06Z",
+      "forks": 5668
+    },
+    {
+      "slug": "clashparty",
+      "repo": "mihomo-party-org/clash-party",
+      "stars": 27823,
+      "delta": null,
+      "pushedAt": "2027-01-01T15:37:15Z",
+      "forks": 2195
+    },
+    {
+      "slug": "apktool",
+      "repo": "iBotPeaches/Apktool",
+      "stars": 27782,
+      "delta": null,
+      "pushedAt": "2026-12-31T20:36:31Z",
+      "forks": 4333
+    },
+    {
+      "slug": "shields-io",
+      "repo": "badges/shields",
+      "stars": 27560,
+      "delta": null,
+      "pushedAt": "2027-01-02T05:17:22Z",
+      "forks": 5628
+    },
+    {
+      "slug": "driverjs",
+      "repo": "nilbuild/driver.js",
+      "stars": 27421,
+      "delta": null,
+      "pushedAt": "2026-11-14T15:25:19Z",
+      "forks": 1236
+    },
+    {
+      "slug": "lucide",
+      "repo": "lucide-icons/lucide",
+      "stars": 26956,
+      "delta": null,
+      "pushedAt": "2026-12-31T12:38:04Z",
+      "forks": 1880
+    },
+    {
+      "slug": "stagehand",
+      "repo": "browserbase/stagehand",
+      "stars": 26469,
+      "delta": null,
+      "pushedAt": "2027-01-01T16:08:03Z",
+      "forks": 1921
+    },
+    {
+      "slug": "simple-icons",
+      "repo": "simple-icons/simple-icons",
+      "stars": 26457,
+      "delta": null,
+      "pushedAt": "2027-01-02T06:26:26Z",
+      "forks": 3217
+    },
+    {
+      "slug": "humanizer-zh",
+      "repo": "op7418/Humanizer-zh",
+      "stars": 26082,
+      "delta": null,
+      "pushedAt": "2026-09-23T02:24:28Z",
+      "forks": 1584
+    },
+    {
+      "slug": "modernizr",
+      "repo": "Modernizr/Modernizr",
+      "stars": 25673,
+      "delta": null,
+      "pushedAt": "2027-01-01T23:41:41Z",
+      "forks": 2907
+    },
+    {
+      "slug": "bongocat",
+      "repo": "ayangweb/BongoCat",
+      "stars": 25436,
+      "delta": null,
+      "pushedAt": "2026-12-31T15:56:54Z",
+      "forks": 1282
+    },
+    {
+      "slug": "highlightjs",
+      "repo": "highlightjs/highlight.js",
+      "stars": 25042,
+      "delta": null,
+      "pushedAt": "2027-01-02T13:05:08Z",
+      "forks": 3810
+    },
+    {
+      "slug": "helium",
+      "repo": "imputnet/helium",
+      "stars": 24561,
+      "delta": null,
+      "pushedAt": "2026-12-30T18:12:08Z",
+      "forks": 808
+    },
+    {
+      "slug": "anydoc",
+      "repo": "firecrawl/anydoc",
+      "stars": 24164,
+      "delta": null,
+      "pushedAt": "2026-12-29T03:47:37Z",
+      "forks": 1604
+    },
+    {
+      "slug": "bulk-crap-uninstaller",
+      "repo": "BCUninstaller/Bulk-Crap-Uninstaller",
+      "stars": 23875,
+      "delta": null,
+      "pushedAt": "2026-09-07T23:26:21Z",
+      "forks": 1040
+    },
+    {
+      "slug": "openshell",
+      "repo": "NVIDIA/OpenShell",
+      "stars": 22915,
+      "delta": null,
+      "pushedAt": "2027-01-01T13:07:25Z",
+      "forks": 2226
+    },
+    {
+      "slug": "emberjs",
+      "repo": "emberjs/ember.js",
+      "stars": 22574,
+      "delta": null,
+      "pushedAt": "2027-01-02T07:26:14Z",
+      "forks": 4182
+    },
+    {
+      "slug": "html-anything",
+      "repo": "nexu-io/html-anything",
+      "stars": 22003,
+      "delta": null,
+      "pushedAt": "2027-01-02T00:34:14Z",
+      "forks": 2219
+    },
+    {
+      "slug": "motion-canvas",
+      "repo": "motion-canvas/motion-canvas",
+      "stars": 21883,
+      "delta": null,
+      "pushedAt": "2026-07-02T20:01:32Z",
+      "forks": 1155
+    },
+    {
+      "slug": "browser-harness",
+      "repo": "browser-use/browser-harness",
+      "stars": 19654,
+      "delta": null,
+      "pushedAt": "2026-12-28T19:22:02Z",
+      "forks": 1947
+    },
+    {
+      "slug": "compositor",
+      "repo": "robbietilton/Compositor",
+      "stars": 19574,
+      "delta": null,
+      "pushedAt": "2026-12-30T04:00:15Z",
+      "forks": 1943
+    },
+    {
+      "slug": "mojs",
+      "repo": "mojs/mojs",
+      "stars": 19032,
+      "delta": null,
+      "pushedAt": "2026-07-30T16:54:33Z",
+      "forks": 917
+    },
+    {
+      "slug": "uikit",
+      "repo": "uikit/uikit",
+      "stars": 18536,
+      "delta": null,
+      "pushedAt": "2026-12-26T22:39:22Z",
+      "forks": 2279
+    },
+    {
+      "slug": "ionicons",
+      "repo": "ionic-team/ionicons",
+      "stars": 18312,
+      "delta": null,
+      "pushedAt": "2026-11-19T20:47:07Z",
+      "forks": 2044
+    },
+    {
+      "slug": "nanazip",
+      "repo": "M2Team/NanaZip",
+      "stars": 17279,
+      "delta": null,
+      "pushedAt": "2026-12-31T15:08:58Z",
+      "forks": 463
+    },
+    {
+      "slug": "subconverter",
+      "repo": "tindy2013/subconverter",
+      "stars": 17127,
+      "delta": null,
+      "pushedAt": "2026-07-09T15:40:27Z",
+      "forks": 3817
+    },
+    {
+      "slug": "vercel",
+      "repo": "vercel/vercel",
+      "stars": 16841,
+      "delta": null,
+      "pushedAt": "2026-12-23T23:00:06Z",
+      "forks": 3964
+    },
+    {
+      "slug": "cc-connect",
+      "repo": "chenhg5/cc-connect",
+      "stars": 16815,
+      "delta": null,
+      "pushedAt": "2026-12-24T03:28:15Z",
+      "forks": 1897
+    },
+    {
+      "slug": "bolt-new",
+      "repo": "stackblitz/bolt.new",
+      "stars": 16636,
+      "delta": null,
+      "pushedAt": "2024-12-17T06:29:27Z",
+      "forks": 14856
+    },
+    {
+      "slug": "openharness",
+      "repo": "HKUDS/OpenHarness",
+      "stars": 16412,
+      "delta": null,
+      "pushedAt": "2026-11-23T04:28:10Z",
+      "forks": 2625
+    },
+    {
+      "slug": "genoffice",
+      "repo": "genspark-ai/genoffice",
+      "stars": 16410,
+      "delta": null,
+      "pushedAt": "2027-01-01T01:05:58Z",
+      "forks": 2174
+    },
+    {
+      "slug": "midscene",
+      "repo": "web-infra-dev/midscene",
+      "stars": 16233,
+      "delta": null,
+      "pushedAt": "2026-12-30T12:16:48Z",
+      "forks": 1281
+    },
+    {
+      "slug": "awesome-free-llm-apis",
+      "repo": "mnfst/awesome-free-llm-apis",
+      "stars": 16184,
+      "delta": null,
+      "pushedAt": "2027-01-01T12:11:11Z",
+      "forks": 2082
+    },
+    {
+      "slug": "e2b",
+      "repo": "e2b-dev/E2B",
+      "stars": 15454,
+      "delta": null,
+      "pushedAt": "2026-12-29T20:48:48Z",
+      "forks": 1262
+    },
+    {
+      "slug": "freebuff",
+      "repo": "CodebuffAI/freebuff",
+      "stars": 15322,
+      "delta": null,
+      "pushedAt": "2027-01-02T00:08:42Z",
+      "forks": 1693
+    },
+    {
+      "slug": "browseros",
+      "repo": "browseros-ai/BrowserOS",
+      "stars": 14908,
+      "delta": null,
+      "pushedAt": "2027-01-02T10:17:48Z",
+      "forks": 1626
+    },
+    {
+      "slug": "octop",
+      "repo": "TencentCloud/Octop",
+      "stars": 14164,
+      "delta": null,
+      "pushedAt": "2026-12-31T13:14:14Z",
+      "forks": 1985
+    },
+    {
+      "slug": "ui-skills",
+      "repo": "ibelick/ui-skills",
+      "stars": 12848,
+      "delta": null,
+      "pushedAt": "2027-01-01T14:48:15Z",
+      "forks": 617
+    },
+    {
+      "slug": "presenton",
+      "repo": "presenton/presenton",
+      "stars": 12532,
+      "delta": null,
+      "pushedAt": "2026-12-28T09:51:00Z",
+      "forks": 1895
+    },
+    {
+      "slug": "cindy",
+      "repo": "makecindy/cindy",
+      "stars": 11911,
+      "delta": null,
+      "pushedAt": "2027-01-01T23:58:25Z",
+      "forks": 1696
+    },
+    {
+      "slug": "clashmi",
+      "repo": "KaringX/clashmi",
+      "stars": 11595,
+      "delta": null,
+      "pushedAt": "2026-12-24T11:55:05Z",
+      "forks": 711
+    },
+    {
+      "slug": "awesome-opencode",
+      "repo": "awesome-opencode/awesome-opencode",
+      "stars": 11531,
+      "delta": null,
+      "pushedAt": "2027-01-01T18:59:02Z",
+      "forks": 1319
+    },
+    {
+      "slug": "browserskill",
+      "repo": "Tencent/BrowserSkill",
+      "stars": 11343,
+      "delta": null,
+      "pushedAt": "2026-12-29T07:34:50Z",
+      "forks": 865
+    },
+    {
+      "slug": "sub-store",
+      "repo": "sub-store-org/Sub-Store",
+      "stars": 11173,
+      "delta": null,
+      "pushedAt": "2026-12-30T00:27:29Z",
+      "forks": 1479
+    },
+    {
+      "slug": "notepad--",
+      "repo": "cxasm/notepad--",
+      "stars": 10898,
+      "delta": null,
+      "pushedAt": "2026-12-28T06:01:06Z",
+      "forks": 431
+    },
+    {
+      "slug": "remotion-best-practices",
+      "repo": "remotion-dev/skills",
+      "stars": 10785,
+      "delta": null,
+      "pushedAt": "2026-12-30T18:03:10Z",
+      "forks": 1251
+    },
+    {
+      "slug": "chathub",
+      "repo": "chathub-dev/chathub",
+      "stars": 10658,
+      "delta": null,
+      "pushedAt": "2026-10-20T07:24:26Z",
+      "forks": 1107
+    },
+    {
+      "slug": "sspanel-uim",
+      "repo": "Anankke/SSPanel-UIM",
+      "stars": 10454,
+      "delta": null,
+      "pushedAt": "2026-12-31T19:49:53Z",
+      "forks": 3382
+    },
+    {
+      "slug": "tokeneconomizer",
+      "repo": "microsoft/TokenEconomizer",
+      "stars": 9837,
+      "delta": null,
+      "pushedAt": "2026-12-18T23:52:36Z",
+      "forks": 732
+    },
+    {
+      "slug": "clawhub-ai",
+      "repo": "openclaw/clawhub",
+      "stars": 9606,
+      "delta": null,
+      "pushedAt": "2027-01-01T17:17:33Z",
+      "forks": 1503
+    },
+    {
+      "slug": "web-access",
+      "repo": "eze-is/web-access",
+      "stars": 9590,
+      "delta": null,
+      "pushedAt": "2026-10-14T11:30:02Z",
+      "forks": 684
+    },
+    {
+      "slug": "modelscope",
+      "repo": "modelscope/modelscope",
+      "stars": 9278,
+      "delta": null,
+      "pushedAt": "2026-12-29T17:35:57Z",
+      "forks": 1014
+    },
+    {
+      "slug": "handraw-style",
+      "repo": "yang0/handraw-style",
+      "stars": 9139,
+      "delta": null,
+      "pushedAt": "2026-12-31T06:19:53Z",
+      "forks": 1054
+    },
+    {
+      "slug": "aishort",
+      "repo": "rockbenben/ChatGPT-Shortcut",
+      "stars": 9094,
+      "delta": null,
+      "pushedAt": "2027-01-02T00:30:06Z",
+      "forks": 983
+    },
+    {
+      "slug": "codegeex",
+      "repo": "THUDM/CodeGeeX",
+      "stars": 8794,
+      "delta": null,
+      "pushedAt": "2024-08-13T05:59:38Z",
+      "forks": 692
+    },
+    {
+      "slug": "i18next",
+      "repo": "i18next/i18next",
+      "stars": 8678,
+      "delta": null,
+      "pushedAt": "2026-12-25T08:05:54Z",
+      "forks": 714
+    },
+    {
+      "slug": "models-dev",
+      "repo": "anomalyco/models.dev",
+      "stars": 8256,
+      "delta": null,
+      "pushedAt": "2027-01-02T00:51:18Z",
+      "forks": 2570
+    },
+    {
+      "slug": "jellyfish",
+      "repo": "Forget-C/Jellyfish",
+      "stars": 7861,
+      "delta": null,
+      "pushedAt": "2027-01-01T13:34:32Z",
+      "forks": 1318
+    },
+    {
+      "slug": "darwin-skill",
+      "repo": "alchaincyf/darwin-skill",
+      "stars": 7595,
+      "delta": null,
+      "pushedAt": "2026-12-24T23:35:20Z",
+      "forks": 760
+    },
+    {
+      "slug": "infographic",
+      "repo": "antvis/Infographic",
+      "stars": 7333,
+      "delta": null,
+      "pushedAt": "2026-12-02T04:57:19Z",
+      "forks": 588
+    },
+    {
+      "slug": "answer-me-with-html",
+      "repo": "QingYunA/answer-me-with-html",
+      "stars": 7249,
+      "delta": null,
+      "pushedAt": "2026-12-30T19:53:58Z",
+      "forks": 501
+    },
+    {
+      "slug": "motty",
+      "repo": "t8y2/motty",
+      "stars": 7175,
+      "delta": null,
+      "pushedAt": "2027-01-02T10:07:34Z",
+      "forks": 647
+    },
+    {
+      "slug": "acl4ssr",
+      "repo": "ACL4SSR/ACL4SSR",
+      "stars": 7138,
+      "delta": null,
+      "pushedAt": "2026-12-27T03:50:42Z",
+      "forks": 2041
+    },
+    {
+      "slug": "awesome-freellm-apis",
+      "repo": "open-free-llm-api/awesome-freellm-apis",
+      "stars": 7045,
+      "delta": null,
+      "pushedAt": "2026-12-26T10:29:32Z",
+      "forks": 1121
+    },
+    {
+      "slug": "summarize",
+      "repo": "steipete/summarize",
+      "stars": 6933,
+      "delta": null,
+      "pushedAt": "2026-12-30T05:25:01Z",
+      "forks": 479
+    },
+    {
+      "slug": "notepad3",
+      "repo": "rizonesoft/Notepad3",
+      "stars": 6900,
+      "delta": null,
+      "pushedAt": "2026-12-31T16:07:20Z",
+      "forks": 427
+    },
+    {
+      "slug": "wechatsync",
+      "repo": "wechatsync/Wechatsync",
+      "stars": 6823,
+      "delta": null,
+      "pushedAt": "2026-12-19T15:59:43Z",
+      "forks": 1157
+    },
+    {
+      "slug": "codepilot",
+      "repo": "op7418/CodePilot",
+      "stars": 6557,
+      "delta": null,
+      "pushedAt": "2026-12-03T14:25:13Z",
+      "forks": 702
+    },
+    {
+      "slug": "sub-web",
+      "repo": "CareyWang/sub-web",
+      "stars": 6462,
+      "delta": null,
+      "pushedAt": "2026-12-24T08:52:17Z",
+      "forks": 1998
+    },
+    {
+      "slug": "landrop",
+      "repo": "LANDrop/LANDrop",
+      "stars": 6013,
+      "delta": null,
+      "pushedAt": "2024-08-14T03:48:50Z",
+      "forks": 500
+    },
+    {
+      "slug": "bento",
+      "repo": "nyblnet/bento",
+      "stars": 5973,
+      "delta": null,
+      "pushedAt": "2027-01-01T22:20:51Z",
+      "forks": 410
+    },
+    {
+      "slug": "cc-switch-cli",
+      "repo": "SaladDay/cc-switch-cli",
+      "stars": 5758,
+      "delta": null,
+      "pushedAt": "2026-12-28T10:59:53Z",
+      "forks": 376
+    },
+    {
+      "slug": "monkeycode",
+      "repo": "chaitin/MonkeyCode",
+      "stars": 5606,
+      "delta": null,
+      "pushedAt": "2026-12-30T03:22:44Z",
+      "forks": 860
+    },
+    {
+      "slug": "notepad4",
+      "repo": "zufuliu/notepad4",
+      "stars": 5231,
+      "delta": null,
+      "pushedAt": "2026-12-25T09:53:18Z",
+      "forks": 341
+    },
+    {
+      "slug": "html-video",
+      "repo": "nexu-io/html-video",
+      "stars": 5097,
+      "delta": null,
+      "pushedAt": "2026-12-23T10:45:17Z",
+      "forks": 631
+    },
+    {
+      "slug": "codex-host",
+      "repo": "BytePioneer-AI/codex-host",
+      "stars": 4771,
+      "delta": null,
+      "pushedAt": "2027-01-02T01:23:49Z",
+      "forks": 519
+    },
+    {
+      "slug": "codex-app-mirror",
+      "repo": "Wangnov/codex-app-mirror",
+      "stars": 4746,
+      "delta": null,
+      "pushedAt": "2027-01-01T23:05:32Z",
+      "forks": 214
+    },
+    {
+      "slug": "nvidia-skills",
+      "repo": "NVIDIA/skills",
+      "stars": 4685,
+      "delta": null,
+      "pushedAt": "2026-12-31T18:39:16Z",
+      "forks": 669
+    },
+    {
+      "slug": "typo-css",
+      "repo": "sofish/typo.css",
+      "stars": 4553,
+      "delta": null,
+      "pushedAt": "2026-06-25T15:36:13Z",
+      "forks": 671
+    },
+    {
+      "slug": "multipost",
+      "repo": "leaperone/MultiPost-Extension",
+      "stars": 4043,
+      "delta": null,
+      "pushedAt": "2026-12-31T08:03:20Z",
+      "forks": 476
+    },
+    {
+      "slug": "codex-router",
+      "repo": "duolahypercho/codex-router",
+      "stars": 4002,
+      "delta": null,
+      "pushedAt": "2026-12-28T15:13:35Z",
+      "forks": 400
+    },
+    {
+      "slug": "wewrite",
+      "repo": "oaker-io/wewrite",
+      "stars": 3970,
+      "delta": null,
+      "pushedAt": "2026-12-28T09:54:02Z",
+      "forks": 585
+    },
+    {
+      "slug": "pinky",
+      "repo": "DIYgod/pinky",
+      "stars": 3748,
+      "delta": null,
+      "pushedAt": "2027-01-02T09:39:06Z",
+      "forks": 420
+    },
+    {
+      "slug": "anaer-sub",
+      "repo": "anaer/Sub",
+      "stars": 3716,
+      "delta": null,
+      "pushedAt": "2027-01-01T17:57:58Z",
+      "forks": 428
+    },
+    {
+      "slug": "echobird",
+      "repo": "edison7009/EchoBird",
+      "stars": 3653,
+      "delta": null,
+      "pushedAt": "2027-01-01T07:03:39Z",
+      "forks": 413
+    },
+    {
+      "slug": "web-quality-skills",
+      "repo": "addyosmani/web-quality-skills",
+      "stars": 3386,
+      "delta": null,
+      "pushedAt": "2026-08-24T21:07:36Z",
+      "forks": 287
+    },
+    {
+      "slug": "superclue",
+      "repo": "CLUEbenchmark/SuperCLUE",
+      "stars": 3304,
+      "delta": null,
+      "pushedAt": "2026-02-06T11:40:46Z",
+      "forks": 111
+    },
+    {
+      "slug": "openclaw101",
+      "repo": "mengjian-github/openclaw101",
+      "stars": 2964,
+      "delta": null,
+      "pushedAt": "2027-01-01T11:28:05Z",
+      "forks": 349
+    },
+    {
+      "slug": "claude-to-im-skill",
+      "repo": "op7418/Claude-to-IM-skill",
+      "stars": 2905,
+      "delta": null,
+      "pushedAt": "2026-03-23T17:03:44Z",
+      "forks": 316
+    },
+    {
+      "slug": "bootstrap-admin-template",
+      "repo": "puikinsh/Bootstrap-Admin-Template",
+      "stars": 2865,
+      "delta": null,
+      "pushedAt": "2026-12-28T21:15:30Z",
+      "forks": 1311
+    },
+    {
+      "slug": "deep-research-skills",
+      "repo": "Weizhena/deep-research-skills",
+      "stars": 2825,
+      "delta": null,
+      "pushedAt": "2026-08-23T03:25:28Z",
+      "forks": 226
+    },
+    {
+      "slug": "chat-sdk",
+      "repo": "vercel/chat",
+      "stars": 2552,
+      "delta": null,
+      "pushedAt": "2027-01-02T13:04:32Z",
+      "forks": 397
+    },
+    {
+      "slug": "memmy",
+      "repo": "MemTensor/memmy-agent",
+      "stars": 2437,
+      "delta": null,
+      "pushedAt": "2026-12-31T17:00:14Z",
+      "forks": 242
+    },
+    {
+      "slug": "matrixmedia",
+      "repo": "hanliang97/MatrixMedia",
+      "stars": 2187,
+      "delta": null,
+      "pushedAt": "2026-12-31T08:50:00Z",
+      "forks": 358
+    },
+    {
+      "slug": "kiro-account-manager",
+      "repo": "hj01857655/kiro-account-manager",
+      "stars": 2085,
+      "delta": null,
+      "pushedAt": "2026-11-16T16:01:08Z",
+      "forks": 364
+    },
+    {
+      "slug": "netlify",
+      "repo": "netlify/cli",
+      "stars": 1947,
+      "delta": null,
+      "pushedAt": "2026-12-31T17:39:34Z",
+      "forks": 497
+    },
+    {
+      "slug": "ai-toolbox",
+      "repo": "coulsontl/ai-toolbox",
+      "stars": 1803,
+      "delta": null,
+      "pushedAt": "2026-12-30T07:13:26Z",
+      "forks": 140
+    },
+    {
+      "slug": "weclaw",
+      "repo": "fastclaw-ai/weclaw",
+      "stars": 1712,
+      "delta": null,
+      "pushedAt": "2026-11-05T08:09:28Z",
+      "forks": 215
+    },
+    {
+      "slug": "clack-clack",
+      "repo": "Chingyim/Clack-Clack",
+      "stars": 1572,
+      "delta": null,
+      "pushedAt": "2026-12-27T16:43:47Z",
+      "forks": 111
+    },
+    {
+      "slug": "awesome-cli-coding-agents",
+      "repo": "bradAGI/awesome-cli-coding-agents",
+      "stars": 1569,
+      "delta": null,
+      "pushedAt": "2026-12-28T18:22:39Z",
+      "forks": 913
+    },
+    {
+      "slug": "openpets",
+      "repo": "OpenPetsHQ/openpets",
+      "stars": 1484,
+      "delta": null,
+      "pushedAt": "2026-12-31T12:15:36Z",
+      "forks": 147
+    },
+    {
+      "slug": "libtv",
+      "repo": "libtv-labs/libtv-skills",
+      "stars": 1365,
+      "delta": null,
+      "pushedAt": "2026-03-18T03:39:29Z",
+      "forks": 131
+    },
+    {
+      "slug": "kurocat",
+      "repo": "chanke17/KuroCat",
+      "stars": 1251,
+      "delta": null,
+      "pushedAt": "2027-01-01T07:37:24Z",
+      "forks": 146
+    },
+    {
+      "slug": "motion-anything",
+      "repo": "nexu-io/motion-anything",
+      "stars": 1240,
+      "delta": null,
+      "pushedAt": "2026-12-23T10:45:22Z",
+      "forks": 146
+    },
+    {
+      "slug": "metabot",
+      "repo": "xvirobotics/metabot",
+      "stars": 1030,
+      "delta": null,
+      "pushedAt": "2026-12-21T06:14:28Z",
+      "forks": 167
+    },
+    {
+      "slug": "claw-eval",
+      "repo": "claw-eval/claw-eval",
+      "stars": 982,
+      "delta": null,
+      "pushedAt": "2027-01-01T10:59:40Z",
+      "forks": 102
+    },
+    {
+      "slug": "wechat-article-skills",
+      "repo": "aiworkskills/wechat-article-skills",
+      "stars": 827,
+      "delta": null,
+      "pushedAt": "2026-09-23T01:36:09Z",
+      "forks": 118
+    },
+    {
+      "slug": "openbrand",
+      "repo": "tight-studio/OpenBrand",
+      "stars": 819,
+      "delta": null,
+      "pushedAt": "2026-05-12T00:26:23Z",
+      "forks": 64
+    },
+    {
+      "slug": "cose",
+      "repo": "doocs/cose",
+      "stars": 786,
+      "delta": null,
+      "pushedAt": "2026-11-15T16:42:24Z",
+      "forks": 138
+    },
+    {
+      "slug": "knap",
+      "repo": "obsidianmd/knap",
+      "stars": 726,
+      "delta": null,
+      "pushedAt": "2026-10-02T14:52:14Z",
+      "forks": 28
+    },
+    {
+      "slug": "xiaohu-wechat-format",
+      "repo": "xiaohuailabs/xiaohu-wechat-format",
+      "stars": 706,
+      "delta": null,
+      "pushedAt": "2026-06-12T08:43:08Z",
+      "forks": 97
+    },
+    {
+      "slug": "ungh",
+      "repo": "unjs/ungh",
+      "stars": 698,
+      "delta": null,
+      "pushedAt": "2026-12-31T18:01:17Z",
+      "forks": 27
+    },
+    {
+      "slug": "synccaster",
+      "repo": "RyanYipeng/SyncCaster",
+      "stars": 517,
+      "delta": null,
+      "pushedAt": "2026-08-25T07:15:51Z",
+      "forks": 42
+    },
+    {
+      "slug": "tavily-ai-skills",
+      "repo": "tavily-ai/skills",
+      "stars": 504,
+      "delta": null,
+      "pushedAt": "2026-12-14T15:30:54Z",
+      "forks": 44
+    },
+    {
+      "slug": "keycat",
+      "repo": "ElloboDK/KeyCat",
+      "stars": 420,
+      "delta": null,
+      "pushedAt": "2026-12-20T13:49:09Z",
+      "forks": 50
+    },
+    {
+      "slug": "golembot",
+      "repo": "0xranx/golembot",
+      "stars": 319,
+      "delta": null,
+      "pushedAt": "2026-10-31T03:40:22Z",
+      "forks": 49
+    },
+    {
+      "slug": "oil-visual",
+      "repo": "oil-oil/oil-visual",
+      "stars": 120,
+      "delta": null,
+      "pushedAt": "2026-11-25T03:20:08Z",
+      "forks": 22
+    },
+    {
+      "slug": "skill-vetter",
+      "repo": "app-incubator-xyz/skill-vetter",
+      "stars": 64,
+      "delta": null,
+      "pushedAt": "2026-03-02T07:37:11Z",
+      "forks": 10
+    },
+    {
+      "slug": "tencent-agentmail",
+      "repo": "Tencent/AgentlyMail",
+      "stars": 52,
+      "delta": null,
+      "pushedAt": "2026-08-19T09:14:58Z",
+      "forks": 7
+    },
+    {
+      "slug": "agentmail",
+      "repo": "agentmail-to/agentmail-node",
+      "stars": 44,
+      "delta": null,
+      "pushedAt": "2026-12-29T03:16:22Z",
+      "forks": 15
+    },
+    {
+      "slug": "screenshot-infographic-skill",
+      "repo": "Wanqiu12345/screenshot-infographic-skill",
+      "stars": 6,
+      "delta": null,
+      "pushedAt": "2026-11-05T11:52:46Z",
+      "forks": 1
+    },
+    {
+      "slug": "workdaddy",
+      "repo": "babygoton/WorkDaddy",
+      "stars": 5,
+      "delta": null,
+      "pushedAt": "2026-12-24T06:33:23Z",
+      "forks": 0
+    }
+  ]
+}
