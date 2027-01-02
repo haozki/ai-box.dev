@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Skill Vetter：安装 Agent Skill 前先做一次安全审计"
 name: "Skill Vetter"
 description: "在把技能装进 Claude Code、OpenClaw 等 Agent 之前扫描源码，检测 prompt injection、凭据泄露与远程代码执行等风险。"

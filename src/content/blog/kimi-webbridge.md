@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Kimi WebBridge：经 CDP 驱动本机已登录浏览器的 Agent 桥接扩展"
 name: "Kimi WebBridge"
 description: "月之暗面 Kimi 团队推出的浏览器扩展，开放兼容多家 Agent，经 CDP 复用本机已登录 Chrome/Edge，遇验证码自动暂停交还控制权。"

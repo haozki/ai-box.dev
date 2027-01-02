@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "CowAgent：开源超级 AI 助理与 Agent Harness，多智能体、长期记忆与多通道接入"
 name: "CowAgent"
 description: "全面解析 CowAgent 的多智能体团队、三层长期记忆与多 IM 通道接入，帮助用户搭建 7×24 私人 AI 助理。"

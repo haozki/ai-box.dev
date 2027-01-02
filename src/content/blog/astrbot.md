@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "AstrBot：一站式 LLM 聊天机器人平台，把大模型接入你的 IM"
 name: "AstrBot"
 description: "全面解析 AstrBot 的机器人框架、平台适配与部署方式，帮助用户快速把大模型接入 QQ、微信、飞书等 IM 平台。"

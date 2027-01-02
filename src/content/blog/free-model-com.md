@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "free-model.com：可筛选、带活体验证的免费 LLM API 在线目录"
 name: "free-model.com"
 description: "以可搜索表格收录 20 家供应商 147+ 免费模型，逐条标注上下文、速率、是否需绑卡，并提供一键配置片段、Playground 与工具配置生成器。"

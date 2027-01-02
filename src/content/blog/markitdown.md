@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "markitdown：微软出品的文档转 Markdown 库，专为喂给 LLM 设计"
 name: "markitdown"
 description: "微软维护的 Python 转换库，把 PDF、Office、图片、音视频、HTML 等转成面向 LLM 的 Markdown，可选依赖按需安装并支持插件扩展。"

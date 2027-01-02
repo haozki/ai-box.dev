@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "OpenCode：终端 AI 编码智能体，支持 75+ 模型与 GitHub Copilot 登录"
 name: "OpenCode"
 description: "全面解析 OpenCode 的多模型支持、LSP 自动加载与 AGENTS.md 规则，帮助用户不限厂商地使用终端编码 Agent。"

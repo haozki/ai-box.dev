@@ -1,4 +1,5 @@
 ---
+category: "桌面宠物"
 title: "OpenPets：与 AI 编程 Agent 状态联动的桌面伴侣平台"
 name: "OpenPets"
 description: "本地优先的桌面动画宠物平台，通过 MCP 与 Claude Code、OpenCode 等联动，随 Agent 思考/编辑/测试/出错实时反应，气泡均为本地安全文案。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Frontend Design：让 AI 写出有个性、摆脱模板感的前端界面"
 name: "Frontend Design"
 description: "Anthropic 官方前端设计技能，在动手前引导美学方向选择，用排版、色彩主题、动效与构图打造独特的生产级界面。"

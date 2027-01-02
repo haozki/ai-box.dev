@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Vercel：推送即部署、深度优化现代 Web 框架的前端托管平台"
 name: "Vercel"
 description: "面向现代前端的部署与 Serverless 平台，对 Next.js 深度优化，Git 推送自动构建上线，提供边缘计算、开源 CLI 与预览部署。"

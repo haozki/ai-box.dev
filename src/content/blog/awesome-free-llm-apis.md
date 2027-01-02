@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "awesome-free-llm-apis：只收永久免费层的 LLM 推理接口清单"
 name: "awesome-free-llm-apis"
 description: "明确排除限时试用与赠金，只收录长期可用免费额度的文本推理 API，逐个给出 Base URL、模型表与密钥申请入口，CC0 许可。"

@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Claude Code：Anthropic 推出的终端 AI 编码智能体，能理解代码库并自主执行复杂任务"
 name: "Claude Code"
 description: "全面解析 Claude Code 的代码库理解、跨文件重构与 checkpoint 回滚能力，帮助中高级开发者上手终端 AI 编程。"

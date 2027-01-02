@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "FreeRouter：应用只接一次、在多个 LLM 网关间分流切换的中介层"
 name: "FreeRouter"
 description: "面向应用的跨网关 AI 模型路由服务，一次接入即可按百分比分流或优先级故障转移到 OpenRouter、Vercel、Cloudflare 等上游，支持 BYOK。"

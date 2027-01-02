@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Smithery：MCP 服务器的注册中心与一键接入平台"
 name: "Smithery"
 description: "MCP 生态的包管理器，集中搜索、安装、发布 MCP 服务器与 Agent Skills，OAuth 与凭据由平台托管，配开源 CLI 一条命令接入客户端。"

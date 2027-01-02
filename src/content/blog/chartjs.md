@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Chart.js：最流行的 Canvas 图表库，八种图表开箱即用"
 name: "Chart.js"
 description: "基于 HTML5 Canvas 的开源 JavaScript 图表库，内置折线、柱状、饼图、雷达等八种图表，支持响应式渲染与入场动画，插件生态覆盖缩放与日期轴。"

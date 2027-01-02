@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Requests：把 Python HTTP 请求简化到一行的经典客户端库"
 name: "Requests"
 description: "Python 生态使用最广的 HTTP 客户端库，用简洁 API 封装连接复用、编码探测、流式下载与文件上传，是无数第三方库的底层依赖。"

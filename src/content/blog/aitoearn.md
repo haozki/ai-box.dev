@@ -1,4 +1,5 @@
 ---
+category: "内容分发"
 title: "AiToEarn：面向一人公司的 AI 内容营销与 14 平台分发智能体"
 name: "AiToEarn"
 description: "把内容创作、多平台分发与变现串成流水线的开源 AI 营销智能体，一次创作即可投放国内外 14 个平台。"

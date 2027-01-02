@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "New API：可自托管、支持多协议互转的开源 LLM 网关"
 name: "New API"
 description: "基于 One API 演进而来的 AI 资产管理系统，把各家模型聚合到统一入口并在 OpenAI/Claude/Gemini 协议间互转，带渠道路由、限流与计费。"

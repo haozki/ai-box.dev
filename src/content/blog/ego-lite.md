@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "ego lite：人与 AI 代理共享、各占独立 Space 的浏览器"
 name: "ego lite"
 description: "从设计之初就让人与 Agent 共用的浏览器，代理在各自 Space 并行跑任务、复用真实登录态，代码优先的内核级 Snapshot 处理复杂页面更稳。"

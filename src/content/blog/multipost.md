@@ -1,4 +1,5 @@
 ---
+category: "内容分发"
 title: "MultiPost：一次编辑把图文视频发到 10+ 社交平台的开源扩展"
 name: "MultiPost"
 description: "支持 Chrome/Edge 的开源社交分发扩展，免登录免 API Key 一键发布多平台，并提供扩展 API 与 RESTful API。"

@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Midscene.js：纯视觉驱动、跨 Web/桌面/移动端的 UI 自动化框架"
 name: "Midscene.js"
 description: "字节跳动 Web Infra 开源的视觉驱动自动化框架，用自然语言配合截图定位操作元素，无需 selector，一套 API 覆盖 Web、PC 与移动端。"

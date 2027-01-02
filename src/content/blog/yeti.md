@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Yeti：Foundation 继任者，CSS 优先零构建的新一代框架"
 name: "Yeti"
 description: "Foundation for Sites 的继任框架，CSS 优先、原生零构建，规则写在 cascade layers，单一令牌刻度推导类型与间距，默认处理焦点与 ARIA。"

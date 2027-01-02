@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "AgentMail：给每个 AI Agent 一个可编程收发的专属邮箱"
 name: "AgentMail"
 description: "API 优先的 Agent 邮件服务，为每个 agent 分配独立收件箱，提供 Python/TS SDK、MCP server 与 REST API，让 Agent 自主收发与处理邮件。"

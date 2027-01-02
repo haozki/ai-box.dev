@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "ComfyUI：节点式工作流，把 AI 出图变成可复现的流水线"
 name: "ComfyUI"
 description: "用流程图节点精确控制 Stable Diffusion 等模型的每一步生成，复杂工作流可保存、复现与批量执行，是进阶 AI 绘画与研究的首选前端。"

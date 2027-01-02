@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Moment.js：经典日期库的辉煌与退场提示"
 name: "Moment.js"
 description: "曾是 JavaScript 日期处理事实标准的经典库，提供解析、校验、操作、格式化与相对时间，内置多语言支持；官方已列为遗留项目，新项目建议迁移。"

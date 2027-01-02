@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "AskManyAI：一次提问，并行对比 20+ 大模型的回答"
 name: "AskManyAI"
 description: "全面解析 AskManyAI 的多模型并行对话、套餐形态与适用场景，帮助用户用一次提问完成多模型交叉验证。"

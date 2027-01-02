@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Codex Router：把 DeepSeek、Kimi、Claude 并入 Codex 原生模型选择器"
 name: "Codex Router"
 description: "给 Codex App 与 CLI 增加外部模型通道，把 DeepSeek、Kimi、GLM、Grok、Claude 等并入原生选择器，带引导安装、托盘与配置回滚。"

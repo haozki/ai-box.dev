@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Superpowers：给 AI 编码 Agent 一套完整的软件开发方法论"
 name: "Superpowers"
 description: "包含 14 个可组合技能的开发方法论框架，覆盖头脑风暴、Git 工作树、写计划、TDD 与代码审查全流程。"

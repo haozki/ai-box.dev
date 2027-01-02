@@ -1,4 +1,5 @@
 ---
+category: "内容分发"
 title: "Wechatsync：29+ 平台文章一键同步草稿箱，带 CLI 与 MCP"
 name: "Wechatsync"
 description: "开源 Chromium 扩展，把公众号文章、Markdown 或网页正文一键推送到 29+ 平台草稿箱，v2 另提供 CLI、MCP 与 Claude Code Skill。"

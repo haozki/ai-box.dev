@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Astro：岛屿架构的内容站点框架，默认只发 HTML"
 name: "Astro"
 description: "服务端优先渲染的内容型 Web 框架，交互组件以岛屿按需水合，可混用 React/Vue/Svelte 等框架组件，Content Collections 提供类型安全的 Markdown 支持。"

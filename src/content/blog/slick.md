@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "slick：经典的 jQuery 响应式轮播插件"
 name: "slick"
 description: "28.5K Star 的 jQuery 轮播插件，支持响应式断点、无限循环、自动播放、懒加载与主缩略图联动，是使用最广的传统轮播方案之一。"

@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "OpenShell：NVIDIA 出品的智能体安全私有运行时"
 name: "OpenShell"
 description: "NVIDIA 开源的 Agent 隔离沙箱运行时，让自主 Agent 在受控私有环境中读文件、装包、调 API，配套 TS/Go/Rust SDK 与公开技能。"

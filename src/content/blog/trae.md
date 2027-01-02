@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Trae：字节跳动推出的 AI 原生 IDE，主打 SOLO 模式端到端自主编程"
 name: "Trae"
 description: "全面解析 Trae 的 SOLO 模式、Builder/Chat 双模式与一键部署，帮助开发者从需求快速走到可运行项目。"

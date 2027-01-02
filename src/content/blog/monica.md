@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "Monica：聚合主流大模型的一站式 AI 助手，从浏览器做到桌面与 IDE"
 name: "Monica"
 description: "全面解析 Monica 的多模型聚合、全平台覆盖与国内版差异，帮助用户了解这款一站式 AI 助手的能力边界。"

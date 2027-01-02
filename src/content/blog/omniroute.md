@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "OmniRoute：把多家 AI 额度聚合成一个带压缩管线的自托管网关"
 name: "OmniRoute"
 description: "自托管 AI 网关，用 OpenAI 兼容端点聚合 352 家 Provider 与 1200+ 模型，内置配额感知回退、19 种路由策略与压缩管线，官方称省 15–95% token。"

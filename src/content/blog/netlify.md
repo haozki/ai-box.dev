@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Netlify：Git 推送即自动上线的前端部署与 Serverless 平台"
 name: "Netlify"
 description: "前端托管平台，接入 Git 后自动构建、预览部署与一键回滚，配套开源 CLI 在本地代理函数并一键发布。"

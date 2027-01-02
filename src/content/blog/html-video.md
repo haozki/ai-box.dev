@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "html-video：把提示词、文章或仓库交给 Agent，本地渲染成 MP4"
 name: "html-video"
 description: "本地优先的 HTML 转视频工作台，由编码 Agent 理解素材并逐帧生成 HTML/CSS 分镜，再用 Hyperframes 引擎与 headless Chromium 录制、ffmpeg 编码成 MP4。"

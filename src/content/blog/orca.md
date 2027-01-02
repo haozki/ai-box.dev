@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Orca：并行调度多个编码 Agent 的开发环境，桌面、移动与远程三端同源"
 name: "Orca"
 description: "全面解析 Orca 的 Parallel Worktrees 并行对比、移动伴侣与无头部署，帮助用户多路调度编码 Agent。"

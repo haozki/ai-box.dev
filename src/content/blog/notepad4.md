@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Notepad4：用现代 C++ 重写的单文件绿色 Windows 编辑器"
 name: "Notepad4"
 description: "从 Notepad2 与 Notepad2-mod 现代化重写的轻量编辑器，单文件便携、语法高亮紧跟语言新标准，附 matepath 文件浏览器。"

@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Cindy：开源 AI Agent 客户端，桌面与手机同用，可切换 Claude Code、Codex、Pi 引擎"
 name: "Cindy"
 description: "全面解析 Cindy 的多端同会话、中途换引擎与 Lead+Workers 并行能力，帮助用户跨设备接力 Agent 任务。"

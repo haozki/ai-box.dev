@@ -1,4 +1,5 @@
 ---
+category: "办公"
 title: "Univer：在自有产品里内嵌表格、文档与幻灯片的开源 Office SDK"
 name: "Univer"
 description: "TypeScript 编写的开源 Office 文档 SDK，表格、文档、幻灯片、画板与 PDF 共用同一运行时，浏览器与 Node 同跑，被官方称作「AI Agent 的 Office Harness」。"

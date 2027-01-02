@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "anydoc：纯 Rust 把 Word/PPT/Excel/PDF 转成干净 Markdown，单文档不到 5 毫秒"
 name: "anydoc"
 description: "Firecrawl 开源的文档转换库与 CLI，各格式统一进同一文档模型再输出 GFM Markdown，无模型无外部服务，提供库/WASM/CLI/Skill 多形态。"

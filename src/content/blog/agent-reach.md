@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Agent Reach：给 AI Agent 补上互联网读取与搜索的能力层"
 name: "Agent Reach"
 description: "为可执行 shell 的 Agent 选型、安装、体检并路由 16+ 平台的读取渠道，全程零 API 费用，以 SKILL.md 注册到 Claude Code、Cursor 等工具。"

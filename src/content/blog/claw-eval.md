@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Claw-Eval：用 300 个人工验证任务与 Pass^3 指标评测自主 Agent"
 name: "Claw-Eval"
 description: "北大与港大团队开源的 Agent 可信评测框架，全轨迹审计 Completion/Safety/Robustness 三维度，以三次全过的 Pass^3 区分能力上限与可靠性下限。"

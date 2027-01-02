@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "mo·js：声明式 API 的网页动效工具带"
 name: "mojs"
 description: "面向网页动效的动态图形库，以声明式 API 定义形状、缓动与时间轴，内置 Burst、ShapeSwirl 等模块，适合按钮反馈、加载动画与粒子微交互。"

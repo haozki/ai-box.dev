@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "LANDrop：同一 Wi-Fi 下跨平台免云端互传文件的工具"
 name: "LANDrop"
 description: "在局域网内自动发现设备并原样互传文件，支持个人热点组网与跨网络 WebRTC 传输，覆盖六大平台，照片视频不压缩。"

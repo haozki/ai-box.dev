@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "ChatsNow：浏览器侧边栏里的多模型 AI 助手"
 name: "ChatsNow"
 description: "全面解析 ChatsNow 的侧边栏模式、模板生态与订阅方式，帮助用户把 AI 嵌入日常网页浏览与写作流程。"

@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "OpenRouter：一个密钥调用 300+ 大模型的统一 API 网关"
 name: "OpenRouter"
 description: "托管型 LLM API 网关，用一套 OpenAI 兼容接口接入 300+ 模型与 60+ 供应商，一个密钥、一份账单，支持自动故障转移与按 token 透传原价。"

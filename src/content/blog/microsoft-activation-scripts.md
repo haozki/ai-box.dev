@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Microsoft Activation Scripts：开源的 Windows 与 Office 激活脚本集"
 name: "Microsoft Activation Scripts"
 description: "massgravel 维护的开源激活脚本集合，涵盖 HWID、Ohook、TSforge 与 Online KMS 四种方式与排障工具，社区关注度极高。"

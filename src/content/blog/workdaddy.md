@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "WorkDaddy：零侵入 CDP 注入的 WorkBuddy 桌面增强助手"
 name: "WorkDaddy"
 description: "面向 WorkBuddy 桌面客户端的增强工具，经本机回环 CDP 注入实现多账号切换、会话迁移、异常续接、自动签到与免打扰长任务。"

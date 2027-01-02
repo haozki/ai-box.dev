@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "agent-browser：给 AI 代理用的浏览器自动化命令行工具"
 name: "agent-browser"
 description: "Vercel Labs 开源的浏览器自动化 CLI，把无头 Chromium、真实 Chrome 与云托管远程浏览器收进一套命令里，让代理用几行命令完成打开页面、交互与数据提取。"

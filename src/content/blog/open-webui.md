@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "Open WebUI：可自托管的 AI 交互界面，数据与模型都在自己手里"
 name: "Open WebUI"
 description: "全面解析 Open WebUI 的自托管部署、多模型接入与扩展体系，帮助用户搭建属于自己的 AI 工作台。"

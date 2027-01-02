@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "typo.css：一行 class 让中文网页排版讲究起来"
 name: "typo.css"
 description: "面向中文网页的排版 CSS，统一字体、行高、CJK 断行、中西文自动间距与标点挤压，引入样式后给容器加 .typo 类即可获得中文阅读排版。"

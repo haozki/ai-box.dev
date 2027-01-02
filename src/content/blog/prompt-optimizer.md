@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "Prompt Optimizer：把一句粗糙提示词改写成结构化的好提示词"
 name: "Prompt Optimizer"
 description: "全面解析 Prompt Optimizer 的优化模式、多平台形态与 MCP 集成，帮助用户系统性提升提示词质量。"

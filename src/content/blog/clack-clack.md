@@ -1,4 +1,5 @@
 ---
+category: "桌面宠物"
 title: "Clack-Clack：八只猫轮班、带换猫动画的键鼠同步桌宠"
 name: "Clack-Clack"
 description: "常驻 macOS/Windows 的键鼠同步桌宠，八只猫可切换并带顶头对峙换猫动画，含隐私模式与一键暂停，事件只在本机驱动动画。"

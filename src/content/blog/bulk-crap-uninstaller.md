@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Bulk Crap Uninstaller：批量卸载 Windows 应用并清扫残留的免费工具"
 name: "Bulk Crap Uninstaller"
 description: "简称 BCU，面向重度清理与 IT 运维的 Windows 批量卸载器，静默移除大量应用、检测孤立条目并兼容 Store/Steam/Windows 功能。"

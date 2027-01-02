@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Modernizr：检测浏览器特性、践行渐进增强的经典库"
 name: "Modernizr"
 description: "在页面加载时快速检测浏览器对 HTML5/CSS3 特性的支持，结果暴露为全局对象与 html 标签 class，支持按需构建，是渐进增强开发的经典工具。"

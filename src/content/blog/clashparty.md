@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "Clash Party：一键 TUN、深度集成 Sub-Store 的 mihomo 图形客户端"
 name: "Clash Party"
 description: "基于 Electron 的 mihomo 图形客户端，免服务模式一键开 TUN、内置稳定/预览双内核，集成 Sub-Store 订阅转换、覆写与 WebDAV 备份。"

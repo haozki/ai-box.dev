@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "Stable Diffusion Online：免安装、免显卡的在线 SDXL 生图网站"
 name: "Stable Diffusion Online"
 description: "基于 SDXL 的免费在线文生图、图生图与文生视频网站，浏览器打开即用、推理在服务端完成，内置百万级提示词库，适合不想配本地环境的创作者。"

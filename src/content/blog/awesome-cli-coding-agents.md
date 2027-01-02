@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "awesome-cli-coding-agents：130+ 终端 AI 编码代理与编排层地图"
 name: "awesome-cli-coding-agents"
 description: "聚焦终端里干活的 AI 编码代理清单，收录 130+ 工具并把 harness、会话管理与编排器分层编目，附 star 数与公司标签，每周自动刷新。"

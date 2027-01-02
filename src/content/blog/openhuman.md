@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "OpenHuman：开源个人 AI 超级智能框架，本地构建你的记忆树"
 name: "OpenHuman"
 description: "全面解析 OpenHuman 的记忆树、118+ 服务集成与 TokenJuice 压缩，帮助用户构建了解自己的本地 AI 助手。"

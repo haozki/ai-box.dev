@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "EchoBird：多 LLM 客户端与 AI 智能体管理桌面应用，统一管理模型并一键启动各类 Agent"
 name: "EchoBird"
 description: "全面解析 EchoBird 的 Model Nexus 模型中枢、对话式部署与本地运行时管理，帮助用户集中管理多家模型与 Agent。"

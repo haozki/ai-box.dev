@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "workbuddy-switch：WorkBuddy 与 CodeBuddy 多账号切换与用量监控"
 name: "workbuddy-switch"
 description: "Tauri 多账号管理桌面应用，覆盖 WorkBuddy/CodeBuddy IDE/CLI/插件，共享账号库、监控积分到期与 Token 用量、支持会话跨账号复制。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "UI Skills：面向设计工程师的界面性能与无障碍技能集"
 name: "UI Skills"
 description: "ibelick 的 6 个子技能集合，专注动效性能、无障碍与元数据修复，帮设计工程师打磨 UI 质量。"

@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "SpaceSniffer：用方块图一眼看清磁盘空间被谁占满"
 name: "SpaceSniffer"
 description: "Windows 便携磁盘分析工具，用 Treemap 方块嵌套图直观呈现文件夹与文件占用，支持过滤语言、四色标签与扫描中即时导航。"

@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Motty：把终端、SFTP、远程桌面与 AI 助手合一的原生 SSH 客户端"
 name: "Motty"
 description: "Go 编写的原生桌面 SSH 客户端，无 Electron，集成终端、SFTP、端口转发与 VNC/RDP，内置可读终端、带审批门控的 AI 助手与 MCP 接口。"

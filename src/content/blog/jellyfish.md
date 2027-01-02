@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "Jellyfish：开源的 AI 短剧工作台，从章节到分镜画布逐帧把控"
 name: "Jellyfish"
 description: "把章节拆成场次、用共享资产库维持角色一致性、在分镜画布上生成并比较候选画面的开源 AI 短剧制作工作台，支持 Docker 部署与 Canvas MCP。"

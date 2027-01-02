@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Memmy：让多个编码 Agent 共享同一份本地长期记忆"
 name: "Memmy"
 description: "本地记忆中枢，扫描你在各编码 Agent 里的协作历史压成结构化长期记忆，让 Claude Code、Codex、OpenClaw 等跨工具续做同一件事。"

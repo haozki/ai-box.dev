@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Make：用可视化场景把多个应用串成自动化工作流"
 name: "Make"
 description: "原 Integromat 的在线自动化 SaaS，通过拖拽模块与条件分支连接各类应用，构建比 Zapier 更复杂的多步骤业务流程。"

@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "clawskills.sh：按 40+ 分类策展 5400+ OpenClaw 技能的市场入口"
 name: "clawskills.sh"
 description: "VoltAgent 维护的 OpenClaw 社区技能策展清单与在线市场，按 40+ 分类整理 5400+ 来自 ClawHub 的技能，便于按类发现与过滤低质内容。"

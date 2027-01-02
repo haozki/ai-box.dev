@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "OpenHands：开源 AI 编码 Agent 平台，为开发者提供自托管控制中心"
 name: "OpenHands"
 description: "全面解析 OpenHands 的多 Agent 控制台、自动化工作流与沙箱执行，帮助团队把编码 Agent 变成常驻工程力量。"

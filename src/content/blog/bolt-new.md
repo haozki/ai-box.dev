@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Bolt.new：在浏览器里用一句话生成、运行并部署全栈应用的 AI 开发平台"
 name: "Bolt.new"
 description: "StackBlitz 基于 WebContainers 推出的 prompt-to-app 平台，浏览器内即可运行完整 Node.js 环境，从自然语言直接产出可部署的前后端应用。"

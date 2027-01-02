@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "BrowserSkill：让编码 Agent 安全操作你已登录的真实浏览器"
 name: "BrowserSkill"
 description: "腾讯开源的本地桥接层，把 Cursor、Claude Code、Codex 等 Agent 接入已登录浏览器，独立窗口隔离、标签页借用、遇验证码自动暂停交还控制权。"

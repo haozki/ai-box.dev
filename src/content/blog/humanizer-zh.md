@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Humanizer-zh：去除中文文本里的 AI 味"
 name: "Humanizer-zh"
 description: "Humanizer 的中文汉化版，识别并修复 24 种 AI 写作模式，针对中文语境本地化，让文字更自然、更像人写的。"

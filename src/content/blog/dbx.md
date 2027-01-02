@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "DBX：25 MB 轻量跨平台数据库客户端，同时给人和 AI Agent 用"
 name: "DBX"
 description: "单一小体积二进制支持 100+ 数据库，提供桌面/Web/CLI 三种形态，内置 AI SQL 助手与 Rust MCP Server，让编码 Agent 直接复用已配好的连接。"

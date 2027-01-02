@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "BrowserOS：本地优先、可接自有模型的开源 AI 浏览器"
 name: "BrowserOS"
 description: "基于 Chromium 的开源 AI 浏览器，兼容 Chrome 扩展与登录态，多个 Agent 在独立标签页并行跑网页任务，可接自有 Key 或本地 Ollama。"

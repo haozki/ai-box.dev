@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "ACL4SSR：面向 SSR 与 Clash 的分流与去广告规则集"
 name: "ACL4SSR"
 description: "按 Acl 与 Clash 两套目录维护的分流规则集，含数百个规则碎片与订阅转换配置样例，可配合订阅转换服务把流量分为直连、代理与广告拦截。"

@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "github/gitignore：社区维护的 .gitignore 模板集合"
 name: "gitignore"
 description: "GitHub 官方维护的 .gitignore 模板库，按语言、框架、编辑器、构建工具与操作系统分类，CC0 许可，也是新建仓库模板功能的数据来源。"

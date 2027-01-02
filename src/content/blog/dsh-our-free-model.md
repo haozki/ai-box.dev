@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "dsh-our-free-model：给 dsh 装上免 Key 的免费前沿模型插件"
 name: "dsh-our-free-model"
 description: "dsh 的模型插件，免登录免 API Key 即可使用 DeepSeek、Kimi 等前沿模型，清单随上游刷新，附带本地 OpenAI 兼容转发端口。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Taste Skill：给 AI 编程 Agent 补上设计品味"
 name: "Taste Skill"
 description: "阻止 AI 生成无聊的样板 UI，用多风格变体与可调参数改善布局、排版、动画和间距，产出更有设计感的界面。"

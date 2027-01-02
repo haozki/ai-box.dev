@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "cc-switch：桌面一键切换 Claude Code 等 AI 编程工具的 API 与 MCP 配置"
 name: "cc-switch"
 description: "Tauri 2 + Rust 构建的跨平台桌面应用，统一管理 Claude Code、Codex、Gemini CLI、OpenClaw 的供应商、MCP 与 Skills，系统托盘快切。"

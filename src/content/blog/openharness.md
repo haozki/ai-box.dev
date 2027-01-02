@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "OpenHarness：用少量 Python 代码复刻编码 Agent 核心骨架的可读式 Agent 运行底座"
 name: "OpenHarness"
 description: "全面解析 OpenHarness 的查询循环、工具注册与分层架构，帮助开发者读懂 Agent 内核并改造自定义工作流。"

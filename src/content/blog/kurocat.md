@@ -1,4 +1,5 @@
 ---
+category: "桌面宠物"
 title: "KuroCat：原生三端、支持 OBS 叠加与皮肤工坊的小黑猫桌宠"
 name: "KuroCat"
 description: "macOS/Windows/Linux 原生实现的键鼠同步黑猫，硬件级输入监听、2.5D 球面转头与捕猎圆瞳，支持 OBS 透明叠加与在线皮肤工坊。"

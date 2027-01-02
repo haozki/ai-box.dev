@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "Character.AI：和千万个虚拟角色聊天，消费级 AI 角色扮演平台"
 name: "Character.AI"
 description: "全面解析 Character.AI 的角色生态、订阅方案与使用方式，帮助用户了解这个 AI 角色聊天平台的玩法与边界。"

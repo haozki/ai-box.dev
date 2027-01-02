@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "CodeGraph：为编码 Agent 预建代码知识图谱的本地 MCP 服务"
 name: "CodeGraph"
 description: "用原生解析内核把 20+ 语言转成符号与调用关系存入本地 SQLite，以 MCP 工具供 Agent 一次查询，替代反复 grep 与读文件。"

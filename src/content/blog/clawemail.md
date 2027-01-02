@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "ClawEmail：网易给 AI Agent 的独立邮箱，发信即触发自动任务"
 name: "ClawEmail"
 description: "网易 163 团队出品的 Agent 邮箱服务，为每个智能体分配独立 @claw.163.com 地址，发信即触发处理并回执，原生适配 OpenClaw/Dify/Coze。"

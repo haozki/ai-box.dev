@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Snipaste：把截图钉在屏幕上的截图与贴图效率工具"
 name: "Snipaste"
 description: "截图后可钉成最上层浮窗贴回屏幕作对照，支持像素级取色、UI 元素识别、历史回放与丰富标注，个人免费、跨平台。"

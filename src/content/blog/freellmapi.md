@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "freellmapi：把数十家免费模型聚合成一个本地 OpenAI 兼容网关"
 name: "freellmapi"
 description: "聚合 34 家供应商 635 个免费模型端点，自动路由与失败切换、按密钥跟踪用量，本地一个 /v1 端点即可供各类客户端低成本调用。"

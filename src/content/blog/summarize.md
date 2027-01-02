@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "summarize：把网页、视频与播客摘成要点的命令行与侧边栏工具"
 name: "summarize"
 description: "steipete 开源的摘要工具，从网页、本地文件、YouTube、播客抽正文并压成五档长度要点，支持 CLI 与浏览器侧边栏，模型来源可混搭。"

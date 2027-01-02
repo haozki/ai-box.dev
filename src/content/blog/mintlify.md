@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Mintlify：AI 辅助编写、自带版本与 API 文档集成的现代文档平台"
 name: "Mintlify"
 description: "面向技术团队的文档 SaaS，可用 AI 根据代码或描述生成内容，支持版本控制、API 文档集成与全文搜索。"

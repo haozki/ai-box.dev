@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "openclaw101：中文 OpenClaw 教程与资源聚合导航站"
 name: "openclaw101"
 description: "面向中文用户的 OpenClaw 资源导航，9 大分类聚合 448 条教程、部署方案与技能推荐，附中英双语 7 天学习路径，纯静态可自部署。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Planning With Files：用三个 Markdown 文件给 AI 装持久化记忆"
 name: "Planning With Files"
 description: "Manus 风格的文件持久化规划技能，用 task_plan、findings、progress 三文件对抗上下文丢失与目标漂移。"

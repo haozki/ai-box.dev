@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Puppeteer：Google Chrome 团队出品的 Node.js 浏览器自动化库"
 name: "Puppeteer"
 description: "通过 DevTools 协议精确控制 Chrome/Chromium，安装即附带 Chrome for Testing，擅长截图、PDF、抓取与 Chrome 扩展测试。"

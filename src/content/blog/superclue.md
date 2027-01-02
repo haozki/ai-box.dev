@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "SuperCLUE：按月发布榜单的中文大模型综合评测基准"
 name: "SuperCLUE"
 description: "CLUE 团队维护的中文通用大模型评测基准，四大能力象限细化 12 项能力，以 OPEN/OPT/琅琊榜三大子基准按月发布中文榜单。"

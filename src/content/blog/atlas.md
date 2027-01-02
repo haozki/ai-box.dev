@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Atlas：内置 ChatGPT 的 AI 原生浏览器"
 name: "Atlas"
 description: "OpenAI 推出的 Chromium 内核浏览器，把 ChatGPT 侧边栏嵌进任意网页，并支持 Agent 模式自动完成预订、研究等多步骤任务。"

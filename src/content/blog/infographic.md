@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "Infographic：蚂蚁 AntV 的声明式信息图引擎，把文字直接渲染成成品图"
 name: "Infographic"
 description: "蚂蚁 AntV 出品的新一代信息图可视化引擎，用专门的信息图语法描述版式与内容，一键把结构化数据、文章要点或业务指标渲染成高质量信息图。"

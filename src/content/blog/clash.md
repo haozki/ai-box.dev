@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "Clash：规则驱动的跨平台代理内核与它的继任者 mihomo"
 name: "Clash"
 description: "以 YAML 配置和规则分流为核心的跨平台代理内核，支持多协议与 RESTful API，原版已停更，社区继任内核 mihomo 延续并扩展了整个生态。"

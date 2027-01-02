@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Ponytail：用七级决策阶梯逼 AI 少写代码"
 name: "Ponytail"
 description: "面向 AI 编码智能体的「少写代码」规则集，以七级决策阶梯约束落笔前的取舍，平均减少约 54% 代码量。"

@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "LibTV：把剧本、分镜、画面与剪辑串成一张可返工的节点画布"
 name: "LibTV"
 description: "哩布哩布 AI 旗下的节点式视频创作平台，图片、视频、音频与剪辑同处一张画布，改某个节点只重跑下游，并开源了 Agent 接入层 libtv-skills。"

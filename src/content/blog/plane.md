@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Plane：可自托管的开源敏捷项目管理平台"
 name: "Plane"
 description: "Jira、Linear、ClickUp 的开源替代，以任务、冲刺、文档与问题跟踪覆盖从 backlog 到发布的完整敏捷链路，支持 Docker 自托管。"

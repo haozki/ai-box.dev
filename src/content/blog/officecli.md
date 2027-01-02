@@ -1,4 +1,5 @@
 ---
+category: "办公"
 title: "OfficeCLI：不装 Office，用一条命令读写 Word、Excel、PowerPoint"
 name: "OfficeCLI"
 description: "面向 AI 智能体的 Office 命令行套件，单一二进制读写、编辑与自动化 Word/Excel/PPT，免装 Office 与运行时，支持 JSON 输出、HTML/PNG 渲染预览与 MCP 注册。"

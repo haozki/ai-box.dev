@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "WeClaw：把微信变成驱动本地 AI Agent 的操作入口"
 name: "WeClaw"
 description: "全面解析 WeClaw 的微信桥接、三种接入模式与安装方式，帮助用户在微信里直接调用 Claude、Codex 等 Agent。"

@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "SmsForwarder：把 Android 短信、来电与通知按规则转发到各通道"
 name: "SmsForwarder"
 description: "开源 Android 通知转发工具，按匹配规则把短信、来电与 App 通知推到钉钉/飞书/Telegram/邮箱/Webhook，并支持远端双向查询与控制。"

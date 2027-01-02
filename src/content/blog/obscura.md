@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Obscura：Rust 编写的轻量无头浏览器与反检测引擎"
 name: "Obscura"
 description: "内置 V8 与 CDP 的 Rust 无头浏览器，内存约 30MB、启动近乎即时，可直接接进 Puppeteer/Playwright，自带 stealth 反指纹与 MCP 服务器。"

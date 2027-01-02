@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "oh-my-pi：终端 AI 编程 Agent，开箱即用的全功能 Rust 编码工作台"
 name: "oh-my-pi"
 description: "全面解析 oh-my-pi 的 Rust 内核、持久运行时与 LSP 深度集成，帮助开发者获得编辑命中率高的终端编码体验。"

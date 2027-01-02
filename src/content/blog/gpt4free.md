@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "GPT4Free：聚合多家模型服务方的 Python 客户端与本地网关"
 name: "GPT4Free"
 description: "g4f 把多家可访问的模型服务方聚合成统一接口，覆盖文本、图像、音频与视频生成，可作 Python/JS 库或本地 OpenAI 兼容网关。"

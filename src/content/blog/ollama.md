@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Ollama：一条命令在本地跑起开源大语言模型"
 name: "Ollama"
 description: "把模型下载、权重管理与推理服务打包成一条命令的本地 LLM 工具，默认提供 REST 与 OpenAI 兼容接口，数据不出本机。"

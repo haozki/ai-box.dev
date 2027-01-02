@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "subconverter：单文件部署的订阅转换核心引擎"
 name: "subconverter"
 description: "C++ 实现的订阅格式转换程序，单可执行文件暴露 HTTP 接口，套用外部模板与规则集输出 Clash/Surge/Loon/sing-box 等配置，支持节点过滤与重命名。"

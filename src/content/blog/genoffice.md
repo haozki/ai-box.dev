@@ -1,4 +1,5 @@
 ---
+category: "办公"
 title: "GenOffice：在本地原生读写 docx、xlsx、pptx 的开源 AI 办公套件"
 name: "GenOffice"
 description: "Genspark 开源办公套件，文档/表格/演示/PDF/Markdown 六个编辑器直接读写原生 Office 文件，字节保留式编辑，附 CLI、Agent Skill 与 MCP server。"

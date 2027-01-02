@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Notepad3：解压即用、可整体装进 U 盘的 Windows 便携编辑器"
 name: "Notepad3"
 description: "基于 Scintilla 的 Windows 轻量编辑器，全部设置存于同目录 INI、绿色可迁移，集成 grepWin 搜索与 AES-256 文件加解密。"

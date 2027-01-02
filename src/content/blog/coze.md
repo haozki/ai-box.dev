@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Coze：像搭积木一样无代码构建并发布 AI Bot 的平台"
 name: "Coze"
 description: "字节跳动推出的 AI Bot 构建平台，用可视化插件、知识库与工作流拼装聊天机器人，一键发布到飞书、Discord 等渠道。"

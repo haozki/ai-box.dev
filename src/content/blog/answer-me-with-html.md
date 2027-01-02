@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Answer Me With HTML：让 AI 把复杂回答渲染成一页图文 HTML"
 name: "Answer Me With HTML"
 description: "模型只写 Markdown 草稿，由自带 CLI 套模板生成带图表的一页离线 HTML，省下大量输出 token，替代满屏终端文字。"

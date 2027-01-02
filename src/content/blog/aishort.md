@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "AiShort：开源的 AI 提示词库，5000+ 精选提示词即取即用"
 name: "AiShort"
 description: "全面解析 AiShort 的提示词库、检索方式与扩展用法，帮助用户快速找到并管理高质量 AI 提示词。"

@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "E2B：给 AI Agent 一个跑代码的云端隔离沙箱"
 name: "E2B"
 description: "开源 Agent 代码执行基础设施，每个会话分配一个独立 microVM，支持命令、文件、代码解释器与桌面操作，可托管也可自托管。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Web Quality Skills：基于 Lighthouse 的 Web 质量优化技能集"
 name: "Web Quality Skills"
 description: "由 Addy Osmani 维护，含 6 个子技能覆盖 150+ 项 Lighthouse 审计规则，优化无障碍、SEO、性能与 Core Web Vitals。"

@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "cc-switch-cli：用 TUI 或脚本切换多个 AI 编程工具的供应商配置"
 name: "cc-switch-cli"
 description: "cc-switch 的命令行衍生版，Rust 编写，用交互式 TUI 或可脚本化命令统一管理 Claude Code、Codex、Gemini 等的 API 与 MCP 配置，支持 WebDAV 同步。"

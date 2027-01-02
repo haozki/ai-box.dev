@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "WeWrite：从热点抓取到微信草稿箱的公众号全流程 Skill"
 name: "WeWrite"
 description: "覆盖热点抓取、选题、写作、SEO、视觉 AI 配图、排版并直推微信草稿箱的公众号全流程技能。"

@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "anaer/Sub：个人维护的轻量 Clash 订阅链接集合"
 name: "anaer/Sub"
 description: "仅含两份 YAML 与一份说明的订阅集合，clash.yaml 定时汇总更新、proxies.yaml 手动整理，通过 GitHub Pages 与 raw 直链双通道分发。"

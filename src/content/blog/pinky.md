@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Pinky：把真实手机接入 MCP，并给支付步骤加上审批网关"
 name: "Pinky"
 description: "DIYgod 开源的真机桥接工具，让 Claude Code、Codex 等 Agent 经 MCP 远程操作 iPhone/Android，支付转账等风险步骤由网关拦截待人工放行。"

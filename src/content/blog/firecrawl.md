@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Firecrawl：把任意网站变成 LLM 友好的 Markdown 与结构化数据"
 name: "Firecrawl"
 description: "约 181K Star 的 AI 网页采集服务，提供 Scrape/Crawl/Map/Search/Agent 接口，自带 JS 渲染与反爬处理，可自托管也可直连云端 API。"

@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "Stable Diffusion：把 AI 绘画带进消费级显卡的潜在扩散模型家族"
 name: "Stable Diffusion"
 description: "由 CompVis 与慕尼黑大学提出的潜在扩散文生图模型家族，在潜空间执行扩散大幅降低算力需求，是众多本地 AI 绘画工具与 LoRA 生态的模型基础。"

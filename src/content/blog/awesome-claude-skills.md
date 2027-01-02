@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "awesome-claude-skills：随仓自带可复制技能目录的 Claude 资源清单"
 name: "awesome-claude-skills"
 description: "ComposioHQ 维护的 Claude 技能清单，除分类索引外仓库内直接存放一批含 SKILL.md 与脚本的技能目录，可复制到 Claude Code 即用。"

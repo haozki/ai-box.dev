@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "Docky AI：用 @group 让多个模型同屏作答的侧边栏助手"
 name: "Docky AI"
 description: "全面解析 Docky AI 的 @group 多模型对比、阅读写作与文生图能力，帮助用户判断它是否适合自己的浏览器工作流。"

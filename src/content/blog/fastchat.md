@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "FastChat：LMSYS 开源的 LLM 训练、服务与评测全栈平台"
 name: "FastChat"
 description: "Vicuna 与 Chatbot Arena 的官方发布仓库，覆盖模型训练、命令行/Web 对话与 OpenAI 兼容 API 服务。"

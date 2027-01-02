@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Models.dev：用统一字段汇总各家模型定价与能力的开源数据库"
 name: "Models.dev"
 description: "社区共建的 AI 模型规格数据库，以 TOML 记录上下文、模态、能力token价格，提供公开 JSON API，模型 ID 与 AI SDK 一致。"

@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "HTML Anything：复用本机编程 Agent，把 Markdown 变成可发布的单文件 HTML"
 name: "HTML Anything"
 description: "本地运行的 Agent 化 HTML 编辑器，不调云端 API 而是复用已登录的 8 种编程 Agent CLI，用 78 套模板把 Markdown/表格/JSON 渲染成可直接发布的页面。"

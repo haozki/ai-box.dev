@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "ClawHub：OpenClaw 生态的官方 Agent 技能市场"
 name: "ClawHub"
 description: "OpenClaw 官方技能注册中心，分发 SKILL.md 技能文件，支持向量语义搜索、semver 版本管理、星级下载量信号与 VirusTotal 安全扫描。"

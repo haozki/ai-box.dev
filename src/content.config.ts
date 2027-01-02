@@ -7,6 +7,7 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string(),
     name: z.string(),
+    category: z.string(),
     description: z.string(),
     pubDate: z.coerce.date(),
     author: z.string().default('AIBOX'),

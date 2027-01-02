@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Apktool：把 Android APK 还原到接近原始形态的反编译与回编译工具"
 name: "Apktool"
 description: "将第三方 APK 解包为可读的资源与 smali 汇编代码，修改后重新打包成可安装应用，是 Android 逆向与本地化分析的基础工具。"

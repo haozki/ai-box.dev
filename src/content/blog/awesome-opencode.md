@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "awesome-opencode：数据化、可程序读取的 opencode 生态清单"
 name: "awesome-opencode"
 description: "面向 opencode 终端编码代理的生态清单，分官方仓库、插件、主题、子代理等六类，条目以 YAML 存放并由 Actions 自动生成 README 与 JSON 注册表。"

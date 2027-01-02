@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Notepad--：重点适配国产 Linux 的跨平台轻量文本编辑器"
 name: "Notepad--"
 description: "C++ 与 Qt 编写的开源编辑器，一套代码覆盖 Windows/Linux/macOS，适配统信 UOS 等国产系统，支持语法高亮、文件对比与 Lua 插件。"

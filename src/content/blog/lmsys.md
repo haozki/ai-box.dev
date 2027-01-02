@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "LMSYS Org：孵化 Vicuna、FastChat 与 Chatbot Arena 的大模型系统研究组织"
 name: "LMSYS Org"
 description: "UC Berkeley SkyLab 等高校研究者共建的开放大模型研究组织，产出 FastChat、SGLang、Vicuna、RouteLLM 与 Chatbot Arena 等标志性成果。"

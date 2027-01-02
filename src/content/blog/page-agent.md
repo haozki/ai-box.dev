@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "PageAgent：一行脚本把 GUI Agent 直接注入网页内部"
 name: "PageAgent"
 description: "阿里巴巴开源的页面内 GUI Agent 库，加一行 script 即用自然语言读 DOM、规划并执行动作，无需后端、扩展或多模态截图。"

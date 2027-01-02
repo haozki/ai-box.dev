@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Handraw Style：用编号化图鉴把 AI 生图画风固定下来"
 name: "Handraw Style"
 description: "把风格编号、排版图型与主题色做成 Agent Skill，输出中英双语生图提示词，让画风不再随「文艺一点」而漂移。"

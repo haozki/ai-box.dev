@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "exe.dev：一条 ssh 命令开出带 HTTPS 的云端持久 Linux 虚拟机"
 name: "exe.dev"
 description: "面向开发者与 AI Agent 的订阅制云端 VM 服务，自带持久磁盘、root/Docker 权限与 HTTPS 域名，按资源池计费，空闲不占算力。"

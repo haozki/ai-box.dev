@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Cua：给 AI Agent 一台可后台操作的真实计算机"
 name: "Cua"
 description: "开源 Computer-Use 基建，让 Agent 通过 CLI、MCP 或 SDK 在后台驱动 macOS/Windows/Linux 原生应用与浏览器，不抢光标，并提供隔离沙箱与云端桌面调度。"

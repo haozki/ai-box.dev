@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "MagicBox.tools：聚合千款 AI 工具并内置模型对话的导航平台"
 name: "MagicBox.tools"
 description: "闭源商业 AI 工具聚合平台，按 200+ 类别导航 1000+ 工具，并提供 GPT-4o 对话、DALL·E 3 文生图每日免费额度与社区提交入口。"

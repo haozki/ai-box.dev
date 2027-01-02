@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "OpenCLI：把网站与桌面应用统一封装成确定性 CLI"
 name: "OpenCLI"
 description: "内置 100+ 站点适配器，复用 Chrome 登录态直接取数，还能经 CDP 驱动 Electron 应用，为 AI Agent 提供 skill 与五种输出格式。"

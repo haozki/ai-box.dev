@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Stagehand：在 Playwright 风格 API 上叠加自然语言与自愈选择器"
 name: "Stagehand"
 description: "Browserbase 开源的浏览器 Agent SDK，用 act/observe/extract/agent 四原语驱动网页，保留确定性 API 并自动修复改版后的选择器。"

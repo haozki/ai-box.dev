@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "腾讯 AgentMail：微信扫码即用的 AI Agent 专属安全邮箱"
 name: "腾讯 AgentMail"
 description: "腾讯 QQ 邮箱团队为 Agent 打造的 @agent.qq.com 独立收件箱，两阶段确认防误发、正文 Prompt 注入防护，微信扫码 OAuth 授权。"

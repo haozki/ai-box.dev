@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "browser-harness：一条 CDP 连接让 Agent 直连真实浏览器"
 name: "browser-harness"
 description: "browser-use 团队开源的薄执行层，用一条可编辑的 CDP WebSocket 直连本机 Chrome，Agent 缺什么 helper 就自己补写，让执行能力随任务生长。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Chrome DevTools MCP：让编码 Agent 直接调试浏览器"
 name: "Chrome DevTools MCP"
 description: "Google 官方 MCP 服务与技能集合，把 Chrome DevTools 的调试、性能、无障碍与内存分析能力交给编码 Agent。"

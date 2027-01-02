@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Web Access：给 Claude Code 装上完整联网能力"
 name: "Web Access"
 description: "用三层通道调度、浏览器 CDP 与并行分治，让 Claude Code 具备网页访问、搜索与数据提取的完整联网能力。"

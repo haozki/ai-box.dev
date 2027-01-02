@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "Telegram：云同步、多端独立的开源客户端即时通讯应用"
 name: "Telegram"
 description: "云同步的即时通讯应用，各端独立在线、聊天记录存云端，支持 20 万人群组与 2GB 文件传输，客户端全开源并提供公开 API 与 TDLib。"

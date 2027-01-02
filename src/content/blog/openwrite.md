@@ -1,4 +1,5 @@
 ---
+category: "内容分发"
 title: "OpenWrite：技术自媒体作者的云端 Markdown 写作与 12+ 平台发布"
 name: "OpenWrite"
 description: "面向技术作者的云端写作与分发服务，在线 Markdown 写作并借 Chrome 插件一键扩散到掘金、知乎、公众号等 12+ 平台。"

@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "logo.wine：全球品牌 Logo 的免费 SVG/PNG 素材站"
 name: "logo.wine"
 description: "收录全球知名品牌标志的免费素材站，每枚 Logo 同时提供 SVG 矢量与 PNG 透明图，覆盖科技、汽车、金融、体育等行业，免注册即时下载。"

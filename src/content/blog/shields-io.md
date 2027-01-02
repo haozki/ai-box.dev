@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Shields.io：给 README 与网页生成统一状态徽标的开源服务"
 name: "Shields.io"
 description: "开源徽章生成服务，覆盖 CI、下载量、覆盖率等数十类数据源并支持自定义静态徽章，输出统一 SVG/PNG，也可 Docker 自托管。"

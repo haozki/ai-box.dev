@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "Sider：住在浏览器侧边栏的 20+ 模型 AI 助手"
 name: "Sider"
 description: "全面解析 Sider 的多模型群聊、Deep Research 与订阅策略，帮助用户评估这款浏览器 AI 扩展是否适合自己。"

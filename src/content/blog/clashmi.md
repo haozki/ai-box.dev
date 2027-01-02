@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "Clash Mi：基于 Flutter 与 mihomo 的跨平台代理客户端"
 name: "Clash Mi"
 description: "内置 mihomo 内核、覆盖 iOS/Android/TV 与桌面端的图形客户端，自带 zashboard 面板、兼容机场订阅与 MetaCubeX 配置，界面简洁易上手。"

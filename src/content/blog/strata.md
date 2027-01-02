@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Strata：用显存+内存+SSD 分层加载，在消费级硬件上跑本地大模型"
 name: "Strata"
 description: "开源本地大模型推理引擎与桌面/终端工作台，把模型分层放到 GPU 显存、系统内存与 SSD，6 GiB 显存即可起步，提供 OpenAI/Anthropic 兼容接口。"

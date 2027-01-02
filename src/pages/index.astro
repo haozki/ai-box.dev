@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { featured } from '../data/featured';
-import { categories } from '../data/categories';
 
 const posts = await getCollection('blog', ({ data }) => {
   return import.meta.env.PROD ? !data.draft : true;
@@ -24,7 +23,7 @@ const featuredPosts = featured.map((item) => {
 
 const recentPosts = sortedPosts.slice(0, 8);
 const totalCount = sortedPosts.length;
-const categoryCount = categories.length;
+const categoryCount = new Set(posts.map((post) => post.data.category)).size;
 
 function formatShortDate(date: Date) {
   return date.toLocaleDateString('zh-CN', { month: 'numeric', day: 'numeric' });
@@ -88,20 +87,6 @@ const iconColors = [
                 </div>
               </div>
             </article>
-          ))}
-        </div>
-      </section>
-
-      <section class="category-section" aria-labelledby="category-title">
-        <div class="block-head">
-          <h2 class="block-title" id="category-title">按分类浏览</h2>
-        </div>
-        <div class="cat-chips">
-          {categories.map((cat) => (
-            <a class="cat-chip" href="/explore/">
-              {cat.name}
-              <span class="cat-count">{cat.count}</span>
-            </a>
           ))}
         </div>
       </section>
@@ -358,50 +343,6 @@ const iconColors = [
     white-space: nowrap;
   }
 
-  /* ---------- 分类浏览 ---------- */
-  .category-section {
-    margin-bottom: 3.25rem;
-  }
-
-  .cat-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem;
-    padding-left: 0.5rem;
-  }
-
-  .cat-chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 0.45rem 0.9rem;
-    background: var(--card-bg);
-    border: var(--card-border-width) solid var(--card-border-color);
-    border-radius: var(--tag-home-radius);
-    color: var(--card-title-color);
-    font-size: 0.88rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: all 0.2s ease;
-  }
-
-  .cat-chip:hover {
-    border-color: var(--card-hover-border-color);
-    color: var(--card-title-hover);
-    transform: translateY(-1px);
-    box-shadow: var(--card-shadow-hover);
-  }
-
-  .cat-count {
-    font-size: 0.72rem;
-    font-weight: 700;
-    color: var(--tag-home-color);
-    background: var(--tag-home-bg);
-    border-radius: var(--tag-home-radius);
-    padding: 0.05rem 0.45rem;
-    line-height: 1.5;
-  }
-
   /* ---------- 最近收录 ---------- */
   .recent-section {
     margin-bottom: 2.5rem;
@@ -552,10 +493,6 @@ const iconColors = [
     .tag {
       font-size: var(--tag-home-size-mobile);
       padding: 0.1rem 0.4rem;
-    }
-
-    .cat-chips {
-      padding-left: 0;
     }
 
     .recent-desc {

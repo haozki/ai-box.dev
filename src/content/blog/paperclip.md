@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Paperclip：开源 AI 智能体团队编排平台，以看板方式为目标指派 Agent、分配预算并追踪工作与成本"
 name: "Paperclip"
 description: "全面解析 Paperclip 的目标驱动编排、Agent 独立配置与预算治理，帮助团队把 Agent 真正投入业务运行。"

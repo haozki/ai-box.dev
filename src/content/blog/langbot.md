@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "LangBot：生产级多平台智能机器人开发平台"
 name: "LangBot"
 description: "全面解析 LangBot 的 IM 适配、Agent 与知识库编排及部署方式，帮助团队搭建可运维的聊天机器人。"

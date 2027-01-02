@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "CLI-Anything：为任意软件自动生成 Agent 可调用的 CLI 与技能"
 name: "CLI-Anything"
 description: "HKUDS 开源的 Agent 原生 CLI 生成工具链，分析软件源码后自动生成带 --json 的 Click CLI 包装器与 SKILL.md，配套 CLI-Hub 分发。"

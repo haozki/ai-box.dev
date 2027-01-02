@@ -1,4 +1,5 @@
 ---
+category: "内容分发"
 title: "Postiz：开源自托管的 28+ 平台社媒排期与分发平台"
 name: "Postiz"
 description: "对标 Buffer 的开源社媒管理工具，支持 28+ 平台定时发布、日历排期、数据分析与 MCP/API 自动化。"

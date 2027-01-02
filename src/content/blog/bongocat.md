@@ -1,4 +1,5 @@
 ---
+category: "桌面宠物"
 title: "BongoCat：把键鼠输入映射成 Live2D 猫动作的桌面宠物"
 name: "BongoCat"
 description: "用键盘敲击、鼠标与手柄输入实时驱动 Live2D 猫动作的开源桌宠，支持导入自制模型、插件中心与点击穿透，离线运行不收集数据。"

@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Dify：把模型管理、RAG、Agent 与工作流都装进一个可视化平台"
 name: "Dify"
 description: "开源 LLM 应用开发平台，用可视化编排把 Prompt、知识库检索、Agent 与工作流串成可从原型直达生产的 AI 应用。"

@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Hoppscotch：浏览器优先、免安装的开源 API 调试生态"
 name: "Hoppscotch"
 description: "Postman 的开源替代品，单界面覆盖 HTTP、GraphQL、WebSocket、SSE、Socket.IO 与 MQTT，提供 Web、PWA、桌面、CLI 与自托管形态。"

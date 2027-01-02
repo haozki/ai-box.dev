@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "UIkit：属性式 API 的轻量模块化前端框架"
 name: "UIkit"
 description: "YOOtheme 出品的轻量模块化前端框架，组件以 uk-* 属性声明式调用，多数无需手写 JS，Less/SCSS 支持按需编译与自定义主题。"

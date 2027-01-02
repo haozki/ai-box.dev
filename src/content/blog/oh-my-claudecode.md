@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "oh-my-claudecode：Claude Code 的团队优先多智能体编排层，内部分发 19 个 Agent、47 个技能与 55 个 MCP 工具"
 name: "oh-my-claudecode"
 description: "全面解析 oh-my-claudecode 的双界面编排、内置代理与技能体系，帮助 Claude Code 用户并行化大型开发任务。"

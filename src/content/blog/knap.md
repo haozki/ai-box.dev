@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Knap：Obsidian 官方的安全 Markdown 模板语言"
 name: "Knap"
 description: "Obsidian 出品的模板语言，用变量、过滤器与逻辑把结构化数据渲染成 Markdown，解析为 AST 解释执行、不用 eval，配套 CLI 与语法高亮。"

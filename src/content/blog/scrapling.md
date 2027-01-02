@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Scrapling：自适应选择器、内置隐身后端的 Python 抓取框架"
 name: "Scrapling"
 description: "覆盖单次请求到大规模爬取的 Python 抓取框架，解析器能学习站点结构在改版后自动重定位，并内置绕 Cloudflare 的隐身抓取器与 MCP 服务器。"

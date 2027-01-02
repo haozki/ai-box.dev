@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "WebChatGPT：给 ChatGPT 等对话模型装上联网搜索"
 name: "WebChatGPT"
 description: "全面解析 WebChatGPT 的联网检索、Prompt 库与安装方式，帮助用户给对话模型补上实时信息能力。"

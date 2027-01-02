@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Chat SDK：一套 TypeScript 代码同时接入 Slack、Teams、Telegram 等 15+ 平台"
 name: "Chat SDK"
 description: "Vercel 开源的跨平台聊天机器人 SDK，用适配器抽象各平台消息格式，配状态后端与类型安全事件，一次编写多平台分发。"

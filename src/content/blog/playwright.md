@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Playwright：统一驱动三大引擎的浏览器自动化与端到端测试框架"
 name: "Playwright"
 description: "微软开源的浏览器自动化框架，一套 API 覆盖 Chromium/Firefox/WebKit 与多种语言，内置自动等待、追踪回放与专用测试 runner。"

@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "OpenClaw：本地优先的个人 AI 助手，让你的数据完全自主可控"
 name: "OpenClaw"
 description: "全面解析 OpenClaw 的核心功能、本地化架构和多渠道集成方案，帮助用户打造私密、高效的个人 AI 助手。"

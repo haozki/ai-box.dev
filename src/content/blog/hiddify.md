@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "Hiddify：基于 sing-box 内核的多协议跨平台代理客户端"
 name: "Hiddify"
 description: "以 sing-box 为内核，支持 VLESS/Reality/TUIC/Hysteria 等 30+ 协议与多种订阅格式，自动选节点、TUN 模式，覆盖五大平台。"

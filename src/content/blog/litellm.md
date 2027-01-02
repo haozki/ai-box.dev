@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "LiteLLM：用 OpenAI 格式统一调用 100+ 家模型的网关与 SDK"
 name: "LiteLLM"
 description: "既可作为 Python 库嵌入代码，也可部署为自托管 AI 网关，把上百家模型统一成 OpenAI 接口，并带虚拟密钥、配额与花费追踪。"

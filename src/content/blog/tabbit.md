@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Tabbit：以 @ 上下文引用为核心的 AI 原生桌面浏览器"
 name: "Tabbit"
 description: "把浏览、搜索、对话与智能执行合一的闭源 AI 浏览器，用 @ 引用标签页/文件/截图作为上下文，多角色 Agent 分工协作并可沉淀可复用妙招。"

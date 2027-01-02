@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "SSPanel-UIM：功能完整的 PHP 代理服务运营管理系统"
 name: "SSPanel-UIM"
 description: "面向多协议的 PHP 服务管理面板，集成用户/节点管理、订阅分发、财务计费、工单通知与大语言模型智能回复，适合自建服务门户。"

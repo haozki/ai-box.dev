@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Codex App Mirror：官方 Codex 桌面安装包的可校验国内镜像"
 name: "Codex App Mirror"
 description: "把 OpenAI Codex 桌面应用官方安装包原样镜像到 GitHub Release 与国内 S3 副镜像，提供 SHA256 校验与 macOS Sparkle 增量更新源。"

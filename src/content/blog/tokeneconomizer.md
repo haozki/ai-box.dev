@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "TokenEconomizer：不改模型，从历史会话学习替 Coding Agent 省钱"
 name: "TokenEconomizer"
 description: "微软研究院出品的黑盒成本控制器，读取同一仓库历史会话注入已验证事实、剪掉闲置工具、卡住时提醒换思路，平均降本 18–31%。"

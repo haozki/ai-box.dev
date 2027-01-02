@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "oh-my-codex：OpenAI Codex CLI 的多智能体编排与工作流增强层，含 32 个角色提示词与 25 个工作流技能"
 name: "oh-my-codex"
 description: "全面解析 oh-my-codex 的阶段化团队流水线、独立 CLI 与持久记忆能力，帮助 Codex 用户扩展协作与可观测性。"

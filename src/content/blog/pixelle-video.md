@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "Pixelle-Video：输入一个主题，全自动产出带配音字幕的短视频"
 name: "Pixelle-Video"
 description: "基于 ComfyUI 的 AI 全自动短视频引擎，输入主题即可自动写文案、生成画面、TTS 配音与字幕并合成为成片，适合批量生产口播与资讯视频。"

@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "ungoogled-chromium：从源码切断 Google 依赖的 Chromium"
 name: "ungoogled-chromium"
 description: "通过域名替换与剥离预置二进制构建的去 Google 化 Chromium，尽量保留原生体验，附带一批需手动开启的隐私开关，是多个隐私浏览器的上游。"

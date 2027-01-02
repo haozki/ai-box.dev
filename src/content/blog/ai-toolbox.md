@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "AI Toolbox：一个桌面界面统管 7 类 AI 编程助手的配置与网关"
 name: "AI Toolbox"
 description: "跨平台桌面应用，集中管理 OpenCode、Claude Code、Codex 等助手的供应商、Prompt、MCP 与 Skills，内置本机代理网关与配置同步。"

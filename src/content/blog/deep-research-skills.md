@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Deep Research Skills：两阶段结构化深度研究技能"
 name: "Deep Research Skills"
 description: "把「先出可扩展大纲、再逐节深度调查」做成可组合的研究技能，支持人机协作控制，产出完整研究报告。"

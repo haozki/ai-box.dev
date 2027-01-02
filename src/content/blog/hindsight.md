@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Hindsight：会持续学习的 AI Agent 长期记忆层"
 name: "Hindsight"
 description: "vectorize-io 开源的 Agent 记忆基础设施，把运行中的经验与事实沉淀为可检索记忆并在后续召回复用，服务与多语言 SDK 分离，可自托管。"

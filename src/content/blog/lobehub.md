@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "LobeHub：开源现代设计 AI Agent 工作台（LobeChat），多模型聚合、知识库/RAG 与 MCP 市场"
 name: "LobeHub"
 description: "全面解析 LobeChat 的多模型聚合、知识库 RAG 与 MCP 市场，帮助用户一键私有化部署 AI Agent 工作台。"

@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "CodexHost：在 Codex Desktop 同一窗口里混用多种 Agent Harness"
 name: "CodexHost"
 description: "把 Codex Desktop 当统一外壳，在同一窗口以独立 Thread 运行 Pi、Claude Code、OpenCode 等多种 Agent Harness，支持跨 Agent 协作与远程连接。"

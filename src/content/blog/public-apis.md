@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "public-apis：50+ 分类的免费公开 API 接口大全"
 name: "public-apis"
 description: "汇总各领域可免费调用的公开 API，每条标明描述、认证方式、HTTPS 与 CORS 支持，约 48.5 万 Star，是公开 API 索引中收录较广的一份。"

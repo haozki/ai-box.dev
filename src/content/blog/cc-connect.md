@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "cc-connect：在飞书、钉钉、微信里远程驱动本地 AI 编程助手"
 name: "cc-connect"
 description: "Go 编写的常驻代理，把 Claude Code、Codex、Gemini CLI 等本地 Agent 桥接到 12+ IM 平台，长连接多数无需公网 IP。"

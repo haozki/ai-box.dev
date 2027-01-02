@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "jsPDF：在浏览器里直接生成 PDF 的 JavaScript 库"
 name: "jsPDF"
 description: "纯客户端 PDF 生成库，支持文本、矢量图形、图片、表格与自定义字体，可将 HTML 片段转换为 PDF，适合发票、报表、证书等前端导出场景。"

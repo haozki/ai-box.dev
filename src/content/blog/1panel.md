@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "1Panel：让 Linux 服务器运维变成可视化操作的开源面板"
 name: "1Panel"
 description: "由 FIT2CLOUD 团队维护的现代化 Linux 运维管理面板，网站、数据库、容器、文件与监控都在浏览器里可视化打理，对 Docker 生态尤其友好。"

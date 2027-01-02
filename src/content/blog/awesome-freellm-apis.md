@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "awesome-freellm-apis：带现成工具配置与在线站点的免费 LLM API 清单"
 name: "awesome-freellm-apis"
 description: "收录 494+ 免费 API、覆盖 30 家供应商，除永久免费层清单外还提供 Claude Code、Cursor、Aider 等工具的现成接入配置与 freellm.net 站点。"

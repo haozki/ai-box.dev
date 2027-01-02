@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "ungh：免 token 的 GitHub 元数据匿名缓存只读 API"
 name: "ungh"
 description: "unjs 出品的 GitHub API 代理层，把星数、贡献者、文件树、README、Release 等收敛成精简 JSON 端点，免鉴权、边缘缓存、可自托管。"

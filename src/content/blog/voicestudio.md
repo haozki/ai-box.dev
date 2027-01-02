@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "VoiceStudio：完全本地运行的开源语音创作套件"
 name: "VoiceStudio"
 description: "ElevenLabs 的开源本地替代，声音克隆、声音设计、视频配音、听写转录与有声书制作全在本机完成，支持 646 种语言，音频不出本地。"

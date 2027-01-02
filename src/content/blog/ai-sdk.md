@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "AI SDK：Vercel 出品的框架无关 TypeScript AI 开发工具包"
 name: "AI SDK"
 description: "用一套统一 API 接入 100+ 大模型，原生支持流式输出、结构化生成、工具调用与 UI 钩子，覆盖 Next.js、React、Vue、Svelte 与 Node.js。"

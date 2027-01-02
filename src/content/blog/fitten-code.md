@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Fitten Code：由清华团队打造的极速 AI 编程助手，主打毫秒级响应与隐私安全"
 name: "Fitten Code"
 description: "全面解析 Fitten Code 的毫秒级补全、本地上下文感知与 IDE 支持，帮助开发者获得轻快的编码辅助体验。"

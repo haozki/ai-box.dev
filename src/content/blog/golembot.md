@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "GolemBot：把 Coding Agent 变成能接入 IM 和 HTTP 的机器人"
 name: "GolemBot"
 description: "全面解析 GolemBot 的 Agent 运行时兼容、IM 网关与部署流程，帮助开发者把 Claude Code、Codex 等接入聊天渠道。"

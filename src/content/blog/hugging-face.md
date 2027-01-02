@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Hugging Face：机器学习界的 GitHub，模型、数据集与演示的超级枢纽"
 name: "Hugging Face"
 description: "全球最大的 AI 开源社区与模型托管平台，Hub 托管数百万模型与数据集，Transformers 库统一了模型加载与微调接口。"

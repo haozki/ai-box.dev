@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Codex++：不改官方安装文件的 Codex 桌面增强启动器"
 name: "Codex++"
 description: "通过 CDP 注入与本地服务为 Codex 桌面应用加供应商切换、协议转换、会话管理与界面增强，不修改 app.asar，关闭增强后仍可作启动管理器。"

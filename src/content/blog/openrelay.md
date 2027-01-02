@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "OpenRelay：聚合本机与直连免费额度，一键接入各类编码工具"
 name: "OpenRelay"
 description: "本地 AI 配额聚合网关，自动发现 Claude Desktop、Kiro、Cursor、Copilot 等来源，用本地端点统一兼容 Anthropic/OpenAI 协议并自动故障转移。"

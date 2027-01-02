@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Kiro Account Manager：管理 Kiro IDE 多账号、配额与 Token 刷新"
 name: "Kiro Account Manager"
 description: "Kiro IDE 多账号管理桌面工具，账号级机器码隔离、一键切号、配额监控与 Token 自动刷新，内置兼容 Anthropic/OpenAI 的网关。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Screenshot Infographic Skill：截图一键变成整套竖版教程图"
 name: "Screenshot Infographic Skill"
 description: "把一张截图或一段文字渲染成整套 1080×1440 竖版教程图与信息图，纯 HTML/CSS 离线排版，不调生图模型。"

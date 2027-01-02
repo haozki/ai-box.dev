@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "HTML5 Boilerplate：十几年打磨的前端起点模板"
 name: "HTML5 Boilerplate"
 description: "57K Star 的生产级前端起始模板，内置规范化 CSS、打印样式、占位 Open Graph 与 Webpack 脚本，不绑定框架、按需可删，十余年两百多位贡献者打磨。"

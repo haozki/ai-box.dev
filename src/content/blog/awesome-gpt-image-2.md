@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "awesome-gpt-image-2：GPT Image 2 的案例库与结构化提示词 Skill"
 name: "awesome-gpt-image-2"
 description: "530+ 编号案例、20+ 工业级模板与一个可安装的风格库 Skill，把散文式提示词拆成主体、光线、材质、版式等可组合字段。"

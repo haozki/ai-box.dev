@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "Sub-Store：多订阅聚合与节点处理的高级订阅管理器"
 name: "Sub-Store"
 description: "面向多种客户端的高级订阅管理器，把多个订阅与本地节点聚合成一条链接，支持正则过滤、重命名、排序、脚本处理与 Gist 同步。"

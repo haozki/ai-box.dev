@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Insomnia：支持三种存储后端的开源跨平台 API 客户端"
 name: "Insomnia"
 description: "Kong 维护的 API 客户端，覆盖 REST、GraphQL、gRPC、WebSocket 与 SSE，内置 OpenAPI 编辑、测试套件与 Mock 服务。"

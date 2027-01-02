@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Oil Visual：一套墨线漫画风格贯穿所有文章配图"
 name: "Oil Visual"
 description: "用统一漫画墨线风格产出带短标签的解释图与透明背景角色、物件插画，让整篇内容的配图调性保持一致。"

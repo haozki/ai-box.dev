@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "CodeGeeX：清华大学与智谱 AI 推出的开源多语言代码生成模型及 IDE 插件"
 name: "CodeGeeX"
 description: "全面解析 CodeGeeX 的多语言代码生成、跨语言翻译与 IDE 插件用法，帮助开发者免费获得日常编码辅助。"

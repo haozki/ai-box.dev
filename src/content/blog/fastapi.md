@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "FastAPI：用类型注解写 Python API，顺带自动生成 OpenAPI 文档"
 name: "FastAPI"
 description: "基于 Starlette 与 Pydantic 的异步 Python Web 框架，一份函数签名同时驱动参数校验、序列化与交互式 API 文档。"

@@ -1,4 +1,5 @@
 ---
+category: "办公"
 title: "ppt-master：让编码 Agent 把文档变成原生可编辑的 PPTX"
 name: "ppt-master"
 description: "把一份文档或一个主题变成真正原生 PowerPoint 的 Agent 技能包——原生形状、转场与动画，可生成数据驱动图表、把演讲者备注转音频旁白，55K Star 的开源方案。"

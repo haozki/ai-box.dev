@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Simple Icons：3400+ 品牌 SVG 图标，连官方色都帮你标好"
 name: "Simple Icons"
 description: "收录 3400+ 主流品牌单色 SVG 图标的开源库，统一 24×24 路径并附官方品牌色，npm 可 tree-shaking，CDN 一行引用，数据以 CC0 公共领域释放。"

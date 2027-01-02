@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Lovable：用一句话生成带后端、数据库与认证的全栈 Web 应用"
 name: "Lovable"
 description: "瑞典团队开发的 AI 全栈应用构建平台，通过文本或图片描述产出生产级代码，一键部署、多人协作并带安全漏洞扫描。"

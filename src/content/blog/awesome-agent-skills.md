@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "awesome-agent-skills：跨编码助手通用的 Agent Skills 精选清单"
 name: "awesome-agent-skills"
 description: "VoltAgent 维护的跨助手技能清单，人工精选近 1500 项官方与社区技能，按提供方与语言分节，并附各编码助手的 skills 目录对照表。"

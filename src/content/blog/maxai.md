@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "MaxAI：任意网页一键呼叫 GPT / Claude / Gemini 的侧边栏助手"
 name: "MaxAI"
 description: "全面解析 MaxAI 的网页嵌入、多模型对话与订阅方案，帮助用户评估浏览器里的 AI 生产力工具。"

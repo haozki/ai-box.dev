@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Browser Use：让大模型直接驱动真实浏览器的开源代理框架"
 name: "Browser Use"
 description: "约 114K Star 的 Python 框架，把页面状态交给 LLM 自主决定点击、输入与滚动，无需硬编码选择器即可完成多步网页任务。"

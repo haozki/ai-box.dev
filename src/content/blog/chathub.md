@@ -1,4 +1,5 @@
 ---
+category: "AI应用"
 title: "ChatHub：一次提问看 20+ 模型同屏回答的多模型聚合客户端"
 name: "ChatHub"
 description: "全面解析 ChatHub 的多模型对比、全平台使用与 API 接入方式，帮助用户快速搭建多模型对比工作台。"

@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "OpenLM：面向开源大模型的多云训练与推理托管平台"
 name: "OpenLM"
 description: "为开源 LLM 提供高性能、低成本的多云训练与推理基础设施，强调数据私密、模型归属与无厂商锁定，另设 Chatbot Arena+ 榜单。"

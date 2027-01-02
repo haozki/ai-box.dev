@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "NanaZip：为现代 Windows 重做界面的 7-Zip 衍生压缩软件"
 name: "NanaZip"
 description: "M2Team 基于 7-Zip 源码衍生的开源压缩工具，补齐深色模式、Mica 材质与新右键菜单，扩展 Zstandard/LZ4/Brotli 等格式与智能解压。"

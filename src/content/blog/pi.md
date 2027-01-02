@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Pi：可自行扩展改造的极简终端 AI 编程 Agent harness，内置统一 LLM API 与工具运行时"
 name: "Pi"
 description: "全面解析 Pi 的极简四工具设计、树形会话与四层扩展体系，帮助开发者按需定义自己的 Agent 工作流。"

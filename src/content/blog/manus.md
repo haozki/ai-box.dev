@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Manus：通用自主 AI 智能体：在云端自主完成研究、编码、创作与办公等复杂任务"
 name: "Manus"
 description: "全面解析 Manus 的云端自主执行、全场景覆盖与开放 API，帮助用户把多步骤复杂工作端到端交给智能体。"

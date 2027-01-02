@@ -1,4 +1,5 @@
 ---
+category: "资源导航"
 title: "free-programming-books-zh_CN：中文免费技术书籍与文档索引"
 name: "free-programming-books-zh_CN"
 description: "以 Markdown 清单汇总可免费获取的中文计算机技术书籍与文档，按公共主题、编程语言与平台分级组织，2013 年起持续维护。"

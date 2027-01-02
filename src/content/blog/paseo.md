@@ -1,4 +1,5 @@
 ---
+category: "Agent"
 title: "Paseo：多编码 Agent 并行编排的开发环境，桌面、手机与远程同源"
 name: "Paseo"
 description: "全面解析 Paseo 的多 Agent 并行 workspace、多端同源与可编程扩展，帮助用户跨设备调度编码 Agent。"

@@ -1,4 +1,5 @@
 ---
+category: "浏览器"
 title: "Helium：基于 ungoogled-chromium 的轻量隐私浏览器"
 name: "Helium"
 description: "以 ungoogled-chromium 为基座深度改造的桌面浏览器，剥离 Google 集成、内置定制版 uBlock Origin，保留 Chromium 操作体验同时默认防追踪。"

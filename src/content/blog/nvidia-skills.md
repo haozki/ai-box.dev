@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "NVIDIA Skills：205 个子技能的官方 GPU 与 AI 开发技能库"
 name: "NVIDIA Skills"
 description: "NVIDIA 官方发布的 AI Agent Skills 集合，含 205 个子技能，覆盖 CUDA-X 库、AI Blueprints 与平台工具。"

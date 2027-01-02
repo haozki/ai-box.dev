@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "sub-web：订阅转换的浏览器端可视化界面"
 name: "sub-web"
 description: "基于 Vue 2.7 与 Vite 的订阅转换前端，本身不做转换，把原始订阅提交给 subconverter 后端并按需取回目标客户端配置，支持远程规则选择与短链分享。"

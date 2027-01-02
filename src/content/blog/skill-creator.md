@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Skill Creator：Anthropic 官方的技能创建、优化与评测工具"
 name: "Skill Creator"
 description: "从草稿、测试、评审到迭代的完整技能工作流，含评估查看器与基准测试，帮助打造高质量的 Agent Skills。"

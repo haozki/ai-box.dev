@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "Arena：用匿名对战与 Elo 排行给大语言模型打分的社区评测平台"
 name: "Arena"
 description: "LMSYS Chatbot Arena，用户输入一条提示词由两个匿名模型作答并投票，据此用 Elo 算法生成业界公认的 LLM 排行榜。"

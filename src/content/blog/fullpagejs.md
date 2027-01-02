@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "fullPage.js：一屏一节的整屏滚动网页库"
 name: "fullPage.js"
 description: "把网页切成整屏区块逐屏切换的 JavaScript 库，支持横向幻灯片、锚点导航、键盘触屏操作与框架组件封装，35K Star 的产品落地页利器。"

@@ -1,4 +1,5 @@
 ---
+category: "Skills&MCP"
 title: "Darwin Skill：用 9 维评分与验证门控自动优化技能"
 name: "Darwin Skill"
 description: "集成 SkillLens 9 维评分与验证门控的自主技能优化器，用爬山算法和 Git 版本控制迭代 SKILL.md 并生成可视化结果卡片。"

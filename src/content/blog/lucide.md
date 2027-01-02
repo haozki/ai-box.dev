@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Lucide：Feather Icons 的社区继任者，1600+ 统一描边图标"
 name: "Lucide"
 description: "社区维护的开源 SVG 图标库，1600+ 枚图标统一 24×24 网格与描边风格，官方包覆盖 React/Vue/Svelte/Astro 等框架，附 Figma 插件。"

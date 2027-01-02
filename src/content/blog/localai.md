@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "LocalAI：无需 GPU 也能跑多模态的本地 OpenAI 兼容推理引擎"
 name: "LocalAI"
 description: "开源本地 AI 推理引擎，一套 OpenAI 兼容 API 覆盖文本、视觉、语音、图像与视频，CPU 即可跑通，支持多硬件与 P2P 分布式推理。"

@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "Watermarks Remover：为自有内容清除 AI 溯源标记与文件元数据"
 name: "Watermarks Remover"
 description: "guillaumemeyer 开源的隐私卫生工具，分三层清除不可见 Unicode、统计型文本水印与 C2PA/EXIF/XMP 元数据，覆盖图片、文档与音视频。"

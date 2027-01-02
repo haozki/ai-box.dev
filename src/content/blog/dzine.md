@@ -1,4 +1,5 @@
 ---
+category: "创作"
 title: "Dzine：对话式改图的 AI 图像与视频设计平台"
 name: "Dzine"
 description: "原名 Stylar 的一体化在线设计平台，用 Chat Editor 以自然语言改图，图层化可控编辑叠加 AI 视频、数字人与商品广告，单订阅覆盖全套视觉素材。"

@@ -1,4 +1,5 @@
 ---
+category: "办公"
 title: "Bento：把演示文稿、编辑器与放映器塞进同一个 HTML 文件"
 name: "Bento"
 description: "单文件 HTML 办公套件，一个约 560KB 的 .bento.html 同时装下文稿、字体、图片、动画与编辑器，浏览器打开即编辑放映，数据是明文 JSON 可被 Agent 直接改写。"

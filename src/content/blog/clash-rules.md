@@ -1,4 +1,5 @@
 ---
+category: "科学魔法"
 title: "clash-rules：按四类 rule-providers 发布的每日分流规则集"
 name: "clash-rules"
 description: "面向 Clash Premium 内核的分流规则集，把域名分为 direct/proxy/reject/private 四类纯文本列表，每日自动构建，可直接作为远程规则源接入。"

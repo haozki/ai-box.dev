@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "Maple Mono：带连字与 Nerd-Font 图标的圆角等宽编程字体"
 name: "Maple Mono"
 description: "开源圆角等宽编程字体，内置智能连字与一等 Nerd-Font 图标支持，可变字重连续可调，CN 版补全简繁日字符并实现中英文 2:1 严格等宽对齐。"

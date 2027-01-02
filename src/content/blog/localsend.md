@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "LocalSend：无需云端与账号的开源跨平台 AirDrop 替代"
 name: "LocalSend"
 description: "同一局域网内设备直连互传文件与文本，HTTPS 加密、原文件不压缩、Flutter 一套代码覆盖五大平台，断网可用热点组网。"

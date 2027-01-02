@@ -1,4 +1,5 @@
 ---
+category: "办公"
 title: "presenton：可完全自托管的开源 AI 演示文稿生成器"
 name: "presenton"
 description: "Gamma、Canva 的开源替代，支持 Docker 自托管 Web、桌面 App 与生成 API，模型可全本地跑，生成可继续编辑的 PPTX 与 PDF，内置 MCP Server。"

@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "ModelScope：国内规模最大的 AI 开源社区与模型托管平台"
 name: "ModelScope"
 description: "阿里达摩院与 CCF 共同发起的「模型即服务」社区，汇聚超 17 万开源模型，覆盖多领域，国内 CDN 下载快、中文文档全。"

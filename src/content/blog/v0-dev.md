@@ -1,4 +1,5 @@
 ---
+category: "开发部署"
 title: "v0.dev：用自然语言生成 React + Tailwind 界面的前端 UI 工具"
 name: "v0.dev"
 description: "Vercel 推出的前端 UI 生成工具，按描述或截图产出可运行的 React + Tailwind 组件，适合快速做原型、落地页与营销页。"

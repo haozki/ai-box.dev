@@ -1,4 +1,5 @@
 ---
+category: "前端框架"
 title: "OpenBrand：输入网址即提取品牌资产的开源工具"
 name: "OpenBrand"
 description: "从任意网站抓取 Logo、品牌配色与背景图的开源工具，返回结构化数据，无需 API Key，可作 npm 库服务端调用或自托管，是 Brandfetch 类商业服务的开源替代。"

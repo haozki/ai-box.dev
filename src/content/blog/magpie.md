@@ -1,4 +1,5 @@
 ---
+category: "辅助工具"
 title: "magpie：菜单栏统一管理各编码 Agent 的模型与账号，配额耗尽自动切换"
 name: "magpie"
 description: "yetone 开源的菜单栏 AI 模型路由工具，为 Claude Code、Codex、Gemini CLI 等统一分配模型与账号，经本地网关转发，额度用尽自动切换。"
