@@ -26,8 +26,8 @@ Andrej Karpathy Skills 是 multica-ai 整理发布的技能（仓库约 179K Sta
 
 「约束 AI 编码行为」这一类技能近一年增长很快：
 
-- **准则型**：如本项与 [ponytail](/blog/ponytail/)，用简短原则抑制过度设计
-- **流程型**：如 [superpower](/blog/superpower/)（superpowers），用头脑风暴、TDD、代码审查等完整流程规范开发
+- **准则型**：如本项与 [ponytail](/project/ponytail/)，用简短原则抑制过度设计
+- **流程型**：如 [superpower](/project/superpower/)（superpowers），用头脑风暴、TDD、代码审查等完整流程规范开发
 
 如果只想要一份「少犯错」的轻量底线，Karpathy Skills 比完整方法论更轻；若希望把整个开发流程管起来，则更适合 superpowers 这类框架。
 
@@ -54,7 +54,7 @@ npx skills add multica-ai/andrej-karpathy-skills
 ## 使用建议
 
 - **与项目规则合并**：把这份准则放在项目 `CLAUDE.md` 前半部分，后面接本团队的特有约定
-- **配合审查类技能**：写完让 [grill-me](/blog/grill-me/) 或代码审查流程再过一遍，双重把关
+- **配合审查类技能**：写完让 [grill-me](/project/grill-me/) 或代码审查流程再过一遍，双重把关
 - **逐步微调**：遇到它反复犯的自家项目毛病，直接补一条针对性规则
 
 ## 注意事项

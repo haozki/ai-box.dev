@@ -27,11 +27,11 @@ magpie 是 yetone 开源（MIT，约 8.8K Star，官网 usemagpie.ai，Go 编写
 本地模型路由对比：
 
 - **magpie**：菜单栏统一管理多 Agent 的模型与账号，配额自动切换，轻量直观
-- **[OmniRoute](/blog/omniroute/)**：自托管重网关，带 352 Provider 目录与压缩管线
-- **[Codex Router](/blog/codex-router/)**：专做外部模型并入 Codex 选择器
-- **[OpenRelay](/blog/openrelay/)**：聚合本机与各 IDE 免费配额，覆盖面最广
+- **[OmniRoute](/project/omniroute/)**：自托管重网关，带 352 Provider 目录与压缩管线
+- **[Codex Router](/project/codex-router/)**：专做外部模型并入 Codex 选择器
+- **[OpenRelay](/project/openrelay/)**：聚合本机与各 IDE 免费配额，覆盖面最广
 
-想给多个编码 Agent 集中分配模型与账号，magpie 的菜单栏体验很顺手；与 [cc-switch](/blog/cc-switch/) 的「切配置」不同，它偏向「运行时路由与自动切换」。
+想给多个编码 Agent 集中分配模型与账号，magpie 的菜单栏体验很顺手；与 [cc-switch](/project/cc-switch/) 的「切配置」不同，它偏向「运行时路由与自动切换」。
 
 ## 快速上手
 
@@ -59,7 +59,7 @@ curl -fsSL https://usemagpie.ai/install.sh | sh
 
 ## 总结
 
-magpie 用「菜单栏一处选模型 + 本地网关 + 配额自动切换」把多编码 Agent 的模型与账号管理理顺了，省去逐个改配置和手动换号的琐碎。它是轻量本地路由的顺手选择；需要压缩管线与超大 Provider 目录可看 [OmniRoute](/blog/omniroute/)，聚合 IDE 免费额度可看 [OpenRelay](/blog/openrelay/)。
+magpie 用「菜单栏一处选模型 + 本地网关 + 配额自动切换」把多编码 Agent 的模型与账号管理理顺了，省去逐个改配置和手动换号的琐碎。它是轻量本地路由的顺手选择；需要压缩管线与超大 Provider 目录可看 [OmniRoute](/project/omniroute/)，聚合 IDE 免费额度可看 [OpenRelay](/project/openrelay/)。
 
 ---
 

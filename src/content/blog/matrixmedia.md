@@ -28,8 +28,8 @@ MatrixMedia 是 hanliang97 开源的多平台视频批量发布桌面应用（GP
 多平台分发工具里，MatrixMedia 的定位很聚焦：
 
 - **国内视频矩阵型**：MatrixMedia，Electron 桌面端 + MCP，主打国内 8 大视频平台
-- **全链路营销型**：[AiToEarn](/blog/aitoearn/)，国内外 14 平台 + AI 创作与变现
-- **海外社媒排期型**：[Postiz](/blog/postiz/)，28+ 海外平台定时发布
+- **全链路营销型**：[AiToEarn](/project/aitoearn/)，国内外 14 平台 + AI 创作与变现
+- **海外社媒排期型**：[Postiz](/project/postiz/)，28+ 海外平台定时发布
 
 若你的主战场是国内短视频矩阵并希望脚本/AI 批量驱动，MatrixMedia 更对口；要图文视频通吃并带 AI 创作，则看 AiToEarn。
 

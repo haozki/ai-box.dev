@@ -27,8 +27,8 @@ mo·js 是开源的网页动效库（约 18.8K Star，MIT，官网 mojs.github.i
 浏览器动效方案对比：
 
 - **微交互动效图形**：mo·js，点睛特效表现力最强
-- **WebGL 2D 渲染**：[PixiJS](/blog/pixijs/)，面向游戏级渲染而非 UI 动效
-- **代码编排动画**：[Motion Canvas](/blog/motion-canvas/)，面向成片输出
+- **WebGL 2D 渲染**：[PixiJS](/project/pixijs/)，面向游戏级渲染而非 UI 动效
+- **代码编排动画**：[Motion Canvas](/project/motion-canvas/)，面向成片输出
 - **CSS 动画**：简单过渡够用，复杂图形动效表达力不足
 
 给产品加「让人愿意多点几下」的反馈动效，mo·js 的模块最对口。

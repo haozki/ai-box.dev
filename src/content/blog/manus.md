@@ -13,7 +13,7 @@ icon: "/icons/manus.png"
 
 ## 什么是 Manus？
 
-Manus 是 Manus AI（Butterfly Effect，与 [Monica](/blog/monica/) 同公司、创始人肖弘）推出的商业通用自主 AI 智能体。它把任务拆解后在云端虚拟机自主调用浏览器、代码与文件工具执行，交付可直接使用的成果（如研报、网页、表格、幻灯片），覆盖研究、数据采集、编程、内容创作与办公自动化，支持 Web、桌面、移动端与 Slack 集成，并提供开放 API（open.manus.ai）。
+Manus 是 Manus AI（Butterfly Effect，与 [Monica](/project/monica/) 同公司、创始人肖弘）推出的商业通用自主 AI 智能体。它把任务拆解后在云端虚拟机自主调用浏览器、代码与文件工具执行，交付可直接使用的成果（如研报、网页、表格、幻灯片），覆盖研究、数据采集、编程、内容创作与办公自动化，支持 Web、桌面、移动端与 Slack 集成，并提供开放 API（open.manus.ai）。
 
 ### 核心优势
 
@@ -27,7 +27,7 @@ AI 智能体产品里，Manus 属于「通用云端自主执行」这一档：
 
 - **侧边栏 / 对话助手**：如 Monica，重在随手问答与辅助
 - **通用自主智能体**：如 Manus，重在把一整条多步骤工作流在云端跑完并交付成品
-- **本地/自托管 Agent 平台**：如 [CowAgent](/blog/cowagent/)、[AionUi](/blog/aionui/)，重在数据留在本地、自行掌控执行环境
+- **本地/自托管 Agent 平台**：如 [CowAgent](/project/cowagent/)、[AionUi](/project/aionui/)，重在数据留在本地、自行掌控执行环境
 
 Manus 的核心卖点是「开箱即用的云端执行环境与端到端交付」，适合不想自己搭沙箱、直接把复杂任务外包出去的用户。
 

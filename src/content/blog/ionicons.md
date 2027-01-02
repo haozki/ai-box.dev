@@ -27,9 +27,9 @@ Ionicons 是 ionic-team 维护的开源图标集（约 18.2K Star，MIT，官网
 图标库对比：
 
 - **跨端双风格**：Ionicons，移动向应用的首选
-- **品类最全**：[Font Awesome](/blog/font-awesome/)，通用项目覆盖面最大
-- **线条统一**：[Lucide](/blog/lucide/)，1600+ 枚 24×24 描边风格
-- **品牌单色**：[Simple Icons](/blog/simple-icons/)，3400+ 品牌标附官方色
+- **品类最全**：[Font Awesome](/project/font-awesome/)，通用项目覆盖面最大
+- **线条统一**：[Lucide](/project/lucide/)，1600+ 枚 24×24 描边风格
+- **品牌单色**：[Simple Icons](/project/simple-icons/)，3400+ 品牌标附官方色
 
 iOS 与 Android 双端交付的项目，Ionicons 的双风格设计几乎是量身定做。
 

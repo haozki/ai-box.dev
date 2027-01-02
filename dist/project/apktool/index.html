@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Apktool：把 Android APK 还原到接近原始形态的反编译与回编译工具 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格与列表呈现形式 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var v = localStorage.getItem('aibox-view');
+        document.documentElement.setAttribute('data-view', v === 'list' ? 'list' : 'grid');
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.BbhNFLr2.css">
+<link rel="stylesheet" href="/_astro/index.B0c0Dr7d.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/explore/" class="nav-link">发现</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索项目" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"},{"id":"paper","name":"纸墨","label":"Paper","swatch":"linear-gradient(135deg, #faf7f2 0%, #d6cbb8 45%, #c2410c 100%)"},{"id":"ember","name":"暖阳","label":"Ember","swatch":"linear-gradient(135deg, #fff7ed 0%, #fb923c 55%, #0f766e 100%)"},{"id":"midnight","name":"暗夜","label":"Midnight","swatch":"linear-gradient(135deg, #0b1120 0%, #312e81 55%, #22d3ee 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-hg2exm2n> <div class="container" data-astro-cid-hg2exm2n> <article class="article" data-pagefind-body data-astro-cid-hg2exm2n> <header class="article-header" data-astro-cid-hg2exm2n> <img class="article-icon" src="/icons/apktool.png" alt="Apktool 图标" width="56" height="56" data-astro-cid-hg2exm2n> <div class="article-meta" data-astro-cid-hg2exm2n> <time datetime="2027-01-01T16:28:00.000Z" data-astro-cid-hg2exm2n> 2027年1月2日 </time> <span class="article-author" data-astro-cid-hg2exm2n>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-hg2exm2n>Apktool：把 Android APK 还原到接近原始形态的反编译与回编译工具</h1> <div class="article-tags" data-astro-cid-hg2exm2n> <span class="tag" data-astro-cid-hg2exm2n>Android</span><span class="tag" data-astro-cid-hg2exm2n>逆向</span><span class="tag" data-astro-cid-hg2exm2n>Java</span><span class="tag" data-astro-cid-hg2exm2n>工具</span> </div> </header> <div class="article-content" data-astro-cid-hg2exm2n> <p>想看清一个 Android 应用用了哪些资源、布局与逻辑，或者给旧应用做本地化、汉化与自定义适配，第一步通常是把它「拆开」。Apktool 就是干这件事的老牌命令行工具：解码出接近原始形态的资源和 smali 代码，改完还能重新打包回可安装的 APK。</p>
+<h2 id="什么是-apktool">什么是 Apktool？</h2>
+<p>Apktool 是 iBotPeaches（Connor Tumbleson）维护的开源（Apache-2.0，约 25.7K Star，官网 apktool.org）Android APK 逆向工具，依赖 Java 8+，为 Windows / Linux / macOS 分别提供 wrapper 脚本。它把 APK 解包成按工程组织的目录——<code>res/</code> 资源、<code>AndroidManifest.xml</code>、<code>smali/</code> 反汇编代码，并解析 <code>resources.arsc</code>；修改后可逆向回编译为新的 APK。<code>main</code> 分支为 3.x 主线，另有 2.x 维护分支供旧项目使用。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>双向完整流程</strong>：<code>apktool d</code> 解码与 <code>apktool b</code> 回编译配套，资源还原度高，接近原始工程结构</li>
+<li><strong>工程化目录便于对比</strong>：解码结果按目录组织，方便 diff、版本管理与反复修改</li>
+<li><strong>支持 smali 调试</strong>：可逐行阅读与调试反汇编代码，定位逻辑问题</li>
+<li><strong>跨平台、安装简单</strong>：Homebrew 或 wrapper 脚本 + jar 即可，三平台通吃</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>Android 逆向工具链分工：</p>
+<ul>
+<li><strong>Apktool</strong>：资源与 smali 层的解包/回包，改资源、改逻辑的基础工具</li>
+<li><strong>jadx</strong>：把 dex 反编译成更接近 Java 的源码，适合快速阅读业务逻辑</li>
+<li><strong>Androguard / Frida</strong>：动态分析与运行时插桩，适合行为级调试</li>
+</ul>
+<p>三者常组合使用：先用 Apktool 拆资源，用 jadx 读逻辑，需要动态观察时再上 Frida。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<p>macOS / Linux 可直接用 Homebrew：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">brew</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> apktool</span></span></code></pre>
+<p>其他平台下载对应 wrapper 脚本与最新 jar，将 jar 重命名为 <code>apktool.jar</code> 后一并放入 PATH；完整步骤见官网安装文档。</p>
+<h3 id="解码与回编译">解码与回编译</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#6A737D"># 解码到同名目录</span></span>
+<span class="line"><span style="color:#B392F0">apktool</span><span style="color:#9ECBFF"> d</span><span style="color:#9ECBFF"> app.apk</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D"># 修改内容后重新打包</span></span>
+<span class="line"><span style="color:#B392F0">apktool</span><span style="color:#9ECBFF"> b</span><span style="color:#9ECBFF"> app</span><span style="color:#79B8FF"> -o</span><span style="color:#9ECBFF"> app-patched.apk</span></span></code></pre>
+<p>解码后得到 <code>smali/</code>、<code>res/</code> 与解析后的 <code>AndroidManifest.xml</code>；改动资源或 smali 后再回编译。回编译产物通常还需签名才能安装。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先备份原始 APK</strong>：解包与回包是有损过程，务必保留原件随时对照</li>
+<li><strong>改资源优先于改 smali</strong>：汉化、换图标、调布局在 <code>res/</code> 里改最安全，尽量少动汇编</li>
+<li><strong>签名别忘</strong>：回编译后的 APK 无有效签名，需用 apksigner 等工具重新签名</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>作者明确声明项目<strong>不面向盗版等非法用途</strong>，仅建议用于本地化、功能补充与自定义平台适配等合法场景</li>
+<li>安装包主渠道为 Bitbucket 的 Downloads 页，下载时注意来源可信</li>
+<li><code>resources.arsc</code> 复杂或用了新特性时，回编译可能报错，需要对照日志逐项修</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Apktool 是 Android 逆向与二次适配绕不开的基础工具，资源还原度高、双向流程完整。只要在法律与授权允许的范围内使用，它能让「看懂并修改一个 APK」从黑盒变成可操作的工程任务。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 2 日</em></p> </div> <footer class="article-footer" data-astro-cid-hg2exm2n> <nav class="back-link" data-astro-cid-hg2exm2n> <a href="/explore/" class="btn btn-secondary" data-astro-cid-hg2exm2n> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-hg2exm2n> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-hg2exm2n></path> </svg>
+返回发现
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/explore/">全部项目</a> </div> </div> </footer> <script type="module">const s=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),i=document.getElementById("search-panel");let l=!1,c=!1;function u(){const e=i?.querySelector(".pagefind-ui__search-input");e&&setTimeout(()=>e.focus(),0)}async function o(){if(!(l||c||!i)){c=!0;try{await Promise.all([new Promise((t,a)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>t(),n.onerror=()=>a(new Error("css")),document.head.appendChild(n)}),new Promise((t,a)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>t(),n.onerror=()=>a(new Error("js")),document.body.appendChild(n)})]);const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索项目…",search:"搜索",zero_results:"未找到「[QUERY]」相关项目",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0,s?.classList.contains("open")&&u()}catch{i.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{c=!1}}}function d(e){!s||!r||!i||(s.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),i.hidden=!e,e&&(o(),u()))}if(s&&r&&i){r.addEventListener("click",t=>{t.stopPropagation(),d(!s.classList.contains("open"))}),document.addEventListener("click",t=>{s.classList.contains("open")&&!s.contains(t.target)&&d(!1)}),document.addEventListener("keydown",t=>{t.key==="Escape"&&s.classList.contains("open")&&d(!1)}),r.addEventListener("pointerenter",()=>void o(),{once:!0}),r.addEventListener("focusin",()=>void o(),{once:!0});const e=()=>{const t=window.requestIdleCallback;typeof t=="function"?t(()=>void o(),{timeout:2500}):setTimeout(()=>void o(),1500)};document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}</script> </body> </html> 

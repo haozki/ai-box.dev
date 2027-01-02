@@ -27,9 +27,9 @@ KeyCat 是 ElloboDK 开发的免费桌面宠物（自 v1.2.0 起不再公开源�
 键鼠同步桌宠对比：
 
 - **强制休息 + 捏猫、已闭源**：KeyCat
-- **开源 + Live2D 换模型**：[bongocat](/blog/bongocat/)
-- **开源 + OBS/皮肤工坊**：[kurocat](/blog/kurocat/)
-- **八猫轮班 + 换猫动画**：[clack-clack](/blog/clack-clack/)
+- **开源 + Live2D 换模型**：[bongocat](/project/bongocat/)
+- **开源 + OBS/皮肤工坊**：[kurocat](/project/kurocat/)
+- **八猫轮班 + 换猫动画**：[clack-clack](/project/clack-clack/)
 
 看重「健康提醒」而非换肤自由度，KeyCat 的强制休息是别家少见的卖点。
 

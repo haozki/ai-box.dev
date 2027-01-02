@@ -27,8 +27,8 @@ logo.wine 是收录全球各大品牌标志素材的商业站点（logo.wine，�
 品牌素材来源对比：
 
 - **完整彩色官方标志**：logo.wine，直接取用成图最快
-- **单色品牌图标库**：[Simple Icons](/blog/simple-icons/)，3400+ 品牌标附官方色，适合技术栈徽标
-- **实时提取工具**：[OpenBrand](/blog/openbrand/)，按网址抓取 Logo 与配色，适合长尾品牌
+- **单色品牌图标库**：[Simple Icons](/project/simple-icons/)，3400+ 品牌标附官方色，适合技术栈徽标
+- **实时提取工具**：[OpenBrand](/project/openbrand/)，按网址抓取 Logo 与配色，适合长尾品牌
 - **搜索引擎翻图**：质量参差，还需抠图处理
 
 需要「原样、高清、开箱即用」的品牌标志时，logo.wine 的命中率和格式最省事。
@@ -53,7 +53,7 @@ logo.wine 是收录全球各大品牌标志素材的商业站点（logo.wine，�
 
 - **商用有侵权风险**：站点条款声明仅供非商业、信息性用途；第三方使用任何 Logo 须先取得版权或商标持有人书面许可
 - 无批量下载功能，须逐个下载；部分品牌存在缺失
-- 闭源商业站，无公开仓库与开发者 API，自动化场景改用 [OpenBrand](/blog/openbrand/)
+- 闭源商业站，无公开仓库与开发者 API，自动化场景改用 [OpenBrand](/project/openbrand/)
 - 官方 Logo 随品牌改版更新，取用时留意版本新旧
 
 ## 总结

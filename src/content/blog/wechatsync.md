@@ -28,8 +28,8 @@ Wechatsync 是独立开发者 fun 开源的 Chromium 浏览器扩展（约 6.4K 
 文章同步工具横向对比：
 
 - **平台最广 + AI 接入**：Wechatsync，29+ 平台 + CLI/MCP/Skill
-- **编辑器集成**：[COSE](/blog/cose/)（doocs/md）、[SyncCaster](/blog/synccaster/)（采集+编辑）
-- **社交图文视频**：[MultiPost](/blog/multipost/)，双 API 面向社交平台
+- **编辑器集成**：[COSE](/project/cose/)（doocs/md）、[SyncCaster](/project/synccaster/)（采集+编辑）
+- **社交图文视频**：[MultiPost](/project/multipost/)，双 API 面向社交平台
 
 若你最看重平台覆盖面，又希望通过命令行或 MCP 让 Agent 帮你同步，Wechatsync 是这批工具里最接近「全能」的选择。
 

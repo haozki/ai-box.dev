@@ -27,8 +27,8 @@ clawskills.sh 是 [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAge
 OpenClaw 技能生态分工：
 
 - **策展与发现**：clawskills.sh，按分类逛、过滤筛选
-- **发布与分发**：[clawhub-ai](/blog/clawhub-ai/)，官方注册中心与版本/安检
-- **跨助手通用清单**：[awesome-agent-skills](/blog/awesome-agent-skills/)
+- **发布与分发**：[clawhub-ai](/project/clawhub-ai/)，官方注册中心与版本/安检
+- **跨助手通用清单**：[awesome-agent-skills](/project/awesome-agent-skills/)
 
 两者互补：ClawHub 管「上架与安装」，clawskills.sh 管「挑出来给你看」。
 

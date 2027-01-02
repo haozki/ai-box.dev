@@ -27,8 +27,8 @@ Cua 是 [trycua/cua](https://github.com/trycua/cua)（官网 cua.ai，约 22.7K 
 「让 Agent 操作图形界面」的基础设施对比：
 
 - **整台桌面**：Cua，覆盖原生应用与浏览器，后台不抢焦点
-- **只做浏览器**：[browser-use](/blog/browser-use/)、[obscura](/blog/obscura/)，聚焦网页场景
-- **手机设备**：[pinky](/blog/pinky/)，把真机接入 MCP 并带审批网关
+- **只做浏览器**：[browser-use](/project/browser-use/)、[obscura](/project/obscura/)，聚焦网页场景
+- **手机设备**：[pinky](/project/pinky/)，把真机接入 MCP 并带审批网关
 
 当任务要跨多个桌面应用而非只在网页里完成，Cua 的粒度更合适。
 

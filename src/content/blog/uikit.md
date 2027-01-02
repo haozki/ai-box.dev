@@ -27,9 +27,9 @@ UIkit 是 YOOtheme 开发的轻量、模块化前端框架（约 18.5K Star，MI
 通用前端框架对比：
 
 - **属性式、声明优先**：UIkit，写 HTML 即完成交互组件
-- **生态最大**：[Bootstrap](/blog/bootstrap/)，组件与资料覆盖面第一
-- **CSS 优先零构建**：[Yeti](/blog/yeti/)（Foundation 继任者），无 Sass/Node 依赖
-- **跨端 UI**：[Ionic Framework](/blog/ionic-framework/)，面向移动原生质感
+- **生态最大**：[Bootstrap](/project/bootstrap/)，组件与资料覆盖面第一
+- **CSS 优先零构建**：[Yeti](/project/yeti/)（Foundation 继任者），无 Sass/Node 依赖
+- **跨端 UI**：[Ionic Framework](/project/ionic-framework/)，面向移动原生质感
 
 想要「HTML 里写属性就能出交互」的框架，UIkit 的接口风格最统一。
 

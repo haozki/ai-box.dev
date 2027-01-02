@@ -28,13 +28,13 @@ Clash（原 [Dreamacro/clash](https://github.com/Dreamacro/clash)，GPL-3.0）�
 
 代理内核对比：
 
-- **Clash 配置生态（mihomo 内核）**：Clash / [clashmi](/blog/clashmi/)、[clashparty](/blog/clashparty/)，规则与策略组见长
-- **sing-box 内核**：[hiddify](/blog/hiddify/)，协议覆盖更广
-- **规则与转换配套**：[clash-rules](/blog/clash-rules/)、[subconverter](/blog/subconverter/)
+- **Clash 配置生态（mihomo 内核）**：Clash / [clashmi](/project/clashmi/)、[clashparty](/project/clashparty/)，规则与策略组见长
+- **sing-box 内核**：[hiddify](/project/hiddify/)，协议覆盖更广
+- **规则与转换配套**：[clash-rules](/project/clash-rules/)、[subconverter](/project/subconverter/)
 
 ### 各端客户端
 
-mihomo 内核之上有 Clash Verge Rev、[clashparty](/blog/clashparty/)、[clashmi](/blog/clashmi/)、FlClash 等图形客户端，以及移动端与路由器实现，通常已内置内核、安装即可使用。
+mihomo 内核之上有 Clash Verge Rev、[clashparty](/project/clashparty/)、[clashmi](/project/clashmi/)、FlClash 等图形客户端，以及移动端与路由器实现，通常已内置内核、安装即可使用。
 
 ## 快速上手
 
@@ -55,7 +55,7 @@ brew install mihomo
 ## 使用建议
 
 - **直接用内置 mihomo 的 GUI 客户端**：免去手写配置与命令行
-- **规则集远程引用**：配合 [clash-rules](/blog/clash-rules/) 或 [acl4ssr](/blog/acl4ssr/) 免维护域名清单
+- **规则集远程引用**：配合 [clash-rules](/project/clash-rules/) 或 [acl4ssr](/project/acl4ssr/) 免维护域名清单
 - **妥善保管 API 密钥**：WebUI 面板凭密钥接管内核，别暴露到公网
 
 ## 注意事项

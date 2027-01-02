@@ -27,8 +27,8 @@ Bolt.new 是 StackBlitz 推出的 AI 驱动全栈 Web 开发平台（官网 bolt
 AI 应用生成平台对比：
 
 - **Bolt.new**：浏览器内全栈环境，强调「能跑起来、能改、能部署」的完整开发闭环
-- **[v0.dev](/blog/v0-dev/)**：偏 UI 组件与前端界面生成，常配 Vercel 落地
-- **[Lovable](/blog/lovable/)**：同样主打全栈应用生成，产品化与引导体验更偏普通用户
+- **[v0.dev](/project/v0-dev/)**：偏 UI 组件与前端界面生成，常配 Vercel 落地
+- **[Lovable](/project/lovable/)**：同样主打全栈应用生成，产品化与引导体验更偏普通用户
 
 三者都是 prompt-to-app 赛道，Bolt 的差异化在于 WebContainers 带来的真实浏览器内 Node 环境与开发者向的可控性。
 

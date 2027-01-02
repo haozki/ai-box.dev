@@ -25,7 +25,7 @@ Reasonix 是 esengine 开源的终端编码 Agent（MIT，约 36K Star），围�
 
 ### 市场定位
 
-终端编码 Agent 里，[Claude Code](/blog/claude-code/)、[Codex](/blog/codex/)、[OpenCode](/blog/opencode/) 各有侧重，而 Reasonix 的差异点是「**面向 DeepSeek 前缀缓存的成本优化 + Go 单二进制零依赖分发**」：
+终端编码 Agent 里，[Claude Code](/project/claude-code/)、[Codex](/project/codex/)、[OpenCode](/project/opencode/) 各有侧重，而 Reasonix 的差异点是「**面向 DeepSeek 前缀缓存的成本优化 + Go 单二进制零依赖分发**」：
 
 - 缓存命中价差在终端底部实时呈现（工具调用数、会话时长、token 成本徽章）
 - 单文件分发、配置驱动，适合在意部署简洁与长挂机成本的开发者

@@ -27,8 +27,8 @@ Clash Mi 是 [KaringX/clashmi](https://github.com/KaringX/clashmi)（官网 clas
 mihomo 系客户端对比：
 
 - **Flutter 轻量跨端 + zashboard**：Clash Mi
-- **Electron + TUN 一键 + Sub-Store 集成**：[clashparty](/blog/clashparty/)
-- **sing-box 多协议内核**：[hiddify](/blog/hiddify/)
+- **Electron + TUN 一键 + Sub-Store 集成**：[clashparty](/project/clashparty/)
+- **sing-box 多协议内核**：[hiddify](/project/hiddify/)
 
 想要一个简洁、跨手机与桌面、不用折腾的 mihomo 客户端，Clash Mi 很合适。
 

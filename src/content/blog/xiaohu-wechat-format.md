@@ -27,7 +27,7 @@ Xiaohu WeChat Format 是 xiaohuailabs 开源的 Claude Code 公众号排版发�
 公众号技能里，本项专注「排版 + 发布」这一段：
 
 - **排版发布专精型**：Xiaohu WeChat Format，只把最后一段做到顺手
-- **全流程套件型**：[wewrite](/blog/wewrite/)、[wechat-article-skills](/blog/wechat-article-skills/)、[baoyu-skills](/blog/baoyu-skills/)，覆盖从选题写作到发布
+- **全流程套件型**：[wewrite](/project/wewrite/)、[wechat-article-skills](/project/wechat-article-skills/)、[baoyu-skills](/project/baoyu-skills/)，覆盖从选题写作到发布
 
 文章已在别处写好、只缺微信排版时，本项最轻；要从选题一起托管，再上全流程套件。
 
@@ -52,7 +52,7 @@ Agent 会转换 HTML、套用所选主题并调用发布能力送入草稿箱。
 
 - **先在画廊挑主题**：同一账号固定一两套主题，读者识别度更稳定
 - **检查图片与代码样式**：微信对部分 HTML/CSS 支持有限，转换后预览一遍
-- **配合写作与润色**：成文可先用 [humanizer-zh](/blog/humanizer-zh/) 去 AI 味，再排版
+- **配合写作与润色**：成文可先用 [humanizer-zh](/project/humanizer-zh/) 去 AI 味，再排版
 
 ## 注意事项
 

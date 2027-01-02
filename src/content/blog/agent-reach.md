@@ -27,8 +27,8 @@ Agent Reach 是 Panniantong 开源（MIT，约 87K Star）的 Agent 互联网能
 Agent 互联网能力方案对比：
 
 - **Agent Reach**：多平台读取渠道的选型、安装与路由层，零 API 费用
-- **[Firecrawl](/blog/firecrawl/)**：网页抓取与转 Markdown 的商业/开源服务，偏单一网页深度清洗
-- **[CLI-Anything](/blog/cli-anything/)**：把任意软件包装成 Agent CLI，对象是软件而非互联网渠道
+- **[Firecrawl](/project/firecrawl/)**：网页抓取与转 Markdown 的商业/开源服务，偏单一网页深度清洗
+- **[CLI-Anything](/project/cli-anything/)**：把任意软件包装成 Agent CLI，对象是软件而非互联网渠道
 
 要的是「让 Agent 读遍各大平台」，Agent Reach 的渠道广度与零成本很突出；与侧重网页结构化的 Firecrawl 互补。
 
@@ -67,7 +67,7 @@ agent-reach install
 
 ## 总结
 
-Agent Reach 用「选型 + 体检 + 路由」把给 Agent 接入互联网这件杂活标准化了，16 个平台零 API 费用的特性让它成为给编码/研究 Agent 补齐信息获取能力的实用基座。要更深的结构化网页抓取可再配 [Firecrawl](/blog/firecrawl/)；要驱动本地软件则看 [CLI-Anything](/blog/cli-anything/)。
+Agent Reach 用「选型 + 体检 + 路由」把给 Agent 接入互联网这件杂活标准化了，16 个平台零 API 费用的特性让它成为给编码/研究 Agent 补齐信息获取能力的实用基座。要更深的结构化网页抓取可再配 [Firecrawl](/project/firecrawl/)；要驱动本地软件则看 [CLI-Anything](/project/cli-anything/)。
 
 ---
 

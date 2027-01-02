@@ -27,9 +27,9 @@ oh-my-codex 是 Yeachan-Heo 开源的 OpenAI Codex CLI 编排与工作流增强�
 
 同作者的编排层按底层 Agent 分家：
 
-- [oh-my-claudecode](/blog/oh-my-claudecode/)：面向 Claude Code
-- **oh-my-codex**：面向 OpenAI [Codex](/blog/codex/)，强调按阶段团队流水线与 6 个 MCP 服务
-- [oh-my-pi](/blog/oh-my-pi/)：基于 Pi 的开箱即用工作台
+- [oh-my-claudecode](/project/oh-my-claudecode/)：面向 Claude Code
+- **oh-my-codex**：面向 OpenAI [Codex](/project/codex/)，强调按阶段团队流水线与 6 个 MCP 服务
+- [oh-my-pi](/project/oh-my-pi/)：基于 Pi 的开箱即用工作台
 
 三者都是「终端 Agent + 多智能体编排」思路。若你用 Codex 又想要角色分工与可观测能力，oh-my-codex 是对应选择。
 

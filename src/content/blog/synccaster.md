@@ -28,8 +28,8 @@ SyncCaster 是 RyanYipeng 开源的 Chrome 扩展（MIT 许可，约 508 Star，
 Markdown 文章同步扩展对比：
 
 - **采集 + 自写一体型**：SyncCaster，AST 规范化 + 内置编辑器 + 任务队列
-- **编辑器绑定型**：[COSE](/blog/cose/)，依赖 doocs/md
-- **平台覆盖广型**：[Wechatsync](/blog/wechatsync/)，29+ 平台并带 CLI/MCP
+- **编辑器绑定型**：[COSE](/project/cose/)，依赖 doocs/md
+- **平台覆盖广型**：[Wechatsync](/project/wechatsync/)，29+ 平台并带 CLI/MCP
 
 既要采集网页又要自己写、还看重公式图表与任务重试，SyncCaster 功能较完整；追求最多平台数或 CLI/MCP 接入，Wechatsync 更合适。
 

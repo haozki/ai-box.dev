@@ -27,7 +27,7 @@ Telegram（官网 telegram.org，由 Telegram FZ-LLC 运营）是云同步的即
 即时通讯平台对比：
 
 - **云同步 + 开源客户端 + 开放 Bot API**：Telegram
-- **网络分流工具**：[clash](/blog/clash/)、[hiddify](/blog/hiddify/)，常被配合用于访问各类境外服务
+- **网络分流工具**：[clash](/project/clash/)、[hiddify](/project/hiddify/)，常被配合用于访问各类境外服务
 - **Bot 接入平台**：库内 AstrBot、LangBot 等 Agent 项目以 Telegram 为接入渠道之一
 
 需注意：Telegram **客户端开源、服务端与网络为闭源自有**，与完全开源的自建 IM 不同。

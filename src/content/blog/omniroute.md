@@ -28,11 +28,11 @@ OmniRoute 是 diegosouzapw 开源（MIT，约 67.3K Star，官网 omniroute.onli
 本地模型网关对比：
 
 - **OmniRoute**：自托管重网关，Provider 目录 + 压缩管线 + 桌面端，功能最全
-- **[OpenRelay](/blog/openrelay/)**：聚合本机/IDE 免费额度，覆盖面广含 IDE 代理，更轻
-- **[magpie](/blog/magpie/)**：菜单栏统一管理多 Agent 模型与账号，轻量
-- **[LiteLLM](/blog/litellm/)**：Python 库 + 企业网关，偏工程集成与预算治理
+- **[OpenRelay](/project/openrelay/)**：聚合本机/IDE 免费额度，覆盖面广含 IDE 代理，更轻
+- **[magpie](/project/magpie/)**：菜单栏统一管理多 Agent 模型与账号，轻量
+- **[LiteLLM](/project/litellm/)**：Python 库 + 企业网关，偏工程集成与预算治理
 
-要压缩省 token 与超大 Provider 目录，OmniRoute 很突出；与 [Codex Router](/blog/codex-router/) 同属本地路由层但体量更重。
+要压缩省 token 与超大 Provider 目录，OmniRoute 很突出；与 [Codex Router](/project/codex-router/) 同属本地路由层但体量更重。
 
 ## 快速上手
 
@@ -61,7 +61,7 @@ omniroute
 
 ## 总结
 
-OmniRoute 把「多来源聚合 + 智能路由回退 + token 压缩」做成了一个自托管重网关，对想省成本、少维护 Key 又需要多端体验的编码 Agent 用户很有吸引力。使用时留意压缩对输出的影响与免费额度口径；更轻的菜单栏管理可看 [magpie](/blog/magpie/)，聚合 IDE 额度可看 [OpenRelay](/blog/openrelay/)。
+OmniRoute 把「多来源聚合 + 智能路由回退 + token 压缩」做成了一个自托管重网关，对想省成本、少维护 Key 又需要多端体验的编码 Agent 用户很有吸引力。使用时留意压缩对输出的影响与免费额度口径；更轻的菜单栏管理可看 [magpie](/project/magpie/)，聚合 IDE 额度可看 [OpenRelay](/project/openrelay/)。
 
 ---
 

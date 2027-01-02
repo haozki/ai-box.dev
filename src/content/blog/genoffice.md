@@ -27,9 +27,9 @@ GenOffice 是 Genspark 开源（Apache-2.0，约 7.3K Star，官网 genoffice.ai
 AI 办公工具对比：
 
 - **本地原生格式套件**：GenOffice，处理真实 Office 文件的高手
-- **单向命令行读写**：[OfficeCLI](/blog/officecli/)，面向 Agent 的纯 CLI 后端
-- **单文件 HTML 文档**：[Bento](/blog/bento/)，文档即 `.bento.html` 自带编辑器
-- **演示文稿生成**：[ppt-master](/blog/ppt-master/)、[presenton](/blog/presenton/)，从零生成 PPT
+- **单向命令行读写**：[OfficeCLI](/project/officecli/)，面向 Agent 的纯 CLI 后端
+- **单文件 HTML 文档**：[Bento](/project/bento/)，文档即 `.bento.html` 自带编辑器
+- **演示文稿生成**：[ppt-master](/project/ppt-master/)、[presenton](/project/presenton/)，从零生成 PPT
 
 需要「不破坏原文件格式地改 Office 文档」，GenOffice 的字节保留是同类里少见的卖点。
 

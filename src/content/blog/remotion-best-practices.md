@@ -27,8 +27,8 @@ Remotion Best Practices 是 Remotion 官方发布的技能集（仓库 `remotion
 创作类技能各管一段：
 
 - **代码化视频型**：Remotion Best Practices，面向用 React 程序化生成视频的开发者
-- **配图/信息图型**：[handraw-style](/blog/handraw-style/)、[screenshot-infographic-skill](/blog/screenshot-infographic-skill/)，产出静态图或教程图
-- **网页成品型**：[web-artifacts-builder](/blog/web-artifacts-builder/)，产出交互网页而非视频
+- **配图/信息图型**：[handraw-style](/project/handraw-style/)、[screenshot-infographic-skill](/project/screenshot-infographic-skill/)，产出静态图或教程图
+- **网页成品型**：[web-artifacts-builder](/project/web-artifacts-builder/)，产出交互网页而非视频
 
 要批量、可复现地用代码生成视频（如数据可视化短片、自动配图视频），Remotion + 本技能是对口方案。
 

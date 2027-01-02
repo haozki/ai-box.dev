@@ -29,7 +29,7 @@ jsPDF 是 Parallax 维护的浏览器端 PDF 生成库（约 31.3K Star，MIT，
 - **指令式绘制 PDF**：jsPDF，精确控制每个元素的位置
 - **打印方案**：window.print / CSS Paged Media，实现简单但样式控制弱
 - **截图方案**：html2canvas 转 PNG 再封 PDF，文字不可选中
-- **配合图表导出**：常与 [Chart.js](/blog/chartjs/) 一同用于报表导出
+- **配合图表导出**：常与 [Chart.js](/project/chartjs/) 一同用于报表导出
 
 需要精确排版、文件体积小、文字可复制的 PDF，jsPDF 是最直接的路线。
 

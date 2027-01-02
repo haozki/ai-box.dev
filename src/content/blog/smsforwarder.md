@@ -28,7 +28,7 @@ SmsForwarder 是 pppscn 开源（BSD-2-Clause，约 28.2K Star，Kotlin 编写�
 
 - **SmsForwarder**：Android 端规则转发 + 双向控制，通道最全、开源
 - **系统自带短信转发 / 第三方云同步**：能力单一或经云端中转
-- **[LocalSend](/blog/localsend/)**：同属设备间打通，但对象是局域网文件而非通知
+- **[LocalSend](/project/localsend/)**：同属设备间打通，但对象是局域网文件而非通知
 
 想把手机的验证码、告警、通知接进自己的自动化工作流，SmsForwarder 是开源阵营里很全的选择；跨设备传文件则可配 LocalSend。
 

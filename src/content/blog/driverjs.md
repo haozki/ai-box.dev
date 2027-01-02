@@ -28,7 +28,7 @@ driver.js 是 nilbuild 维护的轻量页面引导库（约 26.9K Star，MIT，�
 
 - **轻量零依赖**：driver.js，最适合体积敏感的项目
 - **功能更重的导览套件**：Intro.js 等，功能相近但体积更大
-- **全屏叙事引导**：[fullPage.js](/blog/fullpagejs/)，把整页切成屏幕切换，非元素高亮路线
+- **全屏叙事引导**：[fullPage.js](/project/fullpagejs/)，把整页切成屏幕切换，非元素高亮路线
 - **自研遮罩**：手写 overlay + tooltip，灵活但维护成本高
 
 要一个「够用、够小、够好改」的引导库，driver.js 几乎是默认答案。

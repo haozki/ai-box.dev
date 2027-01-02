@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Stable Diffusion Online：免安装、免显卡的在线 SDXL 生图网站 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格与列表呈现形式 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var v = localStorage.getItem('aibox-view');
+        document.documentElement.setAttribute('data-view', v === 'list' ? 'list' : 'grid');
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.BbhNFLr2.css">
+<link rel="stylesheet" href="/_astro/index.B0c0Dr7d.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/explore/" class="nav-link">发现</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索项目" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"},{"id":"paper","name":"纸墨","label":"Paper","swatch":"linear-gradient(135deg, #faf7f2 0%, #d6cbb8 45%, #c2410c 100%)"},{"id":"ember","name":"暖阳","label":"Ember","swatch":"linear-gradient(135deg, #fff7ed 0%, #fb923c 55%, #0f766e 100%)"},{"id":"midnight","name":"暗夜","label":"Midnight","swatch":"linear-gradient(135deg, #0b1120 0%, #312e81 55%, #22d3ee 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-hg2exm2n> <div class="container" data-astro-cid-hg2exm2n> <article class="article" data-pagefind-body data-astro-cid-hg2exm2n> <header class="article-header" data-astro-cid-hg2exm2n> <img class="article-icon" src="/icons/stablediffusionweb.png" alt="Stable Diffusion Online 图标" width="56" height="56" data-astro-cid-hg2exm2n> <div class="article-meta" data-astro-cid-hg2exm2n> <time datetime="2027-01-01T14:02:03.000Z" data-astro-cid-hg2exm2n> 2027年1月1日 </time> <span class="article-author" data-astro-cid-hg2exm2n>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-hg2exm2n>Stable Diffusion Online：免安装、免显卡的在线 SDXL 生图网站</h1> <div class="article-tags" data-astro-cid-hg2exm2n> <span class="tag" data-astro-cid-hg2exm2n>图像生成</span><span class="tag" data-astro-cid-hg2exm2n>在线工具</span><span class="tag" data-astro-cid-hg2exm2n>Stable-Diffusion</span><span class="tag" data-astro-cid-hg2exm2n>商业工具</span> </div> </header> <div class="article-content" data-astro-cid-hg2exm2n> <p>不是每个人都愿意为 AI 绘画配一块显卡、装一整套 Python 环境。Stable Diffusion Online 把 SDXL 推理搬到了服务端：打开网页、输入提示词、点 Draw，几秒钟就能拿到一组图，还支持图生图、文生视频和百万级提示词检索，适合「偶尔用、马上要」的轻量场景。</p>
+<h2 id="什么是-stable-diffusion-online">什么是 Stable Diffusion Online？</h2>
+<p>Stable Diffusion Online 是免安装的网页版 Stable Diffusion 图像生成器（stablediffusionweb.com，闭源商业工具，独立运营），底层使用 Stable Diffusion XL 模型。用户在浏览器输入提示词即可出图，支持上传参考图做图生图、切换模型与风格预设，并提供文生视频入口；站点还内置百万级提示词库（Prompt Database）供检索复用，官方称不收集提示词与生成图像。它面向不想配置显卡与本地环境的创作者。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>免安装、免显卡</strong>：推理全在服务端 GPU，浏览器打开即用</li>
+<li><strong>三入口一体</strong>：文生图、图生图、文生视频在同一页面切换</li>
+<li><strong>百万级提示词库</strong>：可直接检索并套用他人提示词，省去从零琢磨</li>
+<li><strong>隐私取向</strong>：官方称不收集提示词与生成图像</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>SD 使用方式对比：</p>
+<ul>
+<li><strong>托管在线、零配置</strong>：Stable Diffusion Online，最省事的浏览器出图</li>
+<li><strong>中文模型社区 + 在线训练 LoRA</strong>：<a href="/project/liblibai/">LiblibAI</a>，模型与工作流更丰富</li>
+<li><strong>本地表单式前端</strong>：<a href="/project/stable-diffusion-webui/">Stable Diffusion WebUI</a>，完全自控、可装 LoRA</li>
+<li><strong>本地节点式前端</strong>：<a href="/project/comfyui/">ComfyUI</a>，复杂可复现流水线</li>
+</ul>
+<p>只想快速出几张图、不想折腾环境，这类在线服务最合适；要深度定制模型与工作流则回到本地方案。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="在线生成">在线生成</h3>
+<ol>
+<li>打开 stablediffusionweb.com，在文本框输入提示词（上限 500 字符）</li>
+<li>选择模型、风格与画面比例，点击 Draw</li>
+<li>数秒内获得一组图像，可直接下载，或上传参考图继续做图生图迭代</li>
+</ol>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>用 Prompt Database 起步</strong>：先搜相似场景的现成提示词，再按需要微调，比凭空写更稳</li>
+<li><strong>图生图控制风格一致性</strong>：先出一张满意的底图，再上传做局部变体</li>
+<li><strong>留意提示词长度上限</strong>：500 字符内把主体、风格、光线写清即可</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>闭源商业工具，无开源仓库；<strong>非 Stability AI 官方产品或关联服务</strong></li>
+<li>站名相近的 <code>stable-diffusion-web.com</code>（带连字符）是另一站点，注意区分</li>
+<li>与 <a href="/project/stable-diffusion/">Stable Diffusion</a>、<a href="/project/stable-diffusion-webui/">Stable Diffusion WebUI</a> 的区别是「托管在线」与「本地运行」</li>
+<li>依赖服务端算力，高峰期速度、免费额度与排队情况以站点实时策略为准</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Stable Diffusion Online 把 SDXL 出图压缩成「打开网页、填一句话」，免配置、带提示词库，是本地方案之外最省心的轻量入口。适合快速验证想法或偶尔出图，需要精细控制时再转向 <a href="/project/comfyui/">ComfyUI</a>。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-hg2exm2n> <nav class="back-link" data-astro-cid-hg2exm2n> <a href="/explore/" class="btn btn-secondary" data-astro-cid-hg2exm2n> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-hg2exm2n> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-hg2exm2n></path> </svg>
+返回发现
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/explore/">全部项目</a> </div> </div> </footer> <script type="module">const s=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),i=document.getElementById("search-panel");let l=!1,c=!1;function u(){const e=i?.querySelector(".pagefind-ui__search-input");e&&setTimeout(()=>e.focus(),0)}async function o(){if(!(l||c||!i)){c=!0;try{await Promise.all([new Promise((t,a)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>t(),n.onerror=()=>a(new Error("css")),document.head.appendChild(n)}),new Promise((t,a)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>t(),n.onerror=()=>a(new Error("js")),document.body.appendChild(n)})]);const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索项目…",search:"搜索",zero_results:"未找到「[QUERY]」相关项目",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0,s?.classList.contains("open")&&u()}catch{i.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{c=!1}}}function d(e){!s||!r||!i||(s.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),i.hidden=!e,e&&(o(),u()))}if(s&&r&&i){r.addEventListener("click",t=>{t.stopPropagation(),d(!s.classList.contains("open"))}),document.addEventListener("click",t=>{s.classList.contains("open")&&!s.contains(t.target)&&d(!1)}),document.addEventListener("keydown",t=>{t.key==="Escape"&&s.classList.contains("open")&&d(!1)}),r.addEventListener("pointerenter",()=>void o(),{once:!0}),r.addEventListener("focusin",()=>void o(),{once:!0});const e=()=>{const t=window.requestIdleCallback;typeof t=="function"?t(()=>void o(),{timeout:2500}):setTimeout(()=>void o(),1500)};document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}</script> </body> </html> 

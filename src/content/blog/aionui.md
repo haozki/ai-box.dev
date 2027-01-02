@@ -29,7 +29,7 @@ AionUi 是 iOfficeAI 开源的本地优先 AI 协作工作台（Apache-2.0，约
 多 Agent 工作台近一年大量涌现，大致可分两类：
 
 - **本地调度壳类**：如 AionUi，侧重把本机已装的 CLI 收进统一界面，强调本地优先与远程/定时控制
-- **云端并行编排类**：如 [Orca](/blog/orca/)、[Paseo](/blog/paseo/)，侧重多 worktree 并行与跨端同步
+- **云端并行编排类**：如 [Orca](/project/orca/)、[Paseo](/project/paseo/)，侧重多 worktree 并行与跨端同步
 
 AionUi 的差异点在「本地数据 + 国内 IM 渠道（微信/钉钉/飞书）+ 办公文档生成」，对习惯在国内 IM 里指挥 Agent、又在意数据不出本机的用户更贴合。与 OpenClaw、Hermes Agent 等 CLI 生态兼容。
 

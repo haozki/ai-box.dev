@@ -24,7 +24,7 @@ Claude-to-IM Skill 是 op7418（郭浩）开源的技能（约 2.7K Star，skill
 
 ### 市场定位
 
-「远程指挥 Agent」还有更重的桌面方案，例如 [AionUi](/blog/aionui/) 把 20+ Agent CLI 收进统一工作台并支持微信/钉钉/飞书与定时调度。二者取向不同：
+「远程指挥 Agent」还有更重的桌面方案，例如 [AionUi](/project/aionui/) 把 20+ Agent CLI 收进统一工作台并支持微信/钉钉/飞书与定时调度。二者取向不同：
 
 - **Claude-to-IM**：轻量桥接，聚焦把已有 Claude Code / Codex 接到 IM
 - **AionUi 等工作台**：多 Agent 统一管理 + 远程 + cron 自动化的一体化壳

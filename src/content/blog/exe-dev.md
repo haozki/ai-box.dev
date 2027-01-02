@@ -27,7 +27,7 @@ exe.dev 是前 Tailscale 团队（CEO David Crawshaw 曾任 Tailscale 联合创�
 云端开发环境对比：
 
 - **exe.dev**：可 SSH 的完整持久 Linux 机器，面向「给人和 Agent 一台开发/部署机」
-- **[E2B](/blog/e2b/)**：SDK 驱动的一次性隔离 microVM，面向「Agent 跑代码」的执行沙箱
+- **[E2B](/project/e2b/)**：SDK 驱动的一次性隔离 microVM，面向「Agent 跑代码」的执行沙箱
 - **传统云主机（EC2 / VPS）**：自由度最高，但域名、证书、反代、鉴权都要自己搭
 
 两者定位相近而路径不同：E2B 是 SDK 沙箱，exe.dev 直接给一台能 SSH 的真实机器；exe.dev 不基于 AWS 等公有云，而是租用裸金属自建并自研全局负载均衡与 DNS。
@@ -62,7 +62,7 @@ ssh exe.dev
 
 ## 总结
 
-exe.dev 把「开一台带公网 HTTPS、能跑 Docker、能交给 Agent 自主操作的持久 Linux 机器」压缩成一条 `ssh` 命令，特别适合快速原型、演示部署与 Agent 自主开发。它与偏执行沙箱的 [E2B](/blog/e2b/) 形成互补，代表了「开发环境即服务」的一种新形态。
+exe.dev 把「开一台带公网 HTTPS、能跑 Docker、能交给 Agent 自主操作的持久 Linux 机器」压缩成一条 `ssh` 命令，特别适合快速原型、演示部署与 Agent 自主开发。它与偏执行沙箱的 [E2B](/project/e2b/) 形成互补，代表了「开发环境即服务」的一种新形态。
 
 ---
 

@@ -28,10 +28,10 @@ Cindy 是 makecindy 开源的 AI Agent 客户端（Apache-2.0，约 11.9K Star�
 
 多端 Agent 控制台是近期热点，可横向参照：
 
-- **并行 worktree 型**：如 [Orca](/blog/orca/)、[Paseo](/blog/paseo/)，强调一条提示扇出多个 Agent 对比
+- **并行 worktree 型**：如 [Orca](/project/orca/)、[Paseo](/project/paseo/)，强调一条提示扇出多个 Agent 对比
 - **多端同会话 + 换引擎型**：如 Cindy，强调手机与电脑接力、中途切换 harness 且保留上下文
 
-同层的还有 [T3 Code](/blog/t3-code/)。Cindy 的差异点是「换引擎不丢上下文 + computer use 操作桌面 + 自带远程桌面」，更像一个随身的全能 Agent 遥控器。
+同层的还有 [T3 Code](/project/t3-code/)。Cindy 的差异点是「换引擎不丢上下文 + computer use 操作桌面 + 自带远程桌面」，更像一个随身的全能 Agent 遥控器。
 
 ## 快速上手
 

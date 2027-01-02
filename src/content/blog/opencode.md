@@ -25,12 +25,12 @@ OpenCode 是 Anomaly（anomalyco）开源的 AI 编码智能体（MIT，约 206.
 
 ### 市场定位
 
-开源终端编码 Agent 里，[Claude Code](/blog/claude-code/) 绑定 Anthropic、[Codex](/blog/codex/) 偏 OpenAI 生态，而 OpenCode 主打「模型中立」：
+开源终端编码 Agent 里，[Claude Code](/project/claude-code/) 绑定 Anthropic、[Codex](/project/codex/) 偏 OpenAI 生态，而 OpenCode 主打「模型中立」：
 
 - **厂商绑定型**：Claude Code / Codex，深度优化自家模型
-- **模型中立型**：OpenCode、[Pi](/blog/pi/)、[oh-my-pi](/blog/oh-my-pi/)，任意模型自由切换
+- **模型中立型**：OpenCode、[Pi](/project/pi/)、[oh-my-pi](/project/oh-my-pi/)，任意模型自由切换
 
-若你已有 Copilot 或 ChatGPT 订阅、又想换开源终端壳来用，OpenCode 能直接复用现有账号；想极致精简自己拼装可看 [Pi](/blog/pi/)。
+若你已有 Copilot 或 ChatGPT 订阅、又想换开源终端壳来用，OpenCode 能直接复用现有账号；想极致精简自己拼装可看 [Pi](/project/pi/)。
 
 ## 快速上手
 

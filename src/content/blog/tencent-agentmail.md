@@ -27,8 +27,8 @@ icon: "/icons/tencent-agentmail.png"
 Agent 邮箱对比：
 
 - **腾讯 AgentMail**：开源 CLI + 托管后端，深绑微信生态，主打物理隔离与安全确认
-- **[AgentMail](/blog/agentmail/)**：创业团队，开源 SDK 更全、API 优先
-- **[ClawEmail](/blog/clawemail/)**：网易 @claw.163.com，邮件即指令触发任务
+- **[AgentMail](/project/agentmail/)**：创业团队，开源 SDK 更全、API 优先
+- **[ClawEmail](/project/clawemail/)**：网易 @claw.163.com，邮件即指令触发任务
 
 三者都是「给 Agent 用的邮箱」，腾讯版的安全设计（两阶段确认 + 注入防护）与微信接入是明显特色。
 
@@ -55,11 +55,11 @@ npx skills add Tencent/AgentlyMail -g
 
 - **命名不统一**：官网与品牌为「AgentMail」，仓库 `Tencent/AgentlyMail` 与 CLI 包 `@tencent-qqmail/agently-cli` 内部写作「Agently」，以官网品牌为准
 - 底层为腾讯托管邮件服务，需微信授权与联网
-- 与创业版 [AgentMail](/blog/agentmail/) 形态相近但归属与安全机制不同，注意区分
+- 与创业版 [AgentMail](/project/agentmail/) 形态相近但归属与安全机制不同，注意区分
 
 ## 总结
 
-腾讯 AgentMail 把「Agent 自主收发邮件」的安全与门槛问题一并处理了：独立 @agent.qq.com 收件箱、两阶段确认、Prompt 注入防护，再加微信扫码的零门槛接入。对在国内微信生态里使用 WorkBuddy、Claude Code 等 Agent 的用户，它是很稳妥的邮箱方案；与 [AgentMail](/blog/agentmail/)、[ClawEmail](/blog/clawemail/) 可按生态与安全需求取舍。
+腾讯 AgentMail 把「Agent 自主收发邮件」的安全与门槛问题一并处理了：独立 @agent.qq.com 收件箱、两阶段确认、Prompt 注入防护，再加微信扫码的零门槛接入。对在国内微信生态里使用 WorkBuddy、Claude Code 等 Agent 的用户，它是很稳妥的邮箱方案；与 [AgentMail](/project/agentmail/)、[ClawEmail](/project/clawemail/) 可按生态与安全需求取舍。
 
 ---
 

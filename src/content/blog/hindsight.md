@@ -27,7 +27,7 @@ Hindsight 是 vectorize-io 开源（MIT，约 48.2K Star，官网 hindsight.vect
 Agent 记忆方案对比：
 
 - **Hindsight**：独立记忆服务 + 多语言 SDK，强调「持续学习」与自托管
-- **[Memmy](/blog/memmy/)**：同属 Agent 记忆/上下文类工具，形态更轻
+- **[Memmy](/project/memmy/)**：同属 Agent 记忆/上下文类工具，形态更轻
 - **向量数据库自建**：灵活但要自己设计记忆抽取、更新与召回策略
 
 想给 Agent 加一套开箱即用、可自托管的长期记忆，Hindsight 的工程完整度较高。
@@ -63,7 +63,7 @@ npm install @vectorize-io/hindsight-client
 
 ## 总结
 
-Hindsight 把「Agent 长期记忆」做成了独立服务加多语言 SDK 的基础设施，跨会话沉淀与主动召回让 Agent 真正具备持续学习能力，部署形态也照顾到本地试用与生产自托管。它与 [Memmy](/blog/memmy/) 可按规模与集成方式取舍；要让 Agent 记住用户与经验，这是值得评估的一层。
+Hindsight 把「Agent 长期记忆」做成了独立服务加多语言 SDK 的基础设施，跨会话沉淀与主动召回让 Agent 真正具备持续学习能力，部署形态也照顾到本地试用与生产自托管。它与 [Memmy](/project/memmy/) 可按规模与集成方式取舍；要让 Agent 记住用户与经验，这是值得评估的一层。
 
 ---
 

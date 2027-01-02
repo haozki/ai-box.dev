@@ -26,9 +26,9 @@ BrowserOS 是 [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS
 
 AI 浏览器对比：
 
-- **开源本地优先**：BrowserOS、[ego-lite](/blog/ego-lite/)，可接自有模型、登录态真实可用
-- **闭源商业**：[Atlas](/blog/atlas/)、[tabbit](/blog/tabbit/)，开箱即用但绑定厂商服务
-- **桥接现有浏览器**：[browserskill](/blog/browserskill/)、[kimi-webbridge](/blog/kimi-webbridge/)，不换浏览器本体
+- **开源本地优先**：BrowserOS、[ego-lite](/project/ego-lite/)，可接自有模型、登录态真实可用
+- **闭源商业**：[Atlas](/project/atlas/)、[tabbit](/project/tabbit/)，开箱即用但绑定厂商服务
+- **桥接现有浏览器**：[browserskill](/project/browserskill/)、[kimi-webbridge](/project/kimi-webbridge/)，不换浏览器本体
 
 既要 AI 能力又要数据留在本地，BrowserOS 是开源阵营里完成度较高的一款。
 

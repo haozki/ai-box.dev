@@ -27,8 +27,8 @@ freellmapi 是 [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freel
 免费 LLM 资源的不同形态：
 
 - **本地聚合网关**：freellmapi，运行时自动路由切换
-- **清单 + 配置片段**：[awesome-freellm-apis](/blog/awesome-freellm-apis/)、[awesome-free-llm-apis](/blog/awesome-free-llm-apis/)
-- **在线可筛选目录**：[free-model-com](/blog/free-model-com/)
+- **清单 + 配置片段**：[awesome-freellm-apis](/project/awesome-freellm-apis/)、[awesome-free-llm-apis](/project/awesome-free-llm-apis/)
+- **在线可筛选目录**：[free-model-com](/project/free-model-com/)
 
 常配合清单先选供应商、再用本网关聚合，是个人低成本调用模型的一套组合拳。
 

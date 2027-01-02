@@ -25,12 +25,12 @@ MonkeyCode 是长亭科技（Chaitin Tech）开源的企业级 AI 开发平台�
 
 ### 市场定位
 
-相较 [Cursor](/blog/cursor/)、[Claude Code](/blog/claude-code/)、[Codex](/blog/codex/) 这类个人工具，MonkeyCode 的差异点是：
+相较 [Cursor](/project/cursor/)、[Claude Code](/project/claude-code/)、[Codex](/project/codex/) 这类个人工具，MonkeyCode 的差异点是：
 
 - **在线 + 云端开发环境 + 需求/SPEC 管理 + 团队协作 + 国产模型支持 + 私有化部署 + 开源**
 - 代价是**没有本地 IDE / CLI，也没有代码补全**
 
-与 [OpenHands](/blog/openhands/)、[Paperclip](/blog/paperclip/) 同属面向团队的平台层，但 MonkeyCode 更强调「中文需求管理 + 国内私有化 + 国产模型」。
+与 [OpenHands](/project/openhands/)、[Paperclip](/project/paperclip/) 同属面向团队的平台层，但 MonkeyCode 更强调「中文需求管理 + 国内私有化 + 国产模型」。
 
 ## 快速上手
 

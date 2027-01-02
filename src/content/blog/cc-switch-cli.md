@@ -13,7 +13,7 @@ icon: "/icons/cc-switch-cli.png"
 
 ## 什么是 cc-switch-cli？
 
-cc-switch-cli 是 SaladDay 开源（MIT，约 5.3K Star，2025-11 建仓）的命令行 AI 编程工具配置管理器，是 `farion1231/cc-switch`（见 [cc-switch](/blog/cc-switch/)）的 CLI 衍生版，二者 WebDAV 同步兼容。它用交互式 TUI 或可脚本化 CLI 统一管理 Claude Code、Codex、Gemini、OpenCode、Hermes、OpenClaw、Pi 等工具的供应商配置，一键切换 API 与 MCP，跨平台（Windows / macOS / Linux），Rust 编写。
+cc-switch-cli 是 SaladDay 开源（MIT，约 5.3K Star，2025-11 建仓）的命令行 AI 编程工具配置管理器，是 `farion1231/cc-switch`（见 [cc-switch](/project/cc-switch/)）的 CLI 衍生版，二者 WebDAV 同步兼容。它用交互式 TUI 或可脚本化 CLI 统一管理 Claude Code、Codex、Gemini、OpenCode、Hermes、OpenClaw、Pi 等工具的供应商配置，一键切换 API 与 MCP，跨平台（Windows / macOS / Linux），Rust 编写。
 
 ### 核心优势
 
@@ -27,8 +27,8 @@ cc-switch-cli 是 SaladDay 开源（MIT，约 5.3K Star，2025-11 建仓）的�
 AI 编程工具配置切换对比：
 
 - **cc-switch-cli**：终端 TUI + 脚本，适合命令行重度用户与自动化
-- **[cc-switch](/blog/cc-switch/)**：桌面 GUI + 系统托盘，适合喜欢图形界面的用户
-- **[AI Toolbox](/blog/ai-toolbox/)**：覆盖更多助手并内置代理网关，功能更综合但更重
+- **[cc-switch](/project/cc-switch/)**：桌面 GUI + 系统托盘，适合喜欢图形界面的用户
+- **[AI Toolbox](/project/ai-toolbox/)**：覆盖更多助手并内置代理网关，功能更综合但更重
 
 只管配置切换，CLI 党选 cc-switch-cli、GUI 党选 cc-switch；要代理网关与用量统计再看 AI Toolbox。
 
@@ -56,13 +56,13 @@ curl -fsSL https://github.com/SaladDay/cc-switch-cli/releases/latest/download/in
 
 ## 注意事项
 
-- 与桌面版 [cc-switch](/blog/cc-switch/) 是**不同仓库**（CLI 衍生版），靠 WebDAV 配置格式兼容而非共用代码
+- 与桌面版 [cc-switch](/project/cc-switch/) 是**不同仓库**（CLI 衍生版），靠 WebDAV 配置格式兼容而非共用代码
 - 切换会改写目标工具配置文件，重要配置先备份
 - 支持平台广，但各工具配置路径随其版本可能变化，遇到异常看项目说明
 
 ## 总结
 
-cc-switch-cli 把「多 AI 编程工具供应商切换」搬进了终端，TUI 顺手、子命令可自动化，还能与桌面版 cc-switch 通过 WebDAV 互通。对不离开命令行的开发者，它比图形界面更高效；需要内置代理网关则可评估 [AI Toolbox](/blog/ai-toolbox/)。
+cc-switch-cli 把「多 AI 编程工具供应商切换」搬进了终端，TUI 顺手、子命令可自动化，还能与桌面版 cc-switch 通过 WebDAV 互通。对不离开命令行的开发者，它比图形界面更高效；需要内置代理网关则可评估 [AI Toolbox](/project/ai-toolbox/)。
 
 ---
 

@@ -25,7 +25,7 @@ OpenHarness 是 HKUDS（香港大学数据科学研究院）开源的 Agent 框�
 
 ### 市场定位
 
-终端 Agent 里，[Pi](/blog/pi/) 强调极简可扩展、[oh-my-pi](/blog/oh-my-pi/) 强调开箱即用，而 OpenHarness 的独特点是「**教学/研究导向的可读内核**」：
+终端 Agent 里，[Pi](/project/pi/) 强调极简可扩展、[oh-my-pi](/project/oh-my-pi/) 强调开箱即用，而 OpenHarness 的独特点是「**教学/研究导向的可读内核**」：
 
 - **产品型 Agent**：Claude Code、Codex、OpenCode，追求开箱体验与性能
 - **可读底座型**：OpenHarness，追求「看得懂、改得动」，适合学习实现原理或二次开发

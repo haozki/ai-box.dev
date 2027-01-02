@@ -26,7 +26,7 @@ Cherry Studio 是 CherryHQ 开源的全能 AI 桌面工作台（AGPL-3.0，约 5
 
 ### 市场定位
 
-多模型 AI 桌面客户端里，[Chatbox](/blog/chatbox/)、[ChatHub](/blog/chathub/) 偏轻量对话，而 Cherry Studio 走的是「一体化工作台」路线：
+多模型 AI 桌面客户端里，[Chatbox](/project/chatbox/)、[ChatHub](/project/chathub/) 偏轻量对话，而 Cherry Studio 走的是「一体化工作台」路线：
 
 - **轻量对话类**：如 Chatbox、ChatHub，重装部署与多模型问答，功能聚焦
 - **一体化工作台类**：如 Cherry Studio，把知识库、智能体派驻、MCP、绘画、备份全打包进来
@@ -56,7 +56,7 @@ Cherry Studio 是 CherryHQ 开源的全能 AI 桌面工作台（AGPL-3.0，约 5
 
 - 官网域名已变更：`cherry-ai.com` 会 302 跳转至 `www.cherryai.com.cn`，文档站为 `docs.cherryai.com.cn`；`cherrystudio.ai` 是待售域名，**非官方**，注意辨别
 - 采用 AGPL-3.0 许可，二次分发或对外提供网络服务需履行 AGPL 开源义务
-- 与 [Chatbox](/blog/chatbox/)、[ChatHub](/blog/chathub/) 同属多模型客户端，但定位更重、功能更全
+- 与 [Chatbox](/project/chatbox/)、[ChatHub](/project/chathub/) 同属多模型客户端，但定位更重、功能更全
 
 ## 总结
 

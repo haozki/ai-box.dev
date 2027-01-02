@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Agent Reach：给 AI Agent 补上互联网读取与搜索的能力层 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格与列表呈现形式 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var v = localStorage.getItem('aibox-view');
+        document.documentElement.setAttribute('data-view', v === 'list' ? 'list' : 'grid');
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.BbhNFLr2.css">
+<link rel="stylesheet" href="/_astro/index.B0c0Dr7d.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/explore/" class="nav-link">发现</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索项目" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"},{"id":"paper","name":"纸墨","label":"Paper","swatch":"linear-gradient(135deg, #faf7f2 0%, #d6cbb8 45%, #c2410c 100%)"},{"id":"ember","name":"暖阳","label":"Ember","swatch":"linear-gradient(135deg, #fff7ed 0%, #fb923c 55%, #0f766e 100%)"},{"id":"midnight","name":"暗夜","label":"Midnight","swatch":"linear-gradient(135deg, #0b1120 0%, #312e81 55%, #22d3ee 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-hg2exm2n> <div class="container" data-astro-cid-hg2exm2n> <article class="article" data-pagefind-body data-astro-cid-hg2exm2n> <header class="article-header" data-astro-cid-hg2exm2n> <img class="article-icon" src="/icons/agent-reach.png" alt="Agent Reach 图标" width="56" height="56" data-astro-cid-hg2exm2n> <div class="article-meta" data-astro-cid-hg2exm2n> <time datetime="2027-01-01T17:09:00.000Z" data-astro-cid-hg2exm2n> 2027年1月2日 </time> <span class="article-author" data-astro-cid-hg2exm2n>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-hg2exm2n>Agent Reach：给 AI Agent 补上互联网读取与搜索的能力层</h1> <div class="article-tags" data-astro-cid-hg2exm2n> <span class="tag" data-astro-cid-hg2exm2n>AI</span><span class="tag" data-astro-cid-hg2exm2n>Agent</span><span class="tag" data-astro-cid-hg2exm2n>CLI</span><span class="tag" data-astro-cid-hg2exm2n>爬虫</span> </div> </header> <div class="article-content" data-astro-cid-hg2exm2n> <p>AI Agent 再聪明，读不到实时网页、搜不了 B 站和 Reddit，能力就少了一大半。Agent Reach 不自己重写爬虫，而是给 Agent 做「互联网能力选型与路由」：为 16 个平台挑好零费用的上游工具，装好、体检、失效自动切换，再用一份 SKILL.md 教 Agent 怎么用。</p>
+<h2 id="什么是-agent-reach">什么是 Agent Reach？</h2>
+<p>Agent Reach 是 Panniantong 开源（MIT，约 87K Star）的 Agent 互联网能力接入层（capability layer）。它负责为网页、YouTube、RSS、GitHub、Twitter/X、B站、Reddit、小红书、V2EX、雪球、小宇宙播客等 16 个平台选型、安装、体检与路由；实际读取由 Agent 直接调用上游工具完成，不做二次包装，全程零 API 费用，并向 Claude Code、OpenClaw、Cursor、Windsurf 等可执行 shell 的 Agent 注册 <code>SKILL.md</code>。需要登录态的平台（Twitter/X、Reddit、小红书等）由用户点名后再配置，Cookie 仅存本地。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>「首选 + 备选」有序后端</strong>：某条路径失效自动切到下一个，<code>agent-reach doctor</code> 逐渠道体检并显示当前后端</li>
+<li><strong>零费用开箱即用</strong>：网页走 Jina Reader、YouTube 走 yt-dlp、GitHub 走 gh CLI、RSS 走 feedparser</li>
+<li><strong>隐私与安装克制</strong>：Cookie 只存本地、不代登录、不读浏览器会话；不加 <code>--system</code> 只做检查不写系统配置</li>
+<li><strong>脚手架而非框架</strong>：不重写上游能力，只负责接入方式的选型与维护，轻量且跟得上上游更新</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>Agent 互联网能力方案对比：</p>
+<ul>
+<li><strong>Agent Reach</strong>：多平台读取渠道的选型、安装与路由层，零 API 费用</li>
+<li><strong><a href="/project/firecrawl/">Firecrawl</a></strong>：网页抓取与转 Markdown 的商业/开源服务，偏单一网页深度清洗</li>
+<li><strong><a href="/project/cli-anything/">CLI-Anything</a></strong>：把任意软件包装成 Agent CLI，对象是软件而非互联网渠道</li>
+</ul>
+<p>要的是「让 Agent 读遍各大平台」，Agent Reach 的渠道广度与零成本很突出；与侧重网页结构化的 Firecrawl 互补。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="交给-agent-安装">交给 Agent 安装</h3>
+<p>把安装说明链接交给 Agent 即可让它自行完成：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md</span></span></code></pre>
+<p>也可手动：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> https://github.com/Panniantong/agent-reach/archive/main.zip</span></span>
+<span class="line"><span style="color:#B392F0">agent-reach</span><span style="color:#9ECBFF"> install</span></span></code></pre>
+<h3 id="体检与自然语言使用">体检与自然语言使用</h3>
+<p>运行 <code>agent-reach doctor</code> 查看每个平台状态与当前接入方式；装好后无需记命令，直接用自然语言向 Agent 提需求，如「B站搜一下 AI 教程」「这个 YouTube 视频讲了什么」。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>先跑 <code>doctor</code> 摸清可用渠道</strong>：确认哪些平台零配置可用，哪些需登录态</li>
+<li><strong>登录态平台按需开启</strong>：确需 Twitter/X、小红书等再单独配置，别一上来全开</li>
+<li><strong>失效时看后端切换</strong>：某渠道报错先跑 <code>doctor</code>，多半是首选后端挂了已自动切备选</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>无独立官网，网上流传的 <code>agentreach.cfd</code> 等落地页为第三方，非官方</li>
+<li>需要登录态的平台涉及账号 Cookie，仅存本地，注意设备与账号安全</li>
+<li>各上游工具的可用性受平台反爬政策影响，可能随外部变化波动</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>Agent Reach 用「选型 + 体检 + 路由」把给 Agent 接入互联网这件杂活标准化了，16 个平台零 API 费用的特性让它成为给编码/研究 Agent 补齐信息获取能力的实用基座。要更深的结构化网页抓取可再配 <a href="/project/firecrawl/">Firecrawl</a>；要驱动本地软件则看 <a href="/project/cli-anything/">CLI-Anything</a>。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 2 日</em></p> </div> <footer class="article-footer" data-astro-cid-hg2exm2n> <nav class="back-link" data-astro-cid-hg2exm2n> <a href="/explore/" class="btn btn-secondary" data-astro-cid-hg2exm2n> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-hg2exm2n> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-hg2exm2n></path> </svg>
+返回发现
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/explore/">全部项目</a> </div> </div> </footer> <script type="module">const s=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),i=document.getElementById("search-panel");let l=!1,c=!1;function u(){const e=i?.querySelector(".pagefind-ui__search-input");e&&setTimeout(()=>e.focus(),0)}async function o(){if(!(l||c||!i)){c=!0;try{await Promise.all([new Promise((t,a)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>t(),n.onerror=()=>a(new Error("css")),document.head.appendChild(n)}),new Promise((t,a)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>t(),n.onerror=()=>a(new Error("js")),document.body.appendChild(n)})]);const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索项目…",search:"搜索",zero_results:"未找到「[QUERY]」相关项目",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0,s?.classList.contains("open")&&u()}catch{i.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{c=!1}}}function d(e){!s||!r||!i||(s.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),i.hidden=!e,e&&(o(),u()))}if(s&&r&&i){r.addEventListener("click",t=>{t.stopPropagation(),d(!s.classList.contains("open"))}),document.addEventListener("click",t=>{s.classList.contains("open")&&!s.contains(t.target)&&d(!1)}),document.addEventListener("keydown",t=>{t.key==="Escape"&&s.classList.contains("open")&&d(!1)}),r.addEventListener("pointerenter",()=>void o(),{once:!0}),r.addEventListener("focusin",()=>void o(),{once:!0});const e=()=>{const t=window.requestIdleCallback;typeof t=="function"?t(()=>void o(),{timeout:2500}):setTimeout(()=>void o(),1500)};document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}</script> </body> </html> 

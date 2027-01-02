@@ -27,8 +27,8 @@ AgentMail 是 agentmail-to 团队开源的「开源 SDK + 商业后端」邮件�
 Agent 邮箱服务对比：
 
 - **AgentMail**：创业团队，开源 SDK + 商业后端，API 优先、多语言生态全
-- **[ClawEmail](/blog/clawemail/)**：网易 163 出品，@claw.163.com 独立邮箱，邮件即指令触发任务
-- **[Tencent AgentMail](/blog/tencent-agentmail/)**：腾讯版 Agent 邮箱，同为开源 SDK + 商业后端
+- **[ClawEmail](/project/clawemail/)**：网易 163 出品，@claw.163.com 独立邮箱，邮件即指令触发任务
+- **[Tencent AgentMail](/project/tencent-agentmail/)**：腾讯版 Agent 邮箱，同为开源 SDK + 商业后端
 
 三者都做「给 Agent 用的邮箱」，AgentMail 胜在 API 与 SDK 形态的完整与开放。
 
@@ -58,7 +58,7 @@ npm install agentmail     # 或 pip install agentmail
 
 ## 总结
 
-AgentMail 把「邮箱」这一人类身份基础设施改造成了 Agent 可编程的能力，让自主注册、验证、客服初筛、收据解析等场景不再卡在邮件中转上。它与网易 [ClawEmail](/blog/clawemail/)、[Tencent AgentMail](/blog/tencent-agentmail/) 代表了 Agent 邮箱这一新兴方向的三种实现；要开放 API 与多语言 SDK 可选它。
+AgentMail 把「邮箱」这一人类身份基础设施改造成了 Agent 可编程的能力，让自主注册、验证、客服初筛、收据解析等场景不再卡在邮件中转上。它与网易 [ClawEmail](/project/clawemail/)、[Tencent AgentMail](/project/tencent-agentmail/) 代表了 Agent 邮箱这一新兴方向的三种实现；要开放 API 与多语言 SDK 可选它。
 
 ---
 

@@ -25,12 +25,12 @@ Octop 是腾讯云开源的自托管 AI 助手平台（MIT，约 8.6K Star，Pyt
 
 ### 市场定位
 
-自托管 Agent 平台里，[Paperclip](/blog/paperclip/) 偏「目标与预算看板」，[CowAgent](/blog/cowagent/) 偏「多 IM 渠道私人助理」，而 Octop 的特点是：
+自托管 Agent 平台里，[Paperclip](/project/paperclip/) 偏「目标与预算看板」，[CowAgent](/project/cowagent/) 偏「多 IM 渠道私人助理」，而 Octop 的特点是：
 
 - **多用户隔离 + 工作区后端解耦**：把「谁在用」和「文件放哪、怎么隔离」当作两个独立维度来设计
 - **云厂商背景**：腾讯云开源，对 COS/S3 对象存储与 Docker 沙箱的支持较顺手
 
-与 [Paperclip](/blog/paperclip/) 同属「管理/编排 Agent 的平台」层；运行时沙箱隔离可另看相关项目。
+与 [Paperclip](/project/paperclip/) 同属「管理/编排 Agent 的平台」层；运行时沙箱隔离可另看相关项目。
 
 ## 快速上手
 

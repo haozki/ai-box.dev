@@ -27,8 +27,8 @@ free-model.com 是商业平台（无公开仓库）的免费 LLM API 在线目�
 免费模型目录对比：
 
 - **在线可筛选 + 活体验证 + 绑卡标注**：free-model.com
-- **GitHub 清单 + 工具配置片段**：[awesome-freellm-apis](/blog/awesome-freellm-apis/)、[awesome-free-llm-apis](/blog/awesome-free-llm-apis/)
-- **本地网关聚合免费额度**：[freellmapi](/blog/freellmapi/)
+- **GitHub 清单 + 工具配置片段**：[awesome-freellm-apis](/project/awesome-freellm-apis/)、[awesome-free-llm-apis](/project/awesome-free-llm-apis/)
+- **本地网关聚合免费额度**：[freellmapi](/project/freellmapi/)
 
 想要「看得见筛选、验得明真假」的网页端体验，free-model.com 最直观。
 

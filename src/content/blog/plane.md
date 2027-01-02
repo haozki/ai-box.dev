@@ -30,7 +30,7 @@ Plane 是 makeplane 开源（AGPL-3.0，约 60.7K Star，官网 plane.so，TypeS
 - **Jira / Linear / ClickUp**：成熟商业 SaaS，生态與协作体验更完善，但数据与费用受平台约束
 - **轻量看板（Trello 等）**：上手快，但复杂迭代与文档能力较弱
 
-对数据主权有要求、或希望控制长期成本的技术团队，Plane 是当下最值得评估的开源选项；与 [Dify](/blog/dify/)、[n8n](/blog/n8n/) 同属「可自托管平台」一类。
+对数据主权有要求、或希望控制长期成本的技术团队，Plane 是当下最值得评估的开源选项；与 [Dify](/project/dify/)、[n8n](/project/n8n/) 同属「可自托管平台」一类。
 
 ## 快速上手
 

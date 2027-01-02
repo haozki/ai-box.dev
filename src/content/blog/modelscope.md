@@ -28,10 +28,10 @@ ModelScope（魔搭，官网 modelscope.cn，开源库 `modelscope/modelscope` �
 模型社区对比：
 
 - **ModelScope**：中国本土主力、中文友好、国内访问快、MCP 与创空间生态活跃
-- **[Hugging Face](/blog/hugging-face/)**：全球最大、国际模型与论文生态最全
-- **[Models.dev](/blog/models-dev/)**：只收规格与定价元数据，不托管权重
+- **[Hugging Face](/project/hugging-face/)**：全球最大、国际模型与论文生态最全
+- **[Models.dev](/project/models-dev/)**：只收规格与定价元数据，不托管权重
 
-国内网络环境、中文资料或国产模型优先选魔搭；追国际最新模型可配合 Hugging Face；[Claw-Eval](/blog/claw-eval/) 的评测数据集也发布于魔搭。
+国内网络环境、中文资料或国产模型优先选魔搭；追国际最新模型可配合 Hugging Face；[Claw-Eval](/project/claw-eval/) 的评测数据集也发布于魔搭。
 
 ## 快速上手
 
@@ -68,7 +68,7 @@ print(seg('今天天气不错，适合出去游玩'))
 
 ## 总结
 
-ModelScope 以「模型即服务」把模型、数据集、创空间、MCP 与免费推理整合为国内最完整的 AI 开源生态，中文体验与下载速度优势明显。做国产模型或在国内网络环境开发，它是当之无愧的首选；与 [Hugging Face](/blog/hugging-face/) 互补使用，可覆盖国内外两条模型主线。
+ModelScope 以「模型即服务」把模型、数据集、创空间、MCP 与免费推理整合为国内最完整的 AI 开源生态，中文体验与下载速度优势明显。做国产模型或在国内网络环境开发，它是当之无愧的首选；与 [Hugging Face](/project/hugging-face/) 互补使用，可覆盖国内外两条模型主线。
 
 ---
 

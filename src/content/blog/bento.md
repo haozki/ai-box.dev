@@ -27,9 +27,9 @@ Bento 是 nyblnet 开源的「单文件办公套件」（约 5.1K Star，MIT，�
 办公文档方案对比：
 
 - **单文件 HTML、可再编辑**：Bento，文档自带编辑器与协作层
-- **本地原生 Office 格式**：[GenOffice](/blog/genoffice/)，读写真实 `.pptx`/`.docx` 文件
-- **命令行面向 Agent 读写**：[OfficeCLI](/blog/officecli/)，结构化 JSON 操作既有 Office 文件
-- **一次性成品页面**：[HTML Anything](/blog/html-anything/)，生成发布用页面而非可编辑文档
+- **本地原生 Office 格式**：[GenOffice](/project/genoffice/)，读写真实 `.pptx`/`.docx` 文件
+- **命令行面向 Agent 读写**：[OfficeCLI](/project/officecli/)，结构化 JSON 操作既有 Office 文件
+- **一次性成品页面**：[HTML Anything](/project/html-anything/)，生成发布用页面而非可编辑文档
 
 想把演示文稿做成「发出去就能改」的自包含文件，Bento 的单文件路线独树一帜。
 

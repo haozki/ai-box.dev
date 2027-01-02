@@ -27,9 +27,9 @@ Univer 是 dream-num（势象科技）开源（Apache-2.0 OSS 部分，约 22.5K
 办公文档技术方案对比：
 
 - **开发者内嵌 SDK**：Univer，在自有产品里造表格/文档编辑器
-- **成品命令行后端**：[OfficeCLI](/blog/officecli/)，给 Agent 读写 office 文件
-- **桌面办公套件**：[GenOffice](/blog/genoffice/)，终端用户直接用的应用
-- **AI 生成演示文稿**：[presenton](/blog/presenton/)、[ppt-master](/blog/ppt-master/)，内容生成而非编辑内核
+- **成品命令行后端**：[OfficeCLI](/project/officecli/)，给 Agent 读写 office 文件
+- **桌面办公套件**：[GenOffice](/project/genoffice/)，终端用户直接用的应用
+- **AI 生成演示文稿**：[presenton](/project/presenton/)、[ppt-master](/project/ppt-master/)，内容生成而非编辑内核
 
 需要「自己产品的表格编辑能力」，Univer 是开源圈少有的完整选项。
 

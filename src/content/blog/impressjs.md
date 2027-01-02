@@ -27,9 +27,9 @@ impress.js 是 impress 组织维护的网页 3D 演示框架（约 38.2K Star，
 网页演示方案对比：
 
 - **3D 空间穿梭**：impress.js，视觉冲击最强的浏览器演示
-- **整屏叙事滚动**：[fullPage.js](/blog/fullpagejs/)，一屏一节的线性节奏
+- **整屏叙事滚动**：[fullPage.js](/project/fullpagejs/)，一屏一节的线性节奏
 - **代码生成幻灯片**：Reveal.js、Slidev，偏传统平面翻页
-- **视频化演示**：[Remotion](/blog/remotion/)，输出视频文件而非网页
+- **视频化演示**：[Remotion](/project/remotion/)，输出视频文件而非网页
 
 想做出「记得住」的现场演示效果，impress.js 的空间感是平面幻灯片给不了的。
 

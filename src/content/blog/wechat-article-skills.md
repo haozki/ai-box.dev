@@ -26,8 +26,8 @@ WeChat Article Skills 是 aiworkskills 开源的全流程技能套件（约 252 
 
 公众号类技能套件有几个代表：
 
-- **全流程套件型**：WeChat Article Skills、[wewrite](/blog/wewrite/)、[baoyu-skills](/blog/baoyu-skills/)
-- **单点排版发布型**：[xiaohu-wechat-format](/blog/xiaohu-wechat-format/)，专注 Markdown 转微信 HTML 与推送
+- **全流程套件型**：WeChat Article Skills、[wewrite](/project/wewrite/)、[baoyu-skills](/project/baoyu-skills/)
+- **单点排版发布型**：[xiaohu-wechat-format](/project/xiaohu-wechat-format/)，专注 Markdown 转微信 HTML 与推送
 
 WeChat Article Skills 的特点是「环节拆得细、带审稿与选题」，适合想让 AI 深度参与运营流程的团队；只要排版发布，xiaohu-wechat-format 更轻。
 

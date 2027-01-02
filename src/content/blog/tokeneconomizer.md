@@ -27,8 +27,8 @@ TokenEconomizer 是 Microsoft Research（与 UC Berkeley、Microsoft Security �
 Agent 降本方案对比：
 
 - **TokenEconomizer**：黑盒上下文/工具优化，不改模型，适合长期反复用少数仓库
-- **[OmniRoute](/blog/omniroute/)**、**[magpie](/blog/magpie/)**：靠换模型/渠道或压缩管线降本
-- **[Hindsight](/blog/hindsight/)**、**[Memmy](/blog/memmy/)**：长期记忆层，目标偏「记住」而非「省 token」
+- **[OmniRoute](/project/omniroute/)**、**[magpie](/project/magpie/)**：靠换模型/渠道或压缩管线降本
+- **[Hindsight](/project/hindsight/)**、**[Memmy](/project/memmy/)**：长期记忆层，目标偏「记住」而非「省 token」
 
 想在不动模型的前提下省重复开销，TokenEconomizer 的切入点很独特。
 
@@ -62,7 +62,7 @@ Codex / Copilot CLI 把中间两行换成对应 `plugin` 命令；Pi 用 `pi ins
 
 ## 总结
 
-TokenEconomizer 用「从历史会话学仓库事实 + 剪闲置工具 + 轻量防卡住」实现了不换模型的黑盒降本，论文数据扎实且机制可逆。它最适合长期在少数仓库反复用 Claude Code / Codex 的团队；偶尔换项目或交互式探索的场景收益有限。要按渠道/压缩降本可看 [OmniRoute](/blog/omniroute/)。
+TokenEconomizer 用「从历史会话学仓库事实 + 剪闲置工具 + 轻量防卡住」实现了不换模型的黑盒降本，论文数据扎实且机制可逆。它最适合长期在少数仓库反复用 Claude Code / Codex 的团队；偶尔换项目或交互式探索的场景收益有限。要按渠道/压缩降本可看 [OmniRoute](/project/omniroute/)。
 
 ---
 

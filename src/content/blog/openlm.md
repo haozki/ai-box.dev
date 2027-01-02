@@ -28,10 +28,10 @@ OpenLM（Open Language Model，官网 openlm.ai）是闭源商业平台（freemi
 开源模型服务对比：
 
 - **OpenLM.ai**：偏「自有/开源模型的训练 + 多云推理托管基础设施」，强调归属与控制
-- **[OpenRouter](/blog/openrouter/)**：统一多模型 API 网关，按 token 转发各供应商模型
-- **[New API](/blog/new-api/)**：开源自托管网关，密钥与数据全在自己手里
+- **[OpenRouter](/project/openrouter/)**：统一多模型 API 网关，按 token 转发各供应商模型
+- **[New API](/project/new-api/)**：开源自托管网关，密钥与数据全在自己手里
 
-注意区分：`openlm.com` 是做软件许可证管理的 OpenLM Ltd.，业务完全不同；另有同名停更 Python 库 `openlm`。也别把它的 Chatbot Arena+ 与 [Arena](/blog/arena/)（LMSYS 的 Chatbot Arena）混为一谈——同名但非同源。
+注意区分：`openlm.com` 是做软件许可证管理的 OpenLM Ltd.，业务完全不同；另有同名停更 Python 库 `openlm`。也别把它的 Chatbot Arena+ 与 [Arena](/project/arena/)（LMSYS 的 Chatbot Arena）混为一谈——同名但非同源。
 
 ## 快速上手
 
@@ -51,7 +51,7 @@ OpenLM（Open Language Model，官网 openlm.ai）是闭源商业平台（freemi
 
 ## 总结
 
-OpenLM 为「想用开源模型、又要性能/成本优化与完全归属」的团队提供了多云托管方案，填补了「自己运维 GPU 集群」和「直接用闭源 API」之间的空白。它与偏 API 转发的 [OpenRouter](/blog/openrouter/)、偏自托管网关的 [New API](/blog/new-api/) 定位不同；选型时认准 openlm.ai，别与同名许可证工具混淆。
+OpenLM 为「想用开源模型、又要性能/成本优化与完全归属」的团队提供了多云托管方案，填补了「自己运维 GPU 集群」和「直接用闭源 API」之间的空白。它与偏 API 转发的 [OpenRouter](/project/openrouter/)、偏自托管网关的 [New API](/project/new-api/) 定位不同；选型时认准 openlm.ai，别与同名许可证工具混淆。
 
 ---
 

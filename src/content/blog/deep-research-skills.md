@@ -27,8 +27,8 @@ Deep Research Skills 是 Weizhena 开源的结构化研究技能集（约 1.2K S
 研究与检索类技能侧重不同：
 
 - **结构化深研型**：Deep Research Skills，主打两阶段大纲 + 逐节调查
-- **多源舆情型**：[last30days](/blog/last30days/)，横跨 Reddit/X/YouTube 等 20+ 来源按互动量合成近 30 天简报
-- **搜索 API 型**：[tavily-ai-skills](/blog/tavily-ai-skills/)，提供网页搜索、提取与爬取的底层能力
+- **多源舆情型**：[last30days](/project/last30days/)，横跨 Reddit/X/YouTube 等 20+ 来源按互动量合成近 30 天简报
+- **搜索 API 型**：[tavily-ai-skills](/project/tavily-ai-skills/)，提供网页搜索、提取与爬取的底层能力
 
 要写一份结构完整的主题研究报告用 Deep Research Skills；追最新社媒讨论用 last30days；需要可靠搜索接口则可接入 tavily。
 

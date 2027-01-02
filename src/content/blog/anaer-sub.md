@@ -26,8 +26,8 @@ anaer/Sub 是 [anaer/Sub](https://github.com/anaer/Sub)（约 3.7K Star）的个
 网络分流生态资源对比：
 
 - **节点订阅集合**：anaer/Sub
-- **分流规则集**：[acl4ssr](/blog/acl4ssr/)、[clash-rules](/blog/clash-rules/)
-- **订阅聚合与管理**：[sub-store](/blog/sub-store/)
+- **分流规则集**：[acl4ssr](/project/acl4ssr/)、[clash-rules](/project/clash-rules/)
+- **订阅聚合与管理**：[sub-store](/project/sub-store/)
 
 本项提供的是「节点与基础配置」，规则细化可再配合前面的规则集项目。
 

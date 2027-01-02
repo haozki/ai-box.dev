@@ -27,9 +27,9 @@ browser-harness 是 [browser-use/browser-harness](https://github.com/browser-use
 同组织与同类工具对比：
 
 - **薄执行层**：browser-harness，直连 CDP、Agent 自补 helper
-- **完整自动化框架**：[browser-use](/blog/browser-use/)，同组织出品，面向自主多步网页任务
-- **桥接已登录浏览器**：[browserskill](/blog/browserskill/)、[kimi-webbridge](/blog/kimi-webbridge/)，强调隔离窗口与人工审批
-- **底层引擎**：[playwright](/blog/playwright/)，确定性测试底座
+- **完整自动化框架**：[browser-use](/project/browser-use/)，同组织出品，面向自主多步网页任务
+- **桥接已登录浏览器**：[browserskill](/project/browserskill/)、[kimi-webbridge](/project/kimi-webbridge/)，强调隔离窗口与人工审批
+- **底层引擎**：[playwright](/project/playwright/)，确定性测试底座
 
 想要「模型直接掌控浏览器、还能自己扩展能力」，browser-harness 的薄层设计最灵活。
 

@@ -19,7 +19,7 @@ AiToEarn 是 yikart 开源的 AI 内容营销与多平台分发平台（MIT 许�
 
 1. **一键分发 14 平台**：国内外主流图文与视频平台全覆盖，省去逐平台手动发布
 2. **日历排期**：像排日程一样统一规划各平台发布时间
-3. **Agent 与 MCP 接入**：支持 MCP 协议，可在 Claude、Cursor 等 Agent 内直接调用，也可接入 [OpenClaw](/blog/openclaw/)
+3. **Agent 与 MCP 接入**：支持 MCP 协议，可在 Claude、Cursor 等 Agent 内直接调用，也可接入 [OpenClaw](/project/openclaw/)
 4. **部署形态灵活**：Docker 一键自托管 + Electron 桌面端 + 开放平台 API
 5. **内容变现**：官网首屏提供付费推广任务广场，把流量与变现一并纳入
 
@@ -28,9 +28,9 @@ AiToEarn 是 yikart 开源的 AI 内容营销与多平台分发平台（MIT 许�
 多平台分发工具大致分两类：
 
 - **全链路营销智能体型**：AiToEarn，从 AI 创作到分发、排期、变现一体
-- **浏览器同步/排期型**：如 [Wechatsync](/blog/wechatsync/)、[COSE](/blog/cose/) 专注文章同步，[Postiz](/blog/postiz/) 专注社媒排期
+- **浏览器同步/排期型**：如 [Wechatsync](/project/wechatsync/)、[COSE](/project/cose/) 专注文章同步，[Postiz](/project/postiz/) 专注社媒排期
 
-如果需要「AI 生成 + 一键铺 14 个平台 + 排期」，AiToEarn 覆盖面与自动化程度更高；若已有成稿只想同步到少数平台，浏览器扩展更轻。专注国内视频矩阵可看 [MatrixMedia](/blog/matrixmedia/)。
+如果需要「AI 生成 + 一键铺 14 个平台 + 排期」，AiToEarn 覆盖面与自动化程度更高；若已有成稿只想同步到少数平台，浏览器扩展更轻。专注国内视频矩阵可看 [MatrixMedia](/project/matrixmedia/)。
 
 ## 快速上手
 

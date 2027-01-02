@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AstrBot：一站式 LLM 聊天机器人平台，把大模型接入你的 IM - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格与列表呈现形式 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var v = localStorage.getItem('aibox-view');
+        document.documentElement.setAttribute('data-view', v === 'list' ? 'list' : 'grid');
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.BbhNFLr2.css">
+<link rel="stylesheet" href="/_astro/index.B0c0Dr7d.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/explore/" class="nav-link">发现</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索项目" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"},{"id":"paper","name":"纸墨","label":"Paper","swatch":"linear-gradient(135deg, #faf7f2 0%, #d6cbb8 45%, #c2410c 100%)"},{"id":"ember","name":"暖阳","label":"Ember","swatch":"linear-gradient(135deg, #fff7ed 0%, #fb923c 55%, #0f766e 100%)"},{"id":"midnight","name":"暗夜","label":"Midnight","swatch":"linear-gradient(135deg, #0b1120 0%, #312e81 55%, #22d3ee 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-hg2exm2n> <div class="container" data-astro-cid-hg2exm2n> <article class="article" data-pagefind-body data-astro-cid-hg2exm2n> <header class="article-header" data-astro-cid-hg2exm2n> <img class="article-icon" src="/icons/astrbot.png" alt="AstrBot 图标" width="56" height="56" data-astro-cid-hg2exm2n> <div class="article-meta" data-astro-cid-hg2exm2n> <time datetime="2027-01-01T09:25:32.000Z" data-astro-cid-hg2exm2n> 2027年1月1日 </time> <span class="article-author" data-astro-cid-hg2exm2n>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-hg2exm2n>AstrBot：一站式 LLM 聊天机器人平台，把大模型接入你的 IM</h1> <div class="article-tags" data-astro-cid-hg2exm2n> <span class="tag" data-astro-cid-hg2exm2n>AI</span><span class="tag" data-astro-cid-hg2exm2n>聊天机器人</span><span class="tag" data-astro-cid-hg2exm2n>Agent</span><span class="tag" data-astro-cid-hg2exm2n>框架</span> </div> </header> <div class="article-content" data-astro-cid-hg2exm2n> <p>想让 AI 助手出现在你每天用的聊天软件里，而不是又开一个网页？AstrBot 就是这一类需求里社区最活跃的开源选项之一：一套框架，接上主流大模型和 IM 平台，就能跑起一个能聊天、能查知识、能调工具的机器人。</p>
+<h2 id="什么是-astrbot">什么是 AstrBot？</h2>
+<p>AstrBot 是一个开源的「一站式 Agentic 聊天机器人平台及开发框架」。它把 OpenAI、DeepSeek、Gemini、Claude、Ollama 等大模型，接入 QQ、企业微信、飞书、钉钉、微信公众号、Telegram、Discord 等 IM 平台，内置知识库、MCP 服务器、工具调用、多模态能力与 WebUI 管理面板，并拥有近 800 个社区插件。对个人玩家来说，它也是 OpenClaw 的一个常见替代方案。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>多平台适配器齐全</strong>：QQ（OneBot/官方）、微信、企微、飞书、钉钉、Telegram、Discord、KOOK 等主流 IM 基本覆盖</li>
+<li><strong>插件生态庞大</strong>：近 800 个社区插件 + 原生 MCP 服务器，可扩展工具、知识库与 Agent 能力</li>
+<li><strong>安装门槛低</strong>：内置 WebUI 管理面板，支持 Docker、宝塔、1Panel、雨云等一键部署</li>
+<li><strong>功能不只是聊天</strong>：知识库、工具调用、多模态、多轮对话开箱可用</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>开源的聊天机器人框架里，比较常被放在一起的是 AstrBot 和 LangBot：</p>
+<ul>
+<li><strong>AstrBot</strong>：插件生态更大、社区更活跃，适合想快速玩起来、扩展玩法多的用户</li>
+<li><strong>LangBot</strong>：更强调生产级运维、多租户与知识库编排</li>
+</ul>
+<p>AstrBot 的优势在于：上手快、插件多、部署方式灵活，个人与小团队都能低成本跑起来。</p>
+<h2 id="快速上手">快速上手</h2>
+<p>最简单的启动方式是用 uv：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">uvx</span><span style="color:#9ECBFF"> astrbot</span><span style="color:#9ECBFF"> init</span></span>
+<span class="line"><span style="color:#B392F0">uvx</span><span style="color:#9ECBFF"> astrbot</span><span style="color:#9ECBFF"> run</span></span></code></pre>
+<p>首次运行 <code>init</code> 初始化配置目录，<code>run</code> 启动服务后，浏览器打开 <code>http://localhost:6185</code> 进入 WebUI，在里面配置大模型提供商与 IM 平台适配器即可。生产环境推荐用 Docker 或宝塔、1Panel 一键部署。</p>
+<p><strong>配置完成后</strong>：在 WebUI 里添加模型 API Key、选择要接入的平台并扫码/填凭据，机器人就会在该 IM 平台自动响应用户消息；需要更多能力时，在插件市场或 WebUI 中安装插件。</p>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>模型先用便宜的</strong>：日常问答用 DeepSeek 等性价比模型，复杂任务再切 Claude/GPT</li>
+<li><strong>善用插件与 MCP</strong>：知识库、联网搜索、绘图、群管理都可以靠插件或 MCP 服务器补足</li>
+<li><strong>不要直接把公网端口裸奔</strong>：WebUI 通过反向代理并加上鉴权</li>
+<li><strong>注意平台规则</strong>：QQ、微信等平台对自动化机器人有风控，使用第三方协议适配器时自行评估</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>许可为 <strong>AGPL-3.0</strong>：自部署个人使用无限制；若修改后对外提供服务，需按协议开源</li>
+<li>插件质量参差不齐，安装第三方插件前留意作者与权限</li>
+<li>与 LangBot 同类，选型时可按「插件生态 vs 生产级治理」取舍</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>AstrBot 把「大模型 + IM」的组合做成了低门槛的开源方案：一条命令启动、一个 WebUI 配置、一个插件市场扩展。想让 AI 助手住进 QQ、微信或飞书的聊天窗口，它是目前值得优先尝试的框架。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-hg2exm2n> <nav class="back-link" data-astro-cid-hg2exm2n> <a href="/explore/" class="btn btn-secondary" data-astro-cid-hg2exm2n> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-hg2exm2n> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-hg2exm2n></path> </svg>
+返回发现
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/explore/">全部项目</a> </div> </div> </footer> <script type="module">const s=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),i=document.getElementById("search-panel");let l=!1,c=!1;function u(){const e=i?.querySelector(".pagefind-ui__search-input");e&&setTimeout(()=>e.focus(),0)}async function o(){if(!(l||c||!i)){c=!0;try{await Promise.all([new Promise((t,a)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>t(),n.onerror=()=>a(new Error("css")),document.head.appendChild(n)}),new Promise((t,a)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>t(),n.onerror=()=>a(new Error("js")),document.body.appendChild(n)})]);const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索项目…",search:"搜索",zero_results:"未找到「[QUERY]」相关项目",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0,s?.classList.contains("open")&&u()}catch{i.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{c=!1}}}function d(e){!s||!r||!i||(s.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),i.hidden=!e,e&&(o(),u()))}if(s&&r&&i){r.addEventListener("click",t=>{t.stopPropagation(),d(!s.classList.contains("open"))}),document.addEventListener("click",t=>{s.classList.contains("open")&&!s.contains(t.target)&&d(!1)}),document.addEventListener("keydown",t=>{t.key==="Escape"&&s.classList.contains("open")&&d(!1)}),r.addEventListener("pointerenter",()=>void o(),{once:!0}),r.addEventListener("focusin",()=>void o(),{once:!0});const e=()=>{const t=window.requestIdleCallback;typeof t=="function"?t(()=>void o(),{timeout:2500}):setTimeout(()=>void o(),1500)};document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}</script> </body> </html> 

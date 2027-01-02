@@ -26,8 +26,8 @@ Baoyu Skills 是 JimLiu（宝玉）开源的技能合集（约 21.9K Star），�
 
 面向公众号的 AI 技能近两年涌现了不少，可大致区分：
 
-- **全流程套件类**：如 Baoyu Skills、[wechat-article-skills](/blog/wechat-article-skills/)、[wewrite](/blog/wewrite/)，覆盖选题到发布多个环节
-- **单点排版类**：如 [xiaohu-wechat-format](/blog/xiaohu-wechat-format/)，专注 Markdown 转微信 HTML 与推送草稿箱
+- **全流程套件类**：如 Baoyu Skills、[wechat-article-skills](/project/wechat-article-skills/)、[wewrite](/project/wewrite/)，覆盖选题到发布多个环节
+- **单点排版类**：如 [xiaohu-wechat-format](/project/xiaohu-wechat-format/)，专注 Markdown 转微信 HTML 与推送草稿箱
 
 Baoyu Skills 的特点是「技能粒度细 + 通用创作能力（配图、信息图、转换）与公众号场景兼顾」，不只服务公众号，做图文、做封面也能用上其中单个技能。
 

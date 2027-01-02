@@ -26,7 +26,7 @@ EchoBird 是 edison7009 开源的多 LLM 客户端与 AI 智能体管理桌面�
 
 桌面模型/Agent 管理工具里：
 
-- **统一工作台型**：如 [Cherry Studio](/blog/cherry-studio/)，侧重对话、知识库与智能体派驻
+- **统一工作台型**：如 [Cherry Studio](/project/cherry-studio/)，侧重对话、知识库与智能体派驻
 - **部署与运行时管理型**：如 EchoBird，侧重「把各种 CLI  Agent 和本地模型装好、配好、一键启动」
 
 EchoBird 更像是 AI 工具的「控制面板 + 安装管家」，适合本机同时装了好几套编码 CLI 和本地模型、需要集中配置与排障的用户。

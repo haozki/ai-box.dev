@@ -28,8 +28,8 @@ Ionic Framework 是 ionic-team 开源的跨平台 UI 工具包（约 52.7K Star�
 
 - **Web 技术跨端 UI**：Ionic，已有 Web 团队与代码时的最优路径
 - **渲染性能优先**：Flutter、React Native，自绘引擎性能上限更高
-- **纯 Web 移动端 UI**：[UIkit](/blog/uikit/)、Vant 等，不主打原生质感
-- **图标配套**：Ionic 自带 [Ionicons](/blog/ionicons/) 图标集
+- **纯 Web 移动端 UI**：[UIkit](/project/uikit/)、Vant 等，不主打原生质感
+- **图标配套**：Ionic 自带 [Ionicons](/project/ionicons/) 图标集
 
 如果核心资产是 Web 代码、上架 App Store 是加分项而非刚需，Ionic 的性价比最高。
 

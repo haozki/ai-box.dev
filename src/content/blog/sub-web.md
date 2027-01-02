@@ -13,7 +13,7 @@ icon: "/icons/sub-web.png"
 
 ## 什么是 sub-web？
 
-sub-web 是 [CareyWang/sub-web](https://github.com/CareyWang/sub-web)（约 6.5K Star，MIT）基于 Vue 2.7 与 Vite 构建的订阅转换 Web 前端。它本身不做转换，而是把原始订阅链接提交给 [subconverter](/blog/subconverter/) 后端，再按目标客户端取回可直接导入的配置；支持下拉选择远程规则与配置模板（内置 [ACL4SSR](/blog/acl4ssr/) 等常用规则）、转换结果缓存与短链分享、一键导入 Clash，Docker 单条命令即可部署。
+sub-web 是 [CareyWang/sub-web](https://github.com/CareyWang/sub-web)（约 6.5K Star，MIT）基于 Vue 2.7 与 Vite 构建的订阅转换 Web 前端。它本身不做转换，而是把原始订阅链接提交给 [subconverter](/project/subconverter/) 后端，再按目标客户端取回可直接导入的配置；支持下拉选择远程规则与配置模板（内置 [ACL4SSR](/project/acl4ssr/) 等常用规则）、转换结果缓存与短链分享、一键导入 Clash，Docker 单条命令即可部署。
 
 ### 核心优势
 
@@ -27,8 +27,8 @@ sub-web 是 [CareyWang/sub-web](https://github.com/CareyWang/sub-web)（约 6.5K
 订阅处理链路分工：
 
 - **转换前端**：sub-web
-- **转换后端引擎**：[subconverter](/blog/subconverter/)，必须与前端配对
-- **订阅聚合与管理**：[sub-store](/blog/sub-store/)，偏长期管理而非一次性转换
+- **转换后端引擎**：[subconverter](/project/subconverter/)，必须与前端配对
+- **订阅聚合与管理**：[sub-store](/project/sub-store/)，偏长期管理而非一次性转换
 
 二者常配套自托管，订阅内容不经过第三方公共服务。
 

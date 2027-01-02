@@ -28,8 +28,8 @@ Kiro Account Manager 是 hj01857655 开源（CC BY-NC-SA 4.0，禁止商业使�
 多账号/配置切换工具对比：
 
 - **Kiro Account Manager**：面向 Kiro IDE 的账号、配额与机器码管理，带兼容网关
-- **[cc-switch](/blog/cc-switch/)**：面向 Claude Code、Codex 等 CLI 的 API 与 MCP 配置切换
-- **[AI Toolbox](/blog/ai-toolbox/)**：多助手配置统管与代理网关
+- **[cc-switch](/project/cc-switch/)**：面向 Claude Code、Codex 等 CLI 的 API 与 MCP 配置切换
+- **[AI Toolbox](/project/ai-toolbox/)**：多助手配置统管与代理网关
 
 对象是 Kiro IDE 账号层时选它；多 CLI 的 API 配置则看 cc-switch 系列。
 
@@ -57,7 +57,7 @@ Kiro Account Manager 是 hj01857655 开源（CC BY-NC-SA 4.0，禁止商业使�
 
 ## 总结
 
-Kiro Account Manager 在 Kiro IDE 多账号管理上做得相当细致：机器码隔离、配额监控、Token 自动刷新与内置网关一应俱全。但需特别注意其非商业许可与服务条款冲突风险，建议仅在合规允许的个人场景评估使用；多 CLI 配置切换可参考 [cc-switch](/blog/cc-switch/)。
+Kiro Account Manager 在 Kiro IDE 多账号管理上做得相当细致：机器码隔离、配额监控、Token 自动刷新与内置网关一应俱全。但需特别注意其非商业许可与服务条款冲突风险，建议仅在合规允许的个人场景评估使用；多 CLI 配置切换可参考 [cc-switch](/project/cc-switch/)。
 
 ---
 

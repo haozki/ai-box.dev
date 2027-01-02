@@ -27,9 +27,9 @@ Motion Canvas 是 motion-canvas 开源的动画库与编辑器（约 19.1K Star�
 代码动画与视频框架对比：
 
 - **TypeScript 生成器函数 + 矢量信息动画**：Motion Canvas，讲解类动画与配音同步见长
-- **React 组件出视频**：[Remotion](/blog/remotion/)，通用成片、逐帧控制
-- **原生 HTML/CSS 写视频**：[HyperFrames](/blog/hyperframes/)，贴近 Web 栈
-- **无代码对话动效**：[motion-anything](/blog/motion-anything/)，给网页加动效
+- **React 组件出视频**：[Remotion](/project/remotion/)，通用成片、逐帧控制
+- **原生 HTML/CSS 写视频**：[HyperFrames](/project/hyperframes/)，贴近 Web 栈
+- **无代码对话动效**：[motion-anything](/project/motion-anything/)，给网页加动效
 
 做技术讲解、算法演示这类「矢量信息动画 + 配音」内容，Motion Canvas 的表达方式比通用视频框架更贴合。
 

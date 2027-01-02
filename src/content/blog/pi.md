@@ -28,8 +28,8 @@ Pi 是 Earendil Inc.（earendil-works，原作者 Mario Zechner）开源的终�
 终端 Agent 光谱里，Pi 是最「极简、可塑」的一端：
 
 - **极简可扩展**：Pi，只给地基，能力按需装配
-- **开箱即用分支**：[oh-my-pi](/blog/oh-my-pi/)，派生自 Pi、内置 30+ 工具
-- **其他终端 Agent**：[OpenCode](/blog/opencode/)、[Claude Code](/blog/claude-code/)、[Reasonix](/blog/reasonix/)
+- **开箱即用分支**：[oh-my-pi](/project/oh-my-pi/)，派生自 Pi、内置 30+ 工具
+- **其他终端 Agent**：[OpenCode](/project/opencode/)、[Claude Code](/project/claude-code/)、[Reasonix](/project/reasonix/)
 
 OpenClaw、MiniMax Code 的编码能力即基于 Pi 构建。适合喜欢自己掌控工作流、或要嵌入自有系统的开发者。
 
@@ -62,7 +62,7 @@ npm install -g @earendil-works/pi-coding-agent
 
 ## 总结
 
-Pi 把「极简内核 + 四层扩展」做到了极致，是给愿意自己定义 Agent 工作流的开发者的理想地基；想要开箱即用的完整工具集，可以直接看它的衍生版 [oh-my-pi](/blog/oh-my-pi/)。
+Pi 把「极简内核 + 四层扩展」做到了极致，是给愿意自己定义 Agent 工作流的开发者的理想地基；想要开箱即用的完整工具集，可以直接看它的衍生版 [oh-my-pi](/project/oh-my-pi/)。
 
 ---
 

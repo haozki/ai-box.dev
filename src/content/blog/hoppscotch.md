@@ -28,7 +28,7 @@ Hoppscotch 是 Hoppscotch Inc.（创始人 Liyas Thomas）开源（MIT，约 80.
 API 客户端对比：
 
 - **Hoppscotch**：开源、浏览器优先、多协议、形态最全，轻量与自托管兼顾
-- **[Insomnia](/blog/insomnia/)**：原生 OpenAPI 编辑与三种存储后端，桌面体验扎实
+- **[Insomnia](/project/insomnia/)**：原生 OpenAPI 编辑与三种存储后端，桌面体验扎实
 - **Postman**：生态与协作最成熟，但闭源、体积与商业化限制较多
 
 追求免安装、开源与自托管，Hoppscotch 的性价比很高。
@@ -68,7 +68,7 @@ hopp test ./collection.json
 
 ## 总结
 
-Hoppscotch 用「浏览器优先 + 全开源 + 多协议 + 多形态」重新定义了轻量 API 调试工具，既能临时免安装发个请求，也能靠 CLI 与自托管进入团队和 CI 流程。对不想被 Postman 商业化绑定的开发者，它是最值得尝试的开源替代之一；与 [Insomnia](/blog/insomnia/) 可按对 OpenAPI 编辑与存储后端的需求取舍。
+Hoppscotch 用「浏览器优先 + 全开源 + 多协议 + 多形态」重新定义了轻量 API 调试工具，既能临时免安装发个请求，也能靠 CLI 与自托管进入团队和 CI 流程。对不想被 Postman 商业化绑定的开发者，它是最值得尝试的开源替代之一；与 [Insomnia](/project/insomnia/) 可按对 OpenAPI 编辑与存储后端的需求取舍。
 
 ---
 

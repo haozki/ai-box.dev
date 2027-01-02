@@ -27,9 +27,9 @@ Jellyfish 是 Forget-C 开源的 AI 短剧制作工作台（约 7.9K Star，Apac
 AI 视频创作工具对比：
 
 - **剧本 → 场次 → 分镜画布的短剧工作台**：Jellyfish，人工精细把控、角色一致性优先
-- **输入主题全自动出片**：[Pixelle-Video](/blog/pixelle-video/)，自动化流水线
-- **节点式商业画布平台**：[LibTV](/blog/libtv/)，闭源托管、按量计费
-- **对话式剪已有素材**：[video-use](/blog/video-use/)，做后期剪辑
+- **输入主题全自动出片**：[Pixelle-Video](/project/pixelle-video/)，自动化流水线
+- **节点式商业画布平台**：[LibTV](/project/libtv/)，闭源托管、按量计费
+- **对话式剪已有素材**：[video-use](/project/video-use/)，做后期剪辑
 
 如果你要做的是多集、多镜头、要求人物不崩的短剧，Jellyfish 的「资产库 + 分镜画布」比全自动出片更靠得住。
 

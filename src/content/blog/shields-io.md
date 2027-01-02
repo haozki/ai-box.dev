@@ -27,8 +27,8 @@ Shields.io 是 badges 社区开源（MIT + Apache-2.0 双许可，约 27.2K Star
 开发徽章与元数据工具对比：
 
 - **Shields.io**：把任意元数据渲染成统一徽章图片，README 可视化的事实标准
-- **[ungh](/blog/ungh/)**：输出结构化精简 JSON，供脚本消费而非渲染图片
-- **[Models.dev](/blog/models-dev/)**：提供模型规格与定价数据，与徽章渲染是不同层
+- **[ungh](/project/ungh/)**：输出结构化精简 JSON，供脚本消费而非渲染图片
+- **[Models.dev](/project/models-dev/)**：提供模型规格与定价数据，与徽章渲染是不同层
 
 三者同属「开源开发基础设施」，Shields.io 专管「把状态做成好看的标签」。
 
@@ -65,7 +65,7 @@ docker run --rm -p 8080:8080 --env PORT=8080 --name shields shieldsio/shields:ne
 
 ## 总结
 
-Shields.io 用一套 URL 语法和统一视觉规范，把「项目状态可视化」变成了 README 里几乎必备的标配，规模与生态都经得起考验。需要程序化读取元数据而非图片可看 [ungh](/blog/ungh/)；要把状态贴出来，Shields.io 仍是首选。
+Shields.io 用一套 URL 语法和统一视觉规范，把「项目状态可视化」变成了 README 里几乎必备的标配，规模与生态都经得起考验。需要程序化读取元数据而非图片可看 [ungh](/project/ungh/)；要把状态贴出来，Shields.io 仍是首选。
 
 ---
 

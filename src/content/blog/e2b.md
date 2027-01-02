@@ -27,10 +27,10 @@ E2B 是 e2b-dev 开源（Apache-2.0，约 13.8K Star，官网 e2b.dev）的 Agen
 Agent 执行环境对比：
 
 - **E2B**：SDK 驱动的云端隔离 microVM，面向「Agent 跑代码/用工具」的执行侧
-- **[exe.dev](/blog/exe-dev/)**：直接给可 SSH 的完整持久 Linux 虚拟机，偏「给 Agent 一台开发机」
+- **[exe.dev](/project/exe-dev/)**：直接给可 SSH 的完整持久 Linux 虚拟机，偏「给 Agent 一台开发机」
 - **本地 Docker 沙箱**：零外部依赖，但隔离与弹性扩缩要自己运维
 
-与 [Ollama](/blog/ollama/)、[LocalAI](/blog/localai/) 的分工很清楚：那两者解决「模型在哪跑」，E2B 解决「Agent 的代码和工具在哪跑」。已被 Genspark、Manus 等产品采用。
+与 [Ollama](/project/ollama/)、[LocalAI](/project/localai/) 的分工很清楚：那两者解决「模型在哪跑」，E2B 解决「Agent 的代码和工具在哪跑」。已被 Genspark、Manus 等产品采用。
 
 ## 快速上手
 

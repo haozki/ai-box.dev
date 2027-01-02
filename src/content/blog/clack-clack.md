@@ -27,9 +27,9 @@ Clack-Clack 是 [Chingyim/Clack-Clack](https://github.com/Chingyim/Clack-Clack)�
 键鼠同步桌宠对比：
 
 - **内置八猫 + 换猫动画、上手简单**：Clack-Clack
-- **Live2D 换模型 + 插件**：[bongocat](/blog/bongocat/)
-- **原生轻量 + OBS/皮肤工坊**：[kurocat](/blog/kurocat/)
-- **强制休息 + 已闭源**：[keycat](/blog/keycat/)
+- **Live2D 换模型 + 插件**：[bongocat](/project/bongocat/)
+- **原生轻量 + OBS/皮肤工坊**：[kurocat](/project/kurocat/)
+- **强制休息 + 已闭源**：[keycat](/project/keycat/)
 
 不想折腾模型、就想挑只可爱猫陪着打字，Clack-Clack 开箱即用。
 

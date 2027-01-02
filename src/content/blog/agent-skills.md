@@ -26,10 +26,10 @@ Vercel Agent Skills 是 Vercel Labs 开源的技能集合（约 28K Star，skill
 
 围绕前端规范的技能包已有不少，可粗略分为两类：
 
-- **厂商官方规范类**：如 Vercel Agent Skills、Anthropic 的 [frontend-design](/blog/frontend-design/)，由框架或模型方维护，强调正确性
-- **社区审美/品味类**：如 [taste-skill](/blog/taste-skill/)、[ui-skills](/blog/ui-skills/)，更侧重视觉与交互质感
+- **厂商官方规范类**：如 Vercel Agent Skills、Anthropic 的 [frontend-design](/project/frontend-design/)，由框架或模型方维护，强调正确性
+- **社区审美/品味类**：如 [taste-skill](/project/taste-skill/)、[ui-skills](/project/ui-skills/)，更侧重视觉与交互质感
 
-Vercel Agent Skills 的价值在「工程正确性」——尤其适合正在用 Next.js / React 做生产项目、希望 AI 少犯框架级错误的团队。想先找到并安装技能，可配合 [find-skills](/blog/find-skills/)。
+Vercel Agent Skills 的价值在「工程正确性」——尤其适合正在用 Next.js / React 做生产项目、希望 AI 少犯框架级错误的团队。想先找到并安装技能，可配合 [find-skills](/project/find-skills/)。
 
 ## 快速上手
 
@@ -65,7 +65,7 @@ Agent 会加载对应 `SKILL.md` 的规范，再按 Vercel 推荐的方式重构
 
 - 技能是「规范提示」，不会自动改代码，仍需 Agent 执行并人工复核 diff
 - 官方规范随 Next.js / React 大版本更新，记得定期更新技能包以免用过时建议
-- 安装第三方技能前建议先用 [skill-vetter](/blog/skill-vetter/) 做一次安全审计
+- 安装第三方技能前建议先用 [skill-vetter](/project/skill-vetter/) 做一次安全审计
 
 ## 总结
 

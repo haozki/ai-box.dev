@@ -27,8 +27,8 @@ Tavily AI Skills 是 Tavily AI 官方发布的技能集（仓库 `tavily-ai/skil
 联网与研究类技能层次不同：
 
 - **底层搜索能力型**：Tavily AI Skills，提供可靠搜索/提取/爬取 API，可供其他技能调用
-- **上层调研流程型**：[deep-research-skills](/blog/deep-research-skills/) 管研究框架，[last30days](/blog/last30days/) 管社媒舆情，可接入 Tavily 作检索后端
-- **浏览器调试型**：[chrome-devtools-mcp](/blog/chrome-devtools-mcp/)、[web-access](/blog/web-access/) 面向浏览器与实时页面
+- **上层调研流程型**：[deep-research-skills](/project/deep-research-skills/) 管研究框架，[last30days](/project/last30days/) 管社媒舆情，可接入 Tavily 作检索后端
+- **浏览器调试型**：[chrome-devtools-mcp](/project/chrome-devtools-mcp/)、[web-access](/project/web-access/) 面向浏览器与实时页面
 
 把 Tavily 当「稳定联网底座」，再叠加上层研究流程，是较合理的组合。
 

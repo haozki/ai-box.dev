@@ -27,8 +27,8 @@ summarize 是 steipete（Peter Steinberger）开源（MIT，约 6.6K Star，官�
 内容处理工具对比：
 
 - **summarize**：读进来出摘要，面向「快速读懂」
-- **[MarkItDown](/blog/markitdown/)**、**[anydoc](/blog/anydoc/)**：格式转换为 Markdown，面向「喂给 LLM 的输入准备」
-- **[Knap](/blog/knap/)**：模板渲染成笔记
+- **[MarkItDown](/project/markitdown/)**、**[anydoc](/project/anydoc/)**：格式转换为 Markdown，面向「喂给 LLM 的输入准备」
+- **[Knap](/project/knap/)**：模板渲染成笔记
 
 三者同属「本机内容处理」但分工不同：要摘要用 summarize，要结构化正文用 MarkItDown / anydoc。
 
@@ -63,7 +63,7 @@ summarize status           # 先查模型可用性
 
 ## 总结
 
-summarize 用「抽正文 + 五档摘要 + 灵活模型来源 + CLI/侧边栏双入口」把「快速读懂长内容」做得很顺手，尤其可复用已登录的编码 CLI 或本地 Ollama 省去额外配 Key。与 [MarkItDown](/blog/markitdown/) 的格式转换、[Knap](/blog/knap/) 的模板渲染各司其职，都是很实用的内容处理小工具。
+summarize 用「抽正文 + 五档摘要 + 灵活模型来源 + CLI/侧边栏双入口」把「快速读懂长内容」做得很顺手，尤其可复用已登录的编码 CLI 或本地 Ollama 省去额外配 Key。与 [MarkItDown](/project/markitdown/) 的格式转换、[Knap](/project/knap/) 的模板渲染各司其职，都是很实用的内容处理小工具。
 
 ---
 

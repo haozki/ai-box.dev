@@ -9,7 +9,7 @@ tags: ["AI", "LLM", "评测", "Benchmark"]
 icon: "/icons/superclue.png"
 ---
 
-国际榜单看 [Arena](/blog/arena/)，但中文语境下的理解、生成与文化特性，还需要专门的尺子。SuperCLUE 就是国内最具代表性的中文大模型综合评测基准：把语言、专业技能、Agent 与安全四大象限拆成 12 项能力，按月发布中文榜单与年度报告，是国产模型选型时绕不开的参考。
+国际榜单看 [Arena](/project/arena/)，但中文语境下的理解、生成与文化特性，还需要专门的尺子。SuperCLUE 就是国内最具代表性的中文大模型综合评测基准：把语言、专业技能、Agent 与安全四大象限拆成 12 项能力，按月发布中文榜单与年度报告，是国产模型选型时绕不开的参考。
 
 ## 什么是 SuperCLUE？
 
@@ -27,8 +27,8 @@ SuperCLUE 是 CLUEbenchmark（CLUE 中文语言理解测评基准团队）开源
 模型评测基准对比：
 
 - **SuperCLUE**：中文综合评测、按月更新、专项子基准齐全，国内选型常用
-- **[Arena](/blog/arena/)**：全球匿名对战 Elo 榜，反映国际综合口碑
-- **[Claw-Eval](/blog/claw-eval/)**：面向自主 Agent 的完成度/安全/鲁棒性深度评测
+- **[Arena](/project/arena/)**：全球匿名对战 Elo 榜，反映国际综合口碑
+- **[Claw-Eval](/project/claw-eval/)**：面向自主 Agent 的完成度/安全/鲁棒性深度评测
 
 三者互补：SuperCLUE 看中文能力、Arena 看全球口碑、Claw-Eval 看 Agent 可靠性；琅琊榜匿名对战与 Arena 思路相近，是其中文对应形态。
 
@@ -50,7 +50,7 @@ SuperCLUE 是 CLUEbenchmark（CLUE 中文语言理解测评基准团队）开源
 
 ## 总结
 
-SuperCLUE 用一套面向中文、按月更新的立体评测体系，补上了国际榜单在中文场景上的空白，是国产大模型选型与能力追踪的重要参照。与 [Arena](/blog/arena/) 的全球口碑、[Claw-Eval](/blog/claw-eval/) 的 Agent 可靠性合起来看，能拼出模型能力更完整的画像。
+SuperCLUE 用一套面向中文、按月更新的立体评测体系，补上了国际榜单在中文场景上的空白，是国产大模型选型与能力追踪的重要参照。与 [Arena](/project/arena/) 的全球口碑、[Claw-Eval](/project/claw-eval/) 的 Agent 可靠性合起来看，能拼出模型能力更完整的画像。
 
 ---
 

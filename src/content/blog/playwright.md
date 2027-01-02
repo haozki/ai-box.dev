@@ -13,7 +13,7 @@ icon: "/icons/playwright.png"
 
 ## 什么是 Playwright？
 
-Playwright 是 [microsoft/playwright](https://github.com/microsoft/playwright)（官网 playwright.dev，约 96.0K Star，Apache-2.0）的浏览器自动化框架，统一驱动 Chromium、Firefox、WebKit，支持 JS/TS、Python、.NET、Java。它内置自动等待、网络拦截、多上下文隔离与追踪回放；提供 `@playwright/test` 专用 runner（web-first 断言、自动重试、并行执行）、Codegen 录制、Inspector 定位器选取与 Trace Viewer 回放，真实浏览器输入管线可穿透 Shadow DOM。同时提供 Playwright MCP server，把浏览器能力暴露给编码 Agent，是 [browser-use](/blog/browser-use/)、[agent-browser](/blog/agent-browser/) 等上层工具的常用底座。
+Playwright 是 [microsoft/playwright](https://github.com/microsoft/playwright)（官网 playwright.dev，约 96.0K Star，Apache-2.0）的浏览器自动化框架，统一驱动 Chromium、Firefox、WebKit，支持 JS/TS、Python、.NET、Java。它内置自动等待、网络拦截、多上下文隔离与追踪回放；提供 `@playwright/test` 专用 runner（web-first 断言、自动重试、并行执行）、Codegen 录制、Inspector 定位器选取与 Trace Viewer 回放，真实浏览器输入管线可穿透 Shadow DOM。同时提供 Playwright MCP server，把浏览器能力暴露给编码 Agent，是 [browser-use](/project/browser-use/)、[agent-browser](/project/agent-browser/) 等上层工具的常用底座。
 
 ### 核心优势
 
@@ -27,8 +27,8 @@ Playwright 是 [microsoft/playwright](https://github.com/microsoft/playwright)�
 浏览器自动化底座对比：
 
 - **跨浏览器多语言**：Playwright，测试与 Agent 双场景主力
-- **Chrome/DevTools 纵深**：[puppeteer](/blog/puppeteer/)，同源但更偏 Node.js 与 Chrome 专属
-- **在其上叠 AI 能力**：[stagehand](/blog/stagehand/)、[midscene](/blog/midscene/)，保留确定性 API 或纯视觉定位
+- **Chrome/DevTools 纵深**：[puppeteer](/project/puppeteer/)，同源但更偏 Node.js 与 Chrome 专属
+- **在其上叠 AI 能力**：[stagehand](/project/stagehand/)、[midscene](/project/midscene/)，保留确定性 API 或纯视觉定位
 
 需要稳定、可回放、跨浏览器的 Web 自动化，Playwright 是事实标准之一。
 

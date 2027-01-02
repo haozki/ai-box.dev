@@ -13,7 +13,7 @@ icon: "/icons/pixelle-video.png"
 
 ## 什么是 Pixelle-Video？
 
-Pixelle-Video 是 ATH-MaaS（原 AIDC-AI）开源的 AI 短视频生成引擎（约 28.2K Star，Apache-2.0）。它实现「主题到成片」的全链路：自动写文案、拆镜、生成画面、TTS 配音、烧字幕并用 ffmpeg 合成，底层复用 [ComfyUI](/blog/comfyui/) 做图像与视频生成，模型与工作流可替换，提供 Streamlit Web 界面，另有 Windows 一键整合包，适合批量生产口播与资讯类短视频。
+Pixelle-Video 是 ATH-MaaS（原 AIDC-AI）开源的 AI 短视频生成引擎（约 28.2K Star，Apache-2.0）。它实现「主题到成片」的全链路：自动写文案、拆镜、生成画面、TTS 配音、烧字幕并用 ffmpeg 合成，底层复用 [ComfyUI](/project/comfyui/) 做图像与视频生成，模型与工作流可替换，提供 Streamlit Web 界面，另有 Windows 一键整合包，适合批量生产口播与资讯类短视频。
 
 ### 核心优势
 
@@ -27,9 +27,9 @@ Pixelle-Video 是 ATH-MaaS（原 AIDC-AI）开源的 AI 短视频生成引擎（
 AI 视频生产工具对比：
 
 - **给主题自动出片**：Pixelle-Video，全自动流水线、最少人工介入
-- **剧本→分镜画布精细把控**：[Jellyfish](/blog/jellyfish/)、[LibTV](/blog/libtv/)，人工编排优先
-- **HTML/CSS 逐帧分镜**：[html-video](/blog/html-video/)、[HyperFrames](/blog/hyperframes/)，代码化表达
-- **对话式剪已有素材**：[video-use](/blog/video-use/)，后期剪辑
+- **剧本→分镜画布精细把控**：[Jellyfish](/project/jellyfish/)、[LibTV](/project/libtv/)，人工编排优先
+- **HTML/CSS 逐帧分镜**：[html-video](/project/html-video/)、[HyperFrames](/project/hyperframes/)，代码化表达
+- **对话式剪已有素材**：[video-use](/project/video-use/)，后期剪辑
 
 如果目标是「低成本批量铺量」的口播/资讯视频，Pixelle-Video 的自动化程度最高；要精修镜头质感则更适合画布型工具。
 

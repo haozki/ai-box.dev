@@ -13,7 +13,7 @@ icon: "/icons/helium.png"
 
 ## 什么是 Helium？
 
-Helium 是 [imputnet/helium](https://github.com/imputnet/helium)（官网 helium.computer，约 21.1K Star，GPL-3.0；导入自 ungoogled-chromium 的部分沿用 BSD-3-Clause）的桌面浏览器。它以 [ungoogled-chromium](/blog/ungoogled-chromium/) 为基座深度改造，额外合入 Inox、Bromite、Brave 等项目的补丁，剥离 Google 集成、内置 uBlock Origin 的 Helium 定制分支，不预装扩展与推广内容，操作方式与 Chromium 保持一致。平台打包、服务组件、引导页与滤镜列表拆成独立仓库长期维护。
+Helium 是 [imputnet/helium](https://github.com/imputnet/helium)（官网 helium.computer，约 21.1K Star，GPL-3.0；导入自 ungoogled-chromium 的部分沿用 BSD-3-Clause）的桌面浏览器。它以 [ungoogled-chromium](/project/ungoogled-chromium/) 为基座深度改造，额外合入 Inox、Bromite、Brave 等项目的补丁，剥离 Google 集成、内置 uBlock Origin 的 Helium 定制分支，不预装扩展与推广内容，操作方式与 Chromium 保持一致。平台打包、服务组件、引导页与滤镜列表拆成独立仓库长期维护。
 
 ### 核心优势
 
@@ -26,9 +26,9 @@ Helium 是 [imputnet/helium](https://github.com/imputnet/helium)（官网 helium
 
 隐私向 Chromium 浏览器对比：
 
-- **开箱即用隐私浏览器**：Helium、[obscura](/blog/obscura/)（无头引擎），默认带拦截
-- **纯去 Google 化构建**：[ungoogled-chromium](/blog/ungoogled-chromium/)，不预装拦截、开关需手动开启
-- **AI 原生浏览器**：[browseros](/blog/browseros/)、[ego-lite](/blog/ego-lite/)，主打 Agent 能力
+- **开箱即用隐私浏览器**：Helium、[obscura](/project/obscura/)（无头引擎），默认带拦截
+- **纯去 Google 化构建**：[ungoogled-chromium](/project/ungoogled-chromium/)，不预装拦截、开关需手动开启
+- **AI 原生浏览器**：[browseros](/project/browseros/)、[ego-lite](/project/ego-lite/)，主打 Agent 能力
 
 嫌 ungoogled-chromium 要自己折腾开关、又不想装一堆扩展，Helium 是更省心的中间档。
 

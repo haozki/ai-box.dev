@@ -27,10 +27,10 @@ LANDrop 是 SkyArc LLC 出品的跨平台局域网文件互传工具（官网 la
 局域网互传工具对比：
 
 - **LANDrop**：支持个人热点与跨网络 WebRTC，但开源仓库已停更、现官方闭源免费分发
-- **[LocalSend](/blog/localsend/)**：活跃维护的纯开源替代，Flutter 一套代码全平台，HTTPS 加密
+- **[LocalSend](/project/localsend/)**：活跃维护的纯开源替代，Flutter 一套代码全平台，HTTPS 加密
 - **AirDrop**：苹果设备间无缝，但跨平台不支持
 
-追求持续开源维护可看 [LocalSend](/blog/localsend/)；看重热点与 WebRTC 且接受闭源发布版可用 LANDrop。
+追求持续开源维护可看 [LocalSend](/project/localsend/)；看重热点与 WebRTC 且接受闭源发布版可用 LANDrop。
 
 ## 快速上手
 
@@ -55,7 +55,7 @@ LANDrop 是 SkyArc LLC 出品的跨平台局域网文件互传工具（官网 la
 
 ## 总结
 
-LANDrop 用「自动发现 + 原样直传 + 热点/WebRTC」把跨设备搬大文件变得很省心，六大平台覆盖也全。唯一要留意的是它已从开源转为官方闭源免费维护；若坚持纯开源活跃项目，[LocalSend](/blog/localsend/) 是当下更稳的替代。
+LANDrop 用「自动发现 + 原样直传 + 热点/WebRTC」把跨设备搬大文件变得很省心，六大平台覆盖也全。唯一要留意的是它已从开源转为官方闭源免费维护；若坚持纯开源活跃项目，[LocalSend](/project/localsend/) 是当下更稳的替代。
 
 ---
 

@@ -27,9 +27,9 @@ Bootstrap 是 twbs 维护的响应式、移动优先 HTML/CSS/JavaScript 前端�
 通用前端框架对比：
 
 - **组件最全、生态最大**：Bootstrap，原型与通用站点的默认选择
-- **属性式 API、轻量模块化**：[UIkit](/blog/uikit/)，接口风格更统一
-- **CSS 优先、零构建**：[Yeti](/blog/yeti/)（Foundation 继任者），纯 HTML + data 属性
-- **后台模板起点**：[Bootstrap-Admin-Template](/blog/bootstrap-admin-template/)（Metis），基于 Bootstrap 5 的成套后台页面
+- **属性式 API、轻量模块化**：[UIkit](/project/uikit/)，接口风格更统一
+- **CSS 优先、零构建**：[Yeti](/project/yeti/)（Foundation 继任者），纯 HTML + data 属性
+- **后台模板起点**：[Bootstrap-Admin-Template](/project/bootstrap-admin-template/)（Metis），基于 Bootstrap 5 的成套后台页面
 
 需要快速出活、团队熟悉度最高时，Bootstrap 仍是稳妥答案。
 

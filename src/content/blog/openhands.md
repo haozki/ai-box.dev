@@ -24,7 +24,7 @@ OpenHands 是面向编码 Agent 的自托管开发控制中心（MIT，约 88K S
 
 ### 市场定位
 
-团队级 Agent 平台里，[MonkeyCode](/blog/monkeycode/) 偏「在线云端开发环境 + 需求管理」，[Paperclip](/blog/paperclip/) 偏「目标与预算看板」，而 OpenHands 的特点是：
+团队级 Agent 平台里，[MonkeyCode](/project/monkeycode/) 偏「在线云端开发环境 + 需求管理」，[Paperclip](/project/paperclip/) 偏「目标与预算看板」，而 OpenHands 的特点是：
 
 - **ACP 兼容 + 自动化工作流**：不限于自家 Agent，重点在把任意 Agent 接进 Slack/GitHub/Linear 并定时/事件触发
 - **老牌开源积累**：前身 OpenDevin，社区与工程沉淀较久

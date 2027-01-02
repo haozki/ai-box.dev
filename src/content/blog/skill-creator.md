@@ -27,9 +27,9 @@ Skill Creator 是 Anthropic 官方技能仓库 `anthropics/skills` 中的工具�
 技能生命周期里的几类工具各有分工：
 
 - **创建与评测型**：Skill Creator，从零造技能并量化验证
-- **自动提分型**：[darwin-skill](/blog/darwin-skill/)，用 9 维评分自动爬山优化已有技能
-- **安装前审查型**：[skill-vetter](/blog/skill-vetter/)，查安全风险
-- **发现型**：[find-skills](/blog/find-skills/)，先找有没有现成的
+- **自动提分型**：[darwin-skill](/project/darwin-skill/)，用 9 维评分自动爬山优化已有技能
+- **安装前审查型**：[skill-vetter](/project/skill-vetter/)，查安全风险
+- **发现型**：[find-skills](/project/find-skills/)，先找有没有现成的
 
 推荐顺序是：先 find-skills 搜，找不到用 skill-creator 造，想进一步提分用 darwin-skill，分发前用 skill-vetter 审。
 

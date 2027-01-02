@@ -32,7 +32,7 @@ Python HTTP 客户端对比：
 - **aiohttp**：asyncio 原生，高并发异步抓取场景
 - **urllib3**：更底层的连接池库（Requests 即构建其上）
 
-常规同步调用选 Requests；需要异步/HTTP/2 再看 httpx。它与 [FastAPI](/blog/fastapi/) 常搭配——FastAPI 的 `TestClient` 背后就用 httpx，而调用外部接口时 Requests 依旧顺手。
+常规同步调用选 Requests；需要异步/HTTP/2 再看 httpx。它与 [FastAPI](/project/fastapi/) 常搭配——FastAPI 的 `TestClient` 背后就用 httpx，而调用外部接口时 Requests 依旧顺手。
 
 ## 快速上手
 

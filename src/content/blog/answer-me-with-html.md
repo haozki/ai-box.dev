@@ -28,8 +28,8 @@ Answer Me With HTML 是 QingYunA 开源的 Agent Skill（MIT 许可，约 2.8K S
 「让 AI 产出可视化页面」有几个相近方向：
 
 - **轻量解释型**：如本项，专注把一次回答变成一页图文 HTML，主打省 token 与速度
-- **完整应用构建型**：如 [web-artifacts-builder](/blog/web-artifacts-builder/)，用 React + Tailwind 构建多组件交互应用，能力更强也更重
-- **配图排版型**：如 [screenshot-infographic-skill](/blog/screenshot-infographic-skill/)，面向社交媒体成套教程图
+- **完整应用构建型**：如 [web-artifacts-builder](/project/web-artifacts-builder/)，用 React + Tailwind 构建多组件交互应用，能力更强也更重
+- **配图排版型**：如 [screenshot-infographic-skill](/project/screenshot-infographic-skill/)，面向社交媒体成套教程图
 
 只想把一次讲解讲清楚，Answer Me With HTML 更轻更快；要做可交互的复杂页面，则交给 web-artifacts-builder。
 

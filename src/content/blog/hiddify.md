@@ -27,8 +27,8 @@ Hiddify 是 [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app)（官�
 代理内核阵营对比：
 
 - **sing-box 内核、多协议**：Hiddify
-- **mihomo 内核、规则与策略组**：[clashparty](/blog/clashparty/)、[clashmi](/blog/clashmi/)、[clash](/blog/clash/)
-- **订阅转换与规则配套**：[subconverter](/blog/subconverter/)、[clash-rules](/blog/clash-rules/)
+- **mihomo 内核、规则与策略组**：[clashparty](/project/clashparty/)、[clashmi](/project/clashmi/)、[clash](/project/clash/)
+- **订阅转换与规则配套**：[subconverter](/project/subconverter/)、[clash-rules](/project/clash-rules/)
 
 协议类型多、希望一个客户端兼容不同订阅来源，Hiddify 的通用性更好。
 

@@ -27,8 +27,8 @@ OpenCLI 是 [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)（官网 o
 面向 Agent 的浏览器桥接对比：
 
 - **确定性命令枢纽**：OpenCLI，站点适配器 + 统一 CLI 输出
-- **命令式浏览器控制**：[agent-browser](/blog/agent-browser/)，偏通用导航/交互/提取命令
-- **复用登录态的桥接**：[browserskill](/blog/browserskill/)、[kimi-webbridge](/blog/kimi-webbridge/)，强调独立窗口与人工审批
+- **命令式浏览器控制**：[agent-browser](/project/agent-browser/)，偏通用导航/交互/提取命令
+- **复用登录态的桥接**：[browserskill](/project/browserskill/)、[kimi-webbridge](/project/kimi-webbridge/)，强调独立窗口与人工审批
 
 当你想「把某个已登录网站变成一条可复用、可管道的命令」，OpenCLI 的适配器体系最省事。
 

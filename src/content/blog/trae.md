@@ -24,7 +24,7 @@ Trae 是字节跳动（SPRING PTE）推出的 AI 原生集成开发环境（商�
 
 ### 市场定位
 
-AI 原生 IDE 里，[Cursor](/blog/cursor/) 是「AI 深度融入手写流程」的代表，而 Trae 更强调「端到端自主完成」：
+AI 原生 IDE 里，[Cursor](/project/cursor/) 是「AI 深度融入手写流程」的代表，而 Trae 更强调「端到端自主完成」：
 
 - **协同编辑型**：如 Cursor，Tab 补全 + Cmd+K 内联编辑，人在主导
 - **端到端自主型**：如 Trae SOLO，给一句需求，AI 把写码到部署跑完

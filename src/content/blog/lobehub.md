@@ -25,12 +25,12 @@ LobeChat 是 LobeHub 开源的现代设计 AI Agent 工作台（约 82K Star）�
 
 ### 市场定位
 
-开源 AI 聊天/Agent 工作台里，[Cherry Studio](/blog/cherry-studio/) 是桌面客户端，而 LobeChat 走的是「Web 自托管工作台」路线：
+开源 AI 聊天/Agent 工作台里，[Cherry Studio](/project/cherry-studio/) 是桌面客户端，而 LobeChat 走的是「Web 自托管工作台」路线：
 
 - **桌面客户端型**：如 Cherry Studio，本地安装、开箱即用
 - **Web 自托管型**：如 LobeChat，部署到服务器后多设备浏览器访问，便于团队共享
 
-相较 [Open WebUI](/blog/open-webui/)，LobeChat 更侧重现代 UI 设计、Agent 市场与 MCP 生态；两者都是自托管多模型工作台的头部选择。
+相较 [Open WebUI](/project/open-webui/)，LobeChat 更侧重现代 UI 设计、Agent 市场与 MCP 生态；两者都是自托管多模型工作台的头部选择。
 
 ## 快速上手
 
@@ -60,7 +60,7 @@ docker run -d -p 3210:3210 lobehub/lobe-chat
 
 ## 总结
 
-LobeChat 把「多模型聚合 + RAG 知识库 + MCP 市场 + 现代 UI + 一键自托管」集齐了，是搭建个人 / 团队私有 AI 工作台的高完成度方案。想要桌面端形态可看 [Cherry Studio](/blog/cherry-studio/)，想要更偏模型管理界面可对比 [Open WebUI](/blog/open-webui/)。
+LobeChat 把「多模型聚合 + RAG 知识库 + MCP 市场 + 现代 UI + 一键自托管」集齐了，是搭建个人 / 团队私有 AI 工作台的高完成度方案。想要桌面端形态可看 [Cherry Studio](/project/cherry-studio/)，想要更偏模型管理界面可对比 [Open WebUI](/project/open-webui/)。
 
 ---
 

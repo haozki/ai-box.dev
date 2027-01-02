@@ -27,9 +27,9 @@ motion-anything 是 nexu-io（Open Design 家族）开源的本地优先动效�
 动效与动画工具对比：
 
 - **无代码、对话式、本地动效层**：motion-anything，适合快速给页面加动效并微调
-- **代码驱动矢量动画库**：[Motion Canvas](/blog/motion-canvas/)，用 TypeScript 精确编排信息动画
-- **React 视频框架**：[Remotion](/blog/remotion/)，面向成片而非网页动效
-- **同门 HTML 页面/视频**：[HTML Anything](/blog/html-anything/)、[html-video](/blog/html-video/)
+- **代码驱动矢量动画库**：[Motion Canvas](/project/motion-canvas/)，用 TypeScript 精确编排信息动画
+- **React 视频框架**：[Remotion](/project/remotion/)，面向成片而非网页动效
+- **同门 HTML 页面/视频**：[HTML Anything](/project/html-anything/)、[html-video](/project/html-video/)
 
 想给网页或原型快速加「有感觉」的动效且不想写代码，motion-anything 比传统动效库更轻快。
 
@@ -60,7 +60,7 @@ node cli/bin/motion.js serve 4399
 - 属早期项目：仅 v0.1.0 一个 Release，最后推送为 2026-07-07，更新节奏偏慢
 - 无独立官网，家族入口为 `nexu-io/open-design`
 - 需要本机登录其支持的编码 Agent，否则无法对话生成
-- 与 [Motion Canvas](/blog/motion-canvas/) 方向相近但形态不同：一个是无代码动效层，一个是代码动画库
+- 与 [Motion Canvas](/project/motion-canvas/) 方向相近但形态不同：一个是无代码动效层，一个是代码动画库
 
 ## 总结
 

@@ -27,9 +27,9 @@ Lovart 是 AI 驱动的设计 Agent 平台（lovart.ai，闭源订阅制），�
 AI 设计工具对比：
 
 - **整套品牌套件 + 矢量导出**：Lovart，偏「从零搭一套视觉系统」
-- **对话改图 + 图层精修 + 视频一体**：[Dzine](/blog/dzine/)，偏「已有素材的反复精修」
-- **信息图声明式渲染**：[Infographic](/blog/infographic/)，偏「数据到信息图」
-- **本地可编程合成**：[Compositor](/blog/compositor/)，偏「掌控工程文件的桌面编辑」
+- **对话改图 + 图层精修 + 视频一体**：[Dzine](/project/dzine/)，偏「已有素材的反复精修」
+- **信息图声明式渲染**：[Infographic](/project/infographic/)，偏「数据到信息图」
+- **本地可编程合成**：[Compositor](/project/compositor/)，偏「掌控工程文件的桌面编辑」
 
 如果任务起点是「给一个新品牌做全套视觉」，Lovart 的整体生成能力比逐件出图的工具更省事。
 

@@ -27,9 +27,9 @@ Midjourney 是 David Holz 于 2022 年创立的闭源订阅制 AI 图像生成�
 图像生成平台对比：
 
 - **艺术审美 + 风格锁定**：Midjourney，偏视觉表现力与风格统一
-- **模型生态与本地可控**：[Stable Diffusion](/blog/stable-diffusion/) + [ComfyUI](/blog/comfyui/)，可换模型、可搭复杂流水线
-- **中文模型社区与在线训练**：[LiblibAI](/blog/liblibai/)，LoRA 与本土模型丰富
-- **商业设计与矢量导出**：[Lovart](/blog/lovart/)、[Dzine](/blog/dzine/)，偏成套设计交付
+- **模型生态与本地可控**：[Stable Diffusion](/project/stable-diffusion/) + [ComfyUI](/project/comfyui/)，可换模型、可搭复杂流水线
+- **中文模型社区与在线训练**：[LiblibAI](/project/liblibai/)，LoRA 与本土模型丰富
+- **商业设计与矢量导出**：[Lovart](/project/lovart/)、[Dzine](/project/dzine/)，偏成套设计交付
 
 追求「一眼好看、风格统一」的概念图与营销视觉，Midjourney 依然是标杆级选择。
 

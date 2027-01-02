@@ -28,7 +28,7 @@ cc-connect 是 chenhg5 开源（约 15.3K Star）的 Go 常驻代理工具，把
 本地 Agent 远程接入对比：
 
 - **cc-connect**：把本地 Agent 接进 IM，长连接免公网 IP，平台覆盖广
-- **[Chat SDK](/blog/chat-sdk/)**：把机器人分发到多平台的 TypeScript SDK，面向开发自有 Bot
+- **[Chat SDK](/project/chat-sdk/)**：把机器人分发到多平台的 TypeScript SDK，面向开发自有 Bot
 - **自建内网穿透 + Webhook**：灵活但要自己搭网络与鉴权
 
 想「手机上用飞书指挥家里的 Claude Code」，cc-connect 的开箱程度很高。
@@ -59,7 +59,7 @@ npm install -g cc-connect
 
 ## 总结
 
-cc-connect 用一条长连接把「IM 消息」和「本地编码 Agent」接了起来，免公网 IP、平台与 Agent 覆盖面都广，是把 AI 编程能力装进口袋的实用桥。与面向开发自有机器人的 [Chat SDK](/blog/chat-sdk/) 不同，它专注「远程驱动本地 Agent」这一场景；使用时把好权限关即可。
+cc-connect 用一条长连接把「IM 消息」和「本地编码 Agent」接了起来，免公网 IP、平台与 Agent 覆盖面都广，是把 AI 编程能力装进口袋的实用桥。与面向开发自有机器人的 [Chat SDK](/project/chat-sdk/) 不同，它专注「远程驱动本地 Agent」这一场景；使用时把好权限关即可。
 
 ---
 

@@ -28,8 +28,8 @@ FreeRouter 是 FreeRouter 团队运营的商业跨网关 AI 模型路由服务�
 模型路由层对比：
 
 - **FreeRouter**：面向应用的**跨网关**中介层，在多个网关间分流与转移
-- **[OpenRouter](/blog/openrouter/)**：直接聚合 300+ 模型的单一托管网关
-- **[OmniRoute](/blog/omniroute/)**、**[Codex Router](/blog/codex-router/)**：偏本地 CLI / Codex 侧的模型接入
+- **[OpenRouter](/project/openrouter/)**：直接聚合 300+ 模型的单一托管网关
+- **[OmniRoute](/project/omniroute/)**、**[Codex Router](/project/codex-router/)**：偏本地 CLI / Codex 侧的模型接入
 
 要的是「不绑定单一网关、随时分流切换」，FreeRouter 的层次比直接接某一家更高一层。
 

@@ -28,9 +28,9 @@ LLM 评测方式对比：
 
 - **Arena（Elo 盲测）**：反映真实人类偏好，适合看「哪个模型整体更讨喜」
 - **自动化基准（MMLU、GSM8K 等）**：客观可复现、成本可控，适合看特定能力维度
-- **Agent 类评测（如 [Claw-Eval](/blog/claw-eval/)）**：考多步任务完成度、安全性与鲁棒性
+- **Agent 类评测（如 [Claw-Eval](/project/claw-eval/)）**：考多步任务完成度、安全性与鲁棒性
 
-三者互补：Arena 看综合口碑，静态基准看硬指标，Agent 评测看真实干活能力。其底层 [FastChat](/blog/fastchat/) 与组织 [LMSYS](/blog/lmsys/) 另有独立条目。
+三者互补：Arena 看综合口碑，静态基准看硬指标，Agent 评测看真实干活能力。其底层 [FastChat](/project/fastchat/) 与组织 [LMSYS](/project/lmsys/) 另有独立条目。
 
 ## 快速上手
 

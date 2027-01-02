@@ -27,9 +27,9 @@ ppt-master 是 Hugo He 开源的 AI 演示文稿生成技能包（约 55K Star�
 AI 演示文稿方案对比：
 
 - **编码 Agent 里驱动的技能包**：ppt-master，产物原生可编辑
-- **自带界面的自托管应用**：[presenton](/blog/presenton/)，Docker/桌面/API 三形态
-- **本地原生 Office 编辑器**：[GenOffice](/blog/genoffice/)，在既有 pptx 上做字节保留式编辑
-- **单文件 HTML 幻灯片**：[Bento](/blog/bento/)，浏览器打开的 `.bento.html`
+- **自带界面的自托管应用**：[presenton](/project/presenton/)，Docker/桌面/API 三形态
+- **本地原生 Office 编辑器**：[GenOffice](/project/genoffice/)，在既有 pptx 上做字节保留式编辑
+- **单文件 HTML 幻灯片**：[Bento](/project/bento/)，浏览器打开的 `.bento.html`
 
 想让 Agent 在终端里「一句话出稿、交回真 PPT」，ppt-master 的技能形态最顺滑。
 

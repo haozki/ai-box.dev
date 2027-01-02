@@ -27,8 +27,8 @@ UI Skills 是 ibelick 开源的 UI 技能集合（约 3K Star，skills.sh 总安
 Web 质量类技能侧重点不同：
 
 - **工程细节修复型**：UI Skills，动效性能、无障碍、元数据
-- **审计评分型**：[web-quality-skills](/blog/web-quality-skills/)，基于 Lighthouse 与 Core Web Vitals 覆盖 150+ 项规则
-- **浏览器实测型**：[chrome-devtools-mcp](/blog/chrome-devtools-mcp/)，连真实浏览器查运行时问题
+- **审计评分型**：[web-quality-skills](/project/web-quality-skills/)，基于 Lighthouse 与 Core Web Vitals 覆盖 150+ 项规则
+- **浏览器实测型**：[chrome-devtools-mcp](/project/chrome-devtools-mcp/)，连真实浏览器查运行时问题
 
 要针对性修某类 UI 毛病，UI Skills 直接；要系统性跑一遍质量评分，web-quality-skills 更全面；要实测运行时表现，配 chrome-devtools-mcp。
 

@@ -28,7 +28,7 @@ Screenshot Infographic Skill 是 Wanqiu12345 开源的技能（MIT 许可，版�
 信息图/教程图类技能的分野：
 
 - **确定性排版型**：本项，HTML/CSS 离线渲染，出图可复现、零费用，面向社媒成套图
-- **提示词生图型**：[handraw-style](/blog/handraw-style/) 产出提示词交给生图模型，[oil-visual](/blog/oil-visual/) 产出统一墨线插画
+- **提示词生图型**：[handraw-style](/project/handraw-style/) 产出提示词交给生图模型，[oil-visual](/project/oil-visual/) 产出统一墨线插画
 
 要「截图转一套尺寸统一的发布图」，本项最直接；要「艺术化插画或多样画风」，再看生图路线。
 

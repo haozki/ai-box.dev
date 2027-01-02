@@ -27,8 +27,8 @@ Stagehand 是 [browserbase/stagehand](https://github.com/browserbase/stagehand)�
 浏览器 AI 自动化对比：
 
 - **确定性 API + 自愈**：Stagehand，官方定位「Playwright 为测试而生，Stagehand 为 Agent 而生」
-- **纯视觉定位**：[midscene](/blog/midscene/)，截图驱动、跨端
-- **全自主代理**：[browser-use](/blog/browser-use/)，一句任务循环决策
+- **纯视觉定位**：[midscene](/project/midscene/)，截图驱动、跨端
+- **全自主代理**：[browser-use](/project/browser-use/)，一句任务循环决策
 
 想在不放弃确定性控制的前提下给脚本加 AI 弹性，Stagehand 的定位最贴合。
 

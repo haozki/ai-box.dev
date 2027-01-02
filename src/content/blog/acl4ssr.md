@@ -27,8 +27,8 @@ ACL4SSR 是 [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)（官网 acl4s
 分流规则源对比：
 
 - **碎片化规则 + 订阅转换样例**：ACL4SSR
-- **面向 Clash Premium 的四类 rule-providers**：[clash-rules](/blog/clash-rules/)
-- **订阅转换前后端**：[sub-web](/blog/sub-web/)、[subconverter](/blog/subconverter/)
+- **面向 Clash Premium 的四类 rule-providers**：[clash-rules](/project/clash-rules/)
+- **订阅转换前后端**：[sub-web](/project/sub-web/)、[subconverter](/project/subconverter/)
 
 想要细粒度、可按需拼装并配好转换样例的规则集，ACL4SSR 是老牌选择。
 

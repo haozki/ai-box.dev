@@ -27,9 +27,9 @@ subconverter 是 [tindy2013/subconverter](https://github.com/tindy2013/subconver
 订阅转换链路分工：
 
 - **转换后端引擎**：subconverter，本项，负责真正的格式翻译
-- **转换前端界面**：[sub-web](/blog/sub-web/)，与本项配套
-- **订阅聚合与管理**：[sub-store](/blog/sub-store/)，偏长期多订阅管理
-- **规则源**：[acl4ssr](/blog/acl4ssr/)、[clash-rules](/blog/clash-rules/)
+- **转换前端界面**：[sub-web](/project/sub-web/)，与本项配套
+- **订阅聚合与管理**：[sub-store](/project/sub-store/)，偏长期多订阅管理
+- **规则源**：[acl4ssr](/project/acl4ssr/)、[clash-rules](/project/clash-rules/)
 
 想要可视化操作就配 sub-web；想直接程序化调用，则自己拼转换接口即可。
 

@@ -27,8 +27,8 @@ openclaw101 是 [mengjian-github/openclaw101](https://github.com/mengjian-github
 OpenClaw 生态导航对比：
 
 - **教程与部署资源聚合**：openclaw101
-- **官方技能市场**：[clawhub-ai](/blog/clawhub-ai/)
-- **社区技能策展**：[clawskills-sh](/blog/clawskills-sh/)
+- **官方技能市场**：[clawhub-ai](/project/clawhub-ai/)
+- **社区技能策展**：[clawskills-sh](/project/clawskills-sh/)
 
 想入门 OpenClaw、找部署与教程资源，从 openclaw101 起步最顺；装技能再转 ClawHub 与 clawskills.sh。
 

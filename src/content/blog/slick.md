@@ -28,7 +28,7 @@ slick 是 Ken Wheeler 开发的基于 jQuery 的响应式轮播插件（约 28.5
 
 - **jQuery 老项目**：slick，生态成熟、资料最多
 - **现代无依赖**：Swiper，功能更强且框架支持好
-- **整屏叙事**：[fullPage.js](/blog/fullpagejs/)，轮播是整页区块而非卡片
+- **整屏叙事**：[fullPage.js](/project/fullpagejs/)，轮播是整页区块而非卡片
 - **原生实现**：CSS scroll-snap，简单场景零依赖即可
 
 新项目建议优先 Swiper 或原生方案；维护 jQuery 遗产时，slick 依旧称手。

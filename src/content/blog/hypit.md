@@ -27,9 +27,9 @@ Hypit 是 hypit-ai 开源的 Agent Skill（约 8.3K Star，skills.sh 安装量�
 Agent 视频生产工具对比：
 
 - **词位锚定、克隆爆款结构**：Hypit，最适合「一套结构批量换内容」
-- **对话式剪已有素材**：[video-use](/blog/video-use/)，做的是后期剪辑
-- **HTML/CSS 分镜出片**：[html-video](/blog/html-video/)、[Pixelle-Video](/blog/pixelle-video/)，偏从内容生成
-- **代码渲染框架**：[Remotion](/blog/remotion/)，逐帧精确控制但不带词位抽象
+- **对话式剪已有素材**：[video-use](/project/video-use/)，做的是后期剪辑
+- **HTML/CSS 分镜出片**：[html-video](/project/html-video/)、[Pixelle-Video](/project/pixelle-video/)，偏从内容生成
+- **代码渲染框架**：[Remotion](/project/remotion/)，逐帧精确控制但不带词位抽象
 
 如果你的目标是「把一条爆款模板复用成几十上百条」，Hypit 的词位模型比按秒排时间轴高效得多。
 

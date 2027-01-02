@@ -29,7 +29,7 @@ Compositor 是前 Google / Apple 设计师 Robbie Tilton 独立开发的开源�
 - **开源 + Agent 可编程**：Compositor，唯一把工程格式做成纯文件夹的主流合成器
 - **开源跨平台老牌**：GIMP、Krita，功能全但不针对 AI Agent 工作流设计
 - **闭源行业标准**：Adobe Photoshop，生态与插件最全，但订阅制且格式封闭
-- **云端 AI 设计**：[Dzine](/blog/dzine/)、[Lovart](/blog/lovart/)，走在线生成路线而非本地合成
+- **云端 AI 设计**：[Dzine](/project/dzine/)、[Lovart](/project/lovart/)，走在线生成路线而非本地合成
 
 如果你用 Mac 且希望「人手动微调 + Agent 批量改图层」协同，Compositor 目前几乎没有对手。
 

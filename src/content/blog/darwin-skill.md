@@ -27,9 +27,9 @@ Darwin Skill 是 alchaincyf 开源的技能优化器（约 4.1K Star，官网 bo
 
 围绕「技能质量」有几类工具：
 
-- **创建与评测型**：Anthropic 官方 [skill-creator](/blog/skill-creator/) 提供从草稿到基准测试的完整工作流
+- **创建与评测型**：Anthropic 官方 [skill-creator](/project/skill-creator/) 提供从草稿到基准测试的完整工作流
 - **自动优化型**：Darwin Skill 主打用评分驱动自动爬山优化
-- **安装前安全审计型**：[skill-vetter](/blog/skill-vetter/) 负责查恶意代码与风险
+- **安装前安全审计型**：[skill-vetter](/project/skill-vetter/) 负责查恶意代码与风险
 
 想从零造技能用 skill-creator，想给已有技能「提分」用 Darwin Skill，担心安全用 skill-vetter，三者可串成一条技能工程流水线。
 

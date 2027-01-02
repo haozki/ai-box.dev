@@ -27,8 +27,8 @@ Theme Factory 是 Anthropic 官方技能（`anthropics/skills`，仓库约 152K 
 设计类技能分工清晰：
 
 - **主题配色型**：Theme Factory，管字体与配色体系
-- **页面美学型**：[frontend-design](/blog/frontend-design/)、[taste-skill](/blog/taste-skill/)，管布局、动效与整体品味
-- **海报艺术型**：[canvas-design](/blog/canvas-design/)，产出静态视觉成品
+- **页面美学型**：[frontend-design](/project/frontend-design/)、[taste-skill](/project/taste-skill/)，管布局、动效与整体品味
+- **海报艺术型**：[canvas-design](/project/canvas-design/)，产出静态视觉成品
 
 想快速统一多份材料的配色字体，Theme Factory 最省事；要打磨单个页面的构图与质感，再叠加 frontend-design。
 

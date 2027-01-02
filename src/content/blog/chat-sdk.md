@@ -20,7 +20,7 @@ Chat SDK 是 Vercel 开源（MIT，约 2.4K Star，官网 chat-sdk.dev）的跨�
 1. **一次编写、多平台分发**：`@chat-adapter/*` 官方适配器覆盖 15+ 主流协作与社交平台
 2. **事件驱动且类型安全**：`onNewMention`、`onReaction`、`onSubscribedMessage` 等处理器有严格类型提示
 3. **富交互消息**：纯文本、Markdown、AST 三种格式，支持 JSX 卡片、按钮与模态框
-4. **AI 流式集成**：可直接把 [AI SDK](/blog/ai-sdk/) 的流式输出按各平台原生方式渲染
+4. **AI 流式集成**：可直接把 [AI SDK](/project/ai-sdk/) 的流式输出按各平台原生方式渲染
 5. **可插拔状态后端**：Redis、ioredis、PostgreSQL、内存四种 State 按需选用
 
 ### 市场定位
@@ -75,7 +75,7 @@ bot.onNewMention(async (thread) => {
 
 ## 总结
 
-Chat SDK 把跨平台机器人的「协议差异」收敛进适配器层，让开发者专注业务与 AI 逻辑。对已经在用 [AI SDK](/blog/ai-sdk/)、又需要把同一个助手铺到多个 IM 平台的 TypeScript 团队，这是目前最省心的选择之一；与 [Vercel](/blog/vercel/) 部署也天然契合。
+Chat SDK 把跨平台机器人的「协议差异」收敛进适配器层，让开发者专注业务与 AI 逻辑。对已经在用 [AI SDK](/project/ai-sdk/)、又需要把同一个助手铺到多个 IM 平台的 TypeScript 团队，这是目前最省心的选择之一；与 [Vercel](/project/vercel/) 部署也天然契合。
 
 ---
 

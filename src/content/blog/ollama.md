@@ -28,10 +28,10 @@ Ollama 是 Ollama 团队开源（MIT，约 181K Star，官网 ollama.com，Go �
 本地模型运行工具对比：
 
 - **Ollama**：聚焦 LLM、CLI 极简、生态集成最广，新手最易上手
-- **[LocalAI](/blog/localai/)**：强调多模态与广泛 drop-in API 兼容，任意硬件无需 GPU
-- **[FastChat](/blog/fastchat/)**：训练/服务/评测全栈，研究用途更强
+- **[LocalAI](/project/localai/)**：强调多模态与广泛 drop-in API 兼容，任意硬件无需 GPU
+- **[FastChat](/project/fastchat/)**：训练/服务/评测全栈，研究用途更强
 
-只求本地把开源 LLM 跑起来并接入应用，Ollama 最省心；要多模态或完全无 GPU 场景可看 LocalAI。它解决「模型在哪跑」，与解决「Agent 代码在哪跑」的 [E2B](/blog/e2b/) 是不同层。
+只求本地把开源 LLM 跑起来并接入应用，Ollama 最省心；要多模态或完全无 GPU 场景可看 LocalAI。它解决「模型在哪跑」，与解决「Agent 代码在哪跑」的 [E2B](/project/e2b/) 是不同层。
 
 ## 快速上手
 
@@ -74,7 +74,7 @@ curl http://localhost:11434/api/chat -d '{
 
 ## 总结
 
-Ollama 用极致的简洁把「在本地跑开源大模型」变成了敲一行命令的事，又凭借 REST/OpenAI 兼容接口成了本地 AI 应用的默认模型后端。无论是隐私敏感的编码、离线问答还是模型尝鲜，它都是目前最值得首选的起点；需要多模态与无 GPU 兼容时再看 [LocalAI](/blog/localai/)。
+Ollama 用极致的简洁把「在本地跑开源大模型」变成了敲一行命令的事，又凭借 REST/OpenAI 兼容接口成了本地 AI 应用的默认模型后端。无论是隐私敏感的编码、离线问答还是模型尝鲜，它都是目前最值得首选的起点；需要多模态与无 GPU 兼容时再看 [LocalAI](/project/localai/)。
 
 ---
 

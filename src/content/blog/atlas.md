@@ -25,9 +25,9 @@ Atlas 是 OpenAI 推出的 AI 原生浏览器，基于 Chromium 内核，闭源�
 
 AI 原生浏览器对比：
 
-- **闭源商业**：Atlas（OpenAI）、[tabbit](/blog/tabbit/)，开箱即用、绑定自家模型服务
-- **开源可自托管**：[browseros](/blog/browseros/)、[ego-lite](/blog/ego-lite/)，本地优先、可接自有 Key
-- **让代理接管你现有浏览器**：[browserskill](/blog/browserskill/)、[kimi-webbridge](/blog/kimi-webbridge/)，不换浏览器本体
+- **闭源商业**：Atlas（OpenAI）、[tabbit](/project/tabbit/)，开箱即用、绑定自家模型服务
+- **开源可自托管**：[browseros](/project/browseros/)、[ego-lite](/project/ego-lite/)，本地优先、可接自有 Key
+- **让代理接管你现有浏览器**：[browserskill](/project/browserskill/)、[kimi-webbridge](/project/kimi-webbridge/)，不换浏览器本体
 
 如果你想要「不用折腾、直接用官方 AI 浏览器」，Atlas 是最省心的选择之一；重视本地与模型自由则会偏向开源阵营。
 

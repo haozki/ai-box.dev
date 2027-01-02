@@ -30,7 +30,7 @@ AI 应用开发工具对比：
 - **LangChain / LangGraph**：Python 生态与复杂编排更强，节点与状态图抽象更重
 - **直连厂商 SDK**：控制最精细，但每接一家都要单独适配流式与错误处理
 
-做 Next.js / Node.js 技术栈的 AI 产品，AI SDK 的集成成本通常最低；与 [Chat SDK](/blog/chat-sdk/) 配合还能把同一套 Agent 分发到 Slack、Telegram 等聊天平台。
+做 Next.js / Node.js 技术栈的 AI 产品，AI SDK 的集成成本通常最低；与 [Chat SDK](/project/chat-sdk/) 配合还能把同一套 Agent 分发到 Slack、Telegram 等聊天平台。
 
 ## 快速上手
 
@@ -70,7 +70,7 @@ console.log(text);
 
 ## 总结
 
-AI SDK 把「接模型、做流式、写 Agent、搭界面」这条链路用一套 TypeScript API 串了起来，大幅降低了全栈 AI 应用的样板代码。对 Vercel 生态或任何 Node/前端团队，它都是当前最顺手的起点之一；与 [Vercel](/blog/vercel/) 的部署能力搭配尤其完整。
+AI SDK 把「接模型、做流式、写 Agent、搭界面」这条链路用一套 TypeScript API 串了起来，大幅降低了全栈 AI 应用的样板代码。对 Vercel 生态或任何 Node/前端团队，它都是当前最顺手的起点之一；与 [Vercel](/project/vercel/) 的部署能力搭配尤其完整。
 
 ---
 

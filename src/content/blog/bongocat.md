@@ -27,10 +27,10 @@ BongoCat 是 [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat)（约 25.
 键鼠同步桌宠对比：
 
 - **Live2D 换模型 + 插件中心**：BongoCat
-- **八只内置猫 + 换猫动画**：[clack-clack](/blog/clack-clack/)
-- **原生轻量 + OBS 叠加 + 皮肤工坊**：[kurocat](/blog/kurocat/)
-- **番茄钟/强制休息 + 已闭源**：[keycat](/blog/keycat/)
-- **联动 AI 编程 Agent**：[openpets](/blog/openpets/)
+- **八只内置猫 + 换猫动画**：[clack-clack](/project/clack-clack/)
+- **原生轻量 + OBS 叠加 + 皮肤工坊**：[kurocat](/project/kurocat/)
+- **番茄钟/强制休息 + 已闭源**：[keycat](/project/keycat/)
+- **联动 AI 编程 Agent**：[openpets](/project/openpets/)
 
 喜欢折腾 Live2D 形象与插件，BongoCat 的生态最丰富。
 

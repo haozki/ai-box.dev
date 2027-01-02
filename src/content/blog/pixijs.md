@@ -27,8 +27,8 @@ PixiJS 是 pixijs 组织维护的高性能 2D 渲染引擎（约 48.3K Star，MI
 浏览器图形方案对比：
 
 - **高性能 2D 场景渲染**：PixiJS，游戏与富交互图形首选
-- **统计图表**：[Chart.js](/blog/chartjs/)，数据图表场景更对口
-- **UI 微动效**：[mo·js](/blog/mojs/)，按钮与粒子反馈这类小而美
+- **统计图表**：[Chart.js](/project/chartjs/)，数据图表场景更对口
+- **UI 微动效**：[mo·js](/project/mojs/)，按钮与粒子反馈这类小而美
 - **3D 需求**：Three.js / Babylon.js，维度不同不构成竞争
 
 2D 里需要「快」和「炫」的场景，PixiJS 几乎是标准答案。

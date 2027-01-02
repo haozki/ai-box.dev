@@ -29,7 +29,7 @@ Video.js 是 videojs 组织维护的开源 HTML5 视频播放器框架（约 39.
 - **通用可定制播放器**：Video.js，插件生态最成熟
 - **弹幕与中文生态**：DPlayer、xgplayer，国内场景组件更贴合
 - **轻量播放**：Plyr，UI 精简但扩展性弱一档
-- **视频生产工具**：[Remotion](/blog/remotion/) 是生成视频，与播放互补
+- **视频生产工具**：[Remotion](/project/remotion/) 是生成视频，与播放互补
 
 嵌入视频又不想受制于平台播放器，Video.js 是开源阵营的第一选择。
 

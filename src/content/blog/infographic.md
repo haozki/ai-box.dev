@@ -27,8 +27,8 @@ Infographic 是蚂蚁集团 AntV 可视化团队开源的声明式信息图可�
 图文与版面生成工具对比：
 
 - **结构化数据 → 信息图**：Infographic，声明式语法、可嵌入工程
-- **Markdown/表格 → 多形态成品页**：[HTML Anything](/blog/html-anything/)，覆盖文章、海报、卡片等更广形态
-- **AI 品牌套件与营销图**：[Lovart](/blog/lovart/)，走生成式设计路线
+- **Markdown/表格 → 多形态成品页**：[HTML Anything](/project/html-anything/)，覆盖文章、海报、卡片等更广形态
+- **AI 品牌套件与营销图**：[Lovart](/project/lovart/)，走生成式设计路线
 - **传统图表库**：AntV G2 / ECharts 等，偏数据图表而非「图文并茂的信息图」
 
 当你需要的是「一段文字 + 几个指标 → 一张能直接发出去的信息图」，Infographic 比通用图表库更对口。

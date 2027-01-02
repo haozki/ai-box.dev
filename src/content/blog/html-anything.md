@@ -27,9 +27,9 @@ HTML Anything 是 nexu-io（OpenDesign 团队）开源的本地 HTML 编辑器�
 内容与页面生成工具对比：
 
 - **本地 Agent 驱动 + 78 套模板**：HTML Anything，适合把结构化内容快速做成成品页面
-- **信息图语法引擎**：[Infographic](/blog/infographic/)，专注数据到信息图的声明式渲染
-- **HTML 转视频**：[html-video](/blog/html-video/)，同门项目，把分镜帧渲染成 MP4
-- **动效页面**：[motion-anything](/blog/motion-anything/)，同生态的对话式动效层
+- **信息图语法引擎**：[Infographic](/project/infographic/)，专注数据到信息图的声明式渲染
+- **HTML 转视频**：[html-video](/project/html-video/)，同门项目，把分镜帧渲染成 MP4
+- **动效页面**：[motion-anything](/project/motion-anything/)，同生态的对话式动效层
 
 如果你已经装了某个编程 Agent 又常做图文排版，HTML Anything 相当于给它加了一层「成品页面」的外壳。
 
@@ -61,7 +61,7 @@ pnpm -F @html-anything/next dev   # 打开 http://localhost:3000
 
 - 仓库**无 Release**，只跟 `main` 分支持续推送，适合愿意跟进开发版的用户
 - 同名项目 `hushicai/html-anything` 是早期 fork 快照，认准 `nexu-io/html-anything`
-- 与 [HyperFrames](/blog/hyperframes/) 仅同名概念易混：本工具的 `video-hyperframes` 是分镜帧形态，并非 heygen 的 HyperFrames 框架
+- 与 [HyperFrames](/project/hyperframes/) 仅同名概念易混：本工具的 `video-hyperframes` 是分镜帧形态，并非 heygen 的 HyperFrames 框架
 - 依赖 Node.js / pnpm 环境，技术栈为 Next.js 16 + React 19 + Tailwind v4
 
 ## 总结

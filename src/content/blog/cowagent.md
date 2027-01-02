@@ -27,8 +27,8 @@ CowAgent 是 zhayujie 开源的超级 AI 助理与 Agent Harness（MIT，约 47K
 
 IM 助理与 Agent 平台里：
 
-- **对话助理型**：如 [CowAgent](/blog/cowagent/)、[WeClaw](/blog/weclaw/)，核心是把 AI 接进日常聊天渠道、随时应答并逐步积累记忆
-- **研发编排型**：如 [Paperclip](/blog/paperclip/)、[Buzz](/blog/buzz/)，核心面向工程团队的目标/代码协作
+- **对话助理型**：如 [CowAgent](/project/cowagent/)、[WeClaw](/project/weclaw/)，核心是把 AI 接进日常聊天渠道、随时应答并逐步积累记忆
+- **研发编排型**：如 [Paperclip](/project/paperclip/)、[Buzz](/project/buzz/)，核心面向工程团队的目标/代码协作
 
 CowAgent 的差异化在于「从 chatgpt-on-wechat 沉淀而来的多渠道接入成熟度 + 多智能体团队 + 三层记忆蒸馏」，非常适合个人和小团队搭建一个全渠道、长期陪伴的私有 AI 助理。
 

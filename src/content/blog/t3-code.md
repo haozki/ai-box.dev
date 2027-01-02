@@ -25,10 +25,10 @@ T3 Code 是 pingdotgg（Ping.gg，Theo 的团队）开源的编码 Agent 控制�
 
 ### 市场定位
 
-多端 Agent 控制台里，[Orca](/blog/orca/) 主打并行扇出择优、[Paseo](/blog/paseo/) 主打可编程 Hub、[Cindy](/blog/cindy/) 主打换引擎与 computer use，而 T3 Code 的特点是「**纯控制平面 + 不捆绑 harness + 四档权限模式**」：
+多端 Agent 控制台里，[Orca](/project/orca/) 主打并行扇出择优、[Paseo](/project/paseo/) 主打可编程 Hub、[Cindy](/project/cindy/) 主打换引擎与 computer use，而 T3 Code 的特点是「**纯控制平面 + 不捆绑 harness + 四档权限模式**」：
 
 - 你装什么 Agent 它就接什么，不强迫换工具链
-- 同层还有 [Orca](/blog/orca/)、[Paseo](/blog/paseo/)、[Cindy](/blog/cindy/)
+- 同层还有 [Orca](/project/orca/)、[Paseo](/project/paseo/)、[Cindy](/project/cindy/)
 
 若你已有一堆常用 CLI、只想给它们套一个多端统一的控制界面，T3 Code 的侵入性最低。
 

@@ -27,10 +27,10 @@ dsh-our-free-model 是 Ebony-Vinyl 开源（MIT，约 7.9K Star，beta 状态，
 免费/公共模型接入对比：
 
 - **dsh-our-free-model**：dsh 专用插件，走公共网关，零配置免 Key
-- **[FreeRouter](/blog/freerouter/)**：面向应用的跨网关路由中介层，商业服务
-- **[OmniRoute](/blog/omniroute/)**、**[Magpie](/blog/magpie/)**：同属模型路由/网关层，形态各异
+- **[FreeRouter](/project/freerouter/)**：面向应用的跨网关路由中介层，商业服务
+- **[OmniRoute](/project/omniroute/)**、**[Magpie](/project/magpie/)**：同属模型路由/网关层，形态各异
 
-与 [GPT4Free](/blog/gpt4free/) 一样依赖公共上游策略，便利性高但稳定性受外部影响。
+与 [GPT4Free](/project/gpt4free/) 一样依赖公共上游策略，便利性高但稳定性受外部影响。
 
 ## 快速上手
 
@@ -60,7 +60,7 @@ git clone https://github.com/Ebony-Vinyl/dsh-our-free-model.git
 
 ## 总结
 
-dsh-our-free-model 把「零配置试前沿模型」做到了极致，动态清单、可用性自测与一键升级等细节也很周到。它非常适合个人在 dsh 里低成本体验 DeepSeek、Kimi 等模型；但公共网关的稳定性不可控，严肃用途仍应配自有 Key 的网关如 [LiteLLM](/blog/litellm/) 或 [OpenRouter](/blog/openrouter/)。
+dsh-our-free-model 把「零配置试前沿模型」做到了极致，动态清单、可用性自测与一键升级等细节也很周到。它非常适合个人在 dsh 里低成本体验 DeepSeek、Kimi 等模型；但公共网关的稳定性不可控，严肃用途仍应配自有 Key 的网关如 [LiteLLM](/project/litellm/) 或 [OpenRouter](/project/openrouter/)。
 
 ---
 

@@ -26,9 +26,9 @@ Web Artifacts Builder 是 Anthropic 官方技能（`anthropics/skills`，仓库�
 
 「AI 产出网页」的三个层次：
 
-- **单页解释型**：[answer-me-with-html](/blog/answer-me-with-html/)，省 token、快速把一次回答渲染成图文页
+- **单页解释型**：[answer-me-with-html](/project/answer-me-with-html/)，省 token、快速把一次回答渲染成图文页
 - **多组件应用型**：Web Artifacts Builder，做带交互的完整前端应用
-- **成套教程图型**：[screenshot-infographic-skill](/blog/screenshot-infographic-skill/)，产出社媒竖版图片
+- **成套教程图型**：[screenshot-infographic-skill](/project/screenshot-infographic-skill/)，产出社媒竖版图片
 
 讲解原理用 answer-me-with-html，做可交互小工具/看板用 Web Artifacts Builder。
 
@@ -53,7 +53,7 @@ Agent 会搭建 Vite + React + TS 项目、组织组件与状态，最后输出�
 
 - **说明交互需求**：列清状态、筛选与数据流，比只描述外观更能发挥多组件能力
 - **单文件便于分享**：产物适合直接发给别人双击打开或贴进 artifacts 预览
-- **配合设计技能**：先用 [frontend-design](/blog/frontend-design/) 定视觉风格，再用本技能实现交互
+- **配合设计技能**：先用 [frontend-design](/project/frontend-design/) 定视觉风格，再用本技能实现交互
 
 ## 注意事项
 

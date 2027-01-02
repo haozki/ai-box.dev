@@ -28,7 +28,7 @@ free-programming-books-zh_CN 是 [justjavac/free-programming-books-zh_CN](https:
 
 - **中文免费书籍索引**：free-programming-books-zh_CN
 - **英文对应项目**：EbookFoundation/free-programming-books，思路一致但面向英文资源
-- **AI 工具与技能导航**：[moge-ai](/blog/moge-ai/)、[awesome-agent-skills](/blog/awesome-agent-skills/)，偏工具而非系统书籍
+- **AI 工具与技能导航**：[moge-ai](/project/moge-ai/)、[awesome-agent-skills](/project/awesome-agent-skills/)，偏工具而非系统书籍
 
 想按技术栈找中文成套读物，这份清单是中文圈收录量较大的一份。
 

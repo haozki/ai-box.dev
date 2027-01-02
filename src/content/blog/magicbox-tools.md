@@ -26,8 +26,8 @@ MagicBox.tools 是闭源商业的 AI 工具聚合与发现平台（官网 magicb
 AI 工具导航对比：
 
 - **导航 + 站内模型调用**：MagicBox.tools
-- **纯导航、收录规模更大**：[moge-ai](/blog/moge-ai/)，近 200 类、上万款工具
-- **面向开发者的免费服务额度表**：[free-for-dev](/blog/free-for-dev/)
+- **纯导航、收录规模更大**：[moge-ai](/project/moge-ai/)，近 200 类、上万款工具
+- **面向开发者的免费服务额度表**：[free-for-dev](/project/free-for-dev/)
 
 希望「边逛边试」而非纯跳链接，MagicBox.tools 的站内模型能力更方便。
 

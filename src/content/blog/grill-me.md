@@ -27,8 +27,8 @@ Grill Me 是 Matt Pocock 开源的技能（原仓库 `mattpocock/skills` 约 241
 「动手前想清楚」有几类做法：
 
 - **盘问决策型**：Grill Me，用提问把方案中的模糊点逐个逼出来
-- **流程规约型**：[superpower](/blog/superpower/)（superpowers），用头脑风暴、写计划、TDD 覆盖全流程
-- **文件规划型**：[planning-with-files](/blog/planning-with-files/)，用三个文件持久化计划防目标漂移
+- **流程规约型**：[superpower](/project/superpower/)（superpowers），用头脑风暴、写计划、TDD 覆盖全流程
+- **文件规划型**：[planning-with-files](/project/planning-with-files/)，用三个文件持久化计划防目标漂移
 
 只想把某个方案问透，Grill Me 最轻最直接；要管住整个开发周期，则配合 superpowers 或 planning-with-files。
 
@@ -52,7 +52,7 @@ Agent 会先自己读代码确认现有查询与瓶颈，再就缓存位置、�
 
 - **用于动手前的方案阶段**：重构范围、技术选型、架构调整 prior 到写代码前用，收益最大
 - **信任它的核实能力**：把「先自己查清楚」交给它，别替它把能查的事实也回答一遍
-- **与计划文件配合**：盘问达成共识后，把结论落到 [planning-with-files](/blog/planning-with-files/) 的任务文件里，防止会话中断丢失
+- **与计划文件配合**：盘问达成共识后，把结论落到 [planning-with-files](/project/planning-with-files/) 的任务文件里，防止会话中断丢失
 
 ## 注意事项
 

@@ -27,8 +27,8 @@ Web Quality Skills 是 addyosmani 开源的技能集（约 2.4K Star，skills.sh
 Web 质量类技能各有入口：
 
 - **审计评分型**：Web Quality Skills，按 Lighthouse 规则全面体检并给修复建议
-- **工程细节型**：[ui-skills](/blog/ui-skills/)，针对动效性能、无障碍、元数据做专项修复
-- **浏览器实测型**：[chrome-devtools-mcp](/blog/chrome-devtools-mcp/)，连真实浏览器查运行时瓶颈
+- **工程细节型**：[ui-skills](/project/ui-skills/)，针对动效性能、无障碍、元数据做专项修复
+- **浏览器实测型**：[chrome-devtools-mcp](/project/chrome-devtools-mcp/)，连真实浏览器查运行时瓶颈
 
 上线前系统体检用 web-quality-skills，针对性修某类问题用 ui-skills，实测运行时表现配 chrome-devtools-mcp。
 

@@ -27,8 +27,8 @@ awesome-claude-skills 是 [ComposioHQ/awesome-claude-skills](https://github.com/
 技能清单对比：
 
 - **聚焦 Claude + 随仓带技能文件**：awesome-claude-skills
-- **跨助手宽覆盖**：[awesome-agent-skills](/blog/awesome-agent-skills/)，不含技能文件但覆盖面更宽
-- **OpenClaw 生态市场**：[clawhub-ai](/blog/clawhub-ai/)、[clawskills-sh](/blog/clawskills-sh/)
+- **跨助手宽覆盖**：[awesome-agent-skills](/project/awesome-agent-skills/)，不含技能文件但覆盖面更宽
+- **OpenClaw 生态市场**：[clawhub-ai](/project/clawhub-ai/)、[clawskills-sh](/project/clawskills-sh/)
 
 只用 Claude、想拿到能直接落地的技能目录，这份清单最省事。
 

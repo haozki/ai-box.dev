@@ -28,8 +28,8 @@ Canvas Design 是 Anthropic 官方技能仓库 `anthropics/skills` 中的一个�
 视觉与设计类 Agent Skill 各有侧重：
 
 - **静态成品型**：如 Canvas Design，直接产出海报/艺术成品
-- **风格提示词型**：如 [handraw-style](/blog/handraw-style/)、[oil-visual](/blog/oil-visual/)，输出可控画风的配图或提示词
-- **界面主题型**：如 [theme-factory](/blog/theme-factory/)，为文档与 Web 作品提供配色字体主题
+- **风格提示词型**：如 [handraw-style](/project/handraw-style/)、[oil-visual](/project/oil-visual/)，输出可控画风的配图或提示词
+- **界面主题型**：如 [theme-factory](/project/theme-factory/)，为文档与 Web 作品提供配色字体主题
 
 要一张能直接用的海报或艺术图，Canvas Design 合适；要成体系的插画风格与批量配图，handraw-style 更趁手。
 

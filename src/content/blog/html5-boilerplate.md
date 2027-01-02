@@ -27,9 +27,9 @@ HTML5 Boilerplate 是 h5bp 组织维护的前端起始模板（约 57.6K Star，
 项目起点方案对比：
 
 - **纯静态骨架**：HTML5 Boilerplate，最通用的起点模板
-- **内容站点框架**：[Astro](/blog/astro/)，需要组件化与 MDX 时更合适
-- **UI 组件库起步**：[Bootstrap](/blog/bootstrap/)，直接带组件与栅格
-- **特性检测搭档**：常与 [Modernizr](/blog/modernizr/) 配合做渐进增强
+- **内容站点框架**：[Astro](/project/astro/)，需要组件化与 MDX 时更合适
+- **UI 组件库起步**：[Bootstrap](/project/bootstrap/)，直接带组件与栅格
+- **特性检测搭档**：常与 [Modernizr](/project/modernizr/) 配合做渐进增强
 
 不赶框架潮流、只要一个可靠起点时，它依然是最稳的选择。
 

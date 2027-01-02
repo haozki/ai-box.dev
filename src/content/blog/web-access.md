@@ -27,9 +27,9 @@ Web Access 是 eze-is 开源的单技能包（约 7.8K Star，skills.sh 安装�
 Agent 联网的几种方案：
 
 - **能力增强型**：Web Access，给 Claude Code 补齐网页访问与浏览器控制
-- **搜索 API 型**：[tavily-ai-skills](/blog/tavily-ai-skills/)，走结构化搜索与提取 API
-- **浏览器调试型**：[chrome-devtools-mcp](/blog/chrome-devtools-mcp/)，侧重 DevTools 调试与性能诊断
-- **社媒舆情型**：[last30days](/blog/last30days/)，专做近 30 天多平台调研
+- **搜索 API 型**：[tavily-ai-skills](/project/tavily-ai-skills/)，走结构化搜索与提取 API
+- **浏览器调试型**：[chrome-devtools-mcp](/project/chrome-devtools-mcp/)，侧重 DevTools 调试与性能诊断
+- **社媒舆情型**：[last30days](/project/last30days/)，专做近 30 天多平台调研
 
 想让终端编码 Agent「自己能上网看页面」，Web Access 直接；要稳定结构化搜索结果，Tavily 更可靠。
 

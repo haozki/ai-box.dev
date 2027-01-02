@@ -26,7 +26,7 @@ CodePilot 是 op7418 开源的多模型 AI Agent 桌面客户端（BSL-1.1，约
 
 ### 市场定位
 
-多模型 Agent 桌面客户端里，[Cherry Studio](/blog/cherry-studio/) 走「知识库 + 工作台」路线，[AionUi](/blog/aionui/) 主打「本地多 CLI + 定时自动化」，而 CodePilot 的侧重是：
+多模型 Agent 桌面客户端里，[Cherry Studio](/project/cherry-studio/) 走「知识库 + 工作台」路线，[AionUi](/project/aionui/) 主打「本地多 CLI + 定时自动化」，而 CodePilot 的侧重是：
 
 - **模型自由 + 远程桥接**：17+ 提供商随时切换，多个 IM 渠道远程遥控桌面 Agent
 - **人格与技能体系**：把助手当长期伙伴来养成，配合技能市场与检查点回退

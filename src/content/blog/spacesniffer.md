@@ -31,7 +31,7 @@ SpaceSniffer 是 Uderzo Software 的 Windows 磁盘空间分析工具（闭源�
 - **WizTree**：扫描极快（读 MFT），同样可视化，但收费（有免费版）
 - **TreeSize**：功能全、企业向，商业授权
 
-想免费、便携、图形化排查磁盘占用，SpaceSniffer 很称手；与 [Snipaste](/blog/snipaste/) 同属 Windows 桌面实用工具。
+想免费、便携、图形化排查磁盘占用，SpaceSniffer 很称手；与 [Snipaste](/project/snipaste/) 同属 Windows 桌面实用工具。
 
 ## 快速上手
 

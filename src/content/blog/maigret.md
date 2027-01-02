@@ -27,7 +27,7 @@ Maigret 是 [soxoj/maigret](https://github.com/soxoj/maigret)（文档站 maigre
 网页信息采集类工具对比：
 
 - **用户名足迹排查**：Maigret，按用户名跨站核验账号存在性
-- **面向 AI 的网页数据抓取**：[firecrawl](/blog/firecrawl/)、[scrapling](/blog/scrapling/)，按 URL 采集页面内容
+- **面向 AI 的网页数据抓取**：[firecrawl](/project/firecrawl/)、[scrapling](/project/scrapling/)，按 URL 采集页面内容
 
 Maigret 的本质是批量向站点发起请求并解析响应，因此归入网页抓取一类，但目标不是页面正文，而是账号分布。
 

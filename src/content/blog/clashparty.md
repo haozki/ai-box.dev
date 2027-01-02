@@ -13,7 +13,7 @@ icon: "/icons/clashparty.png"
 
 ## 什么是 Clash Party？
 
-Clash Party 是 [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party)（官网 clashparty.org，约 26.7K Star，GPL-3.0）基于 Electron 的 mihomo 图形客户端。它内置 mihomo 稳定版与预览版内核并可在界面内一键切换更新；无需安装系统服务即可一键开启 TUN 模式接管全部流量；深度集成 [sub-store](/blog/sub-store/) 在本地完成订阅转换与管理，提供覆写功能（不改机场原始配置即可修订规则与 DNS）、WebDAV 一键备份恢复，并支持按 WiFi SSID 自动切换订阅。项目原名 MihomoParty，现更名 Clash Party。
+Clash Party 是 [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party)（官网 clashparty.org，约 26.7K Star，GPL-3.0）基于 Electron 的 mihomo 图形客户端。它内置 mihomo 稳定版与预览版内核并可在界面内一键切换更新；无需安装系统服务即可一键开启 TUN 模式接管全部流量；深度集成 [sub-store](/project/sub-store/) 在本地完成订阅转换与管理，提供覆写功能（不改机场原始配置即可修订规则与 DNS）、WebDAV 一键备份恢复，并支持按 WiFi SSID 自动切换订阅。项目原名 MihomoParty，现更名 Clash Party。
 
 ### 核心优势
 
@@ -27,8 +27,8 @@ Clash Party 是 [mihomo-party-org/clash-party](https://github.com/mihomo-party-o
 mihomo 客户端对比：
 
 - **功能完整、桌面向、Sub-Store 深度集成**：Clash Party
-- **Flutter 轻量全平台**：[clashmi](/blog/clashmi/)
-- **sing-box 多协议**：[hiddify](/blog/hiddify/)
+- **Flutter 轻量全平台**：[clashmi](/project/clashmi/)
+- **sing-box 多协议**：[hiddify](/project/hiddify/)
 
 喜欢在图形界面里把订阅、覆写、备份一次配齐的桌面用户，Clash Party 功能最全。
 

@@ -27,7 +27,7 @@ awesome-opencode 是 [awesome-opencode/awesome-opencode](https://github.com/awes
 终端代理生态清单对比：
 
 - **聚焦 opencode + 数据化**：awesome-opencode
-- **覆盖多家终端代理与编排层**：[awesome-cli-coding-agents](/blog/awesome-cli-coding-agents/)
+- **覆盖多家终端代理与编排层**：[awesome-cli-coding-agents](/project/awesome-cli-coding-agents/)
 
 已确定使用 opencode、想系统挑插件与子代理的读者，这份清单更聚焦也更易自动化消费。
 

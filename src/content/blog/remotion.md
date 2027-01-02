@@ -27,9 +27,9 @@ Remotion 是 remotion-dev 开源的编程式视频框架（约 59.1K Star，skil
 程序化视频框架对比：
 
 - **React 组件表达画面**：Remotion，React 团队首选、逐帧控制强
-- **原生 HTML/CSS 写视频**：[HyperFrames](/blog/hyperframes/)，更贴近纯 Web 栈
-- **TypeScript 生成器函数**：[Motion Canvas](/blog/motion-canvas/)，偏矢量信息动画与配音同步
-- **HTML 分镜工作台**：[html-video](/blog/html-video/)，把 HyperFrames 包成一体化产品
+- **原生 HTML/CSS 写视频**：[HyperFrames](/project/hyperframes/)，更贴近纯 Web 栈
+- **TypeScript 生成器函数**：[Motion Canvas](/project/motion-canvas/)，偏矢量信息动画与配音同步
+- **HTML 分镜工作台**：[html-video](/project/html-video/)，把 HyperFrames 包成一体化产品
 
 团队已在 React 体系内、需要精确控制每一帧时，Remotion 是这套路线里最成熟的选择。
 

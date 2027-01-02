@@ -27,8 +27,8 @@ OpenWrite 是面向技术自媒体作者的云端写作与多平台文章发布�
 文章分发工具里，OpenWrite 走的是「开箱即用的商业 SaaS」路线：
 
 - **云端写作 + 分发 SaaS**：OpenWrite，免部署、带公众号排版与导流
-- **开源浏览器扩展**：[Wechatsync](/blog/wechatsync/)、[COSE](/blog/cose/)、[SyncCaster](/blog/synccaster/)，可自审源码、本地运行
-- **自托管全链路**：[AiToEarn](/blog/aitoearn/)、[Postiz](/blog/postiz/)，掌控数据但需自行部署
+- **开源浏览器扩展**：[Wechatsync](/project/wechatsync/)、[COSE](/project/cose/)、[SyncCaster](/project/synccaster/)，可自审源码、本地运行
+- **自托管全链路**：[AiToEarn](/project/aitoearn/)、[Postiz](/project/postiz/)，掌控数据但需自行部署
 
 不想折腾部署、又想覆盖国内技术社区并导流公众号，OpenWrite 省心；在意开源可控，则选扩展类。
 

@@ -27,9 +27,9 @@ Nano Banana 2 是面向视觉创作的 AI 图像生成工具（官网 nanobanana
 图像生成工具对比：
 
 - **快速高分辨率 + 中英双语**：Nano Banana 2，偏「快出图、少折腾」
-- **艺术审美与风格锁定**：[Midjourney](/blog/midjourney/)，偏视觉质感与系列一致
-- **模型自由与流水线控制**：[ComfyUI](/blog/comfyui/)、[Stable Diffusion](/blog/stable-diffusion/)，偏进阶可控
-- **中文模型社区**：[LiblibAI](/blog/liblibai/)，模型与 LoRA 生态丰富
+- **艺术审美与风格锁定**：[Midjourney](/project/midjourney/)，偏视觉质感与系列一致
+- **模型自由与流水线控制**：[ComfyUI](/project/comfyui/)、[Stable Diffusion](/project/stable-diffusion/)，偏进阶可控
+- **中文模型社区**：[LiblibAI](/project/liblibai/)，模型与 LoRA 生态丰富
 
 如果你要的是「给个描述马上出可用素材」，而不是精调模型与工作流，这类快速生图工具更直接。
 
@@ -56,7 +56,7 @@ Nano Banana 2 是面向视觉创作的 AI 图像生成工具（官网 nanobanana
 
 ## 总结
 
-Nano Banana 2 以「快、清晰、中英皆宜」切入 AI 生图场景，适合需要迅速产出营销与社媒视觉的创作者。若追求极致风格控制或模型自由，可再搭配 [ComfyUI](/blog/comfyui/) 等本地方案。
+Nano Banana 2 以「快、清晰、中英皆宜」切入 AI 生图场景，适合需要迅速产出营销与社媒视觉的创作者。若追求极致风格控制或模型自由，可再搭配 [ComfyUI](/project/comfyui/) 等本地方案。
 
 ---
 

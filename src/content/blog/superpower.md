@@ -27,8 +27,8 @@ Superpowers 是 obra（Jesse Vincent）开源的方法论与技能框架（约 2
 「规范 AI 开发行为」的几个流派：
 
 - **完整方法论型**：Superpowers，用流程与纪律管住整个开发周期
-- **轻量准则型**：[andrej-karpathy-skills](/blog/andrej-karpathy-skills/)、[ponytail](/blog/ponytail/)，聚焦少犯错、少写码
-- **文件规划型**：[planning-with-files](/blog/planning-with-files/)，用三文件做持久化记忆
+- **轻量准则型**：[andrej-karpathy-skills](/project/andrej-karpathy-skills/)、[ponytail](/project/ponytail/)，聚焦少犯错、少写码
+- **文件规划型**：[planning-with-files](/project/planning-with-files/)，用三文件做持久化记忆
 
 想要 AI 像 disciplined 的工程师一样按流程干活，Superpowers 最系统；只想轻量约束，则前两者更省事。
 

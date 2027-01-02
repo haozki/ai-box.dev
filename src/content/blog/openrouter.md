@@ -13,7 +13,7 @@ icon: "/icons/openrouter.png"
 
 ## 什么是 OpenRouter？
 
-OpenRouter 是闭源商业的统一 LLM API 网关（官网 openrouter.ai，无开源产品仓库），用一套 OpenAI 兼容接口接入 300+ 模型、60+ 供应商（OpenAI、Anthropic、Google、Meta、DeepSeek、Mistral 等）。一个密钥即可切换任意模型，支持自动故障转移与提供商优选（fallback 路由链）、按 token 透传模型原价无加价、25+ 免费模型，并提供用量分析、成本看板、自带密钥（BYOK）、prompt 缓存、工具调用与 MCP。官方 GitHub 组织 OpenRouterTeam 维护 Apache-2.0 的 TypeScript / Python / Go SDK 及 Vercel [AI SDK](/blog/ai-sdk/) 的官方 Provider 插件。
+OpenRouter 是闭源商业的统一 LLM API 网关（官网 openrouter.ai，无开源产品仓库），用一套 OpenAI 兼容接口接入 300+ 模型、60+ 供应商（OpenAI、Anthropic、Google、Meta、DeepSeek、Mistral 等）。一个密钥即可切换任意模型，支持自动故障转移与提供商优选（fallback 路由链）、按 token 透传模型原价无加价、25+ 免费模型，并提供用量分析、成本看板、自带密钥（BYOK）、prompt 缓存、工具调用与 MCP。官方 GitHub 组织 OpenRouterTeam 维护 Apache-2.0 的 TypeScript / Python / Go SDK 及 Vercel [AI SDK](/project/ai-sdk/) 的官方 Provider 插件。
 
 ### 核心优势
 
@@ -28,10 +28,10 @@ OpenRouter 是闭源商业的统一 LLM API 网关（官网 openrouter.ai，无�
 LLM 网关对比：
 
 - **OpenRouter**：托管型、免运维、模型最多，适合快速对比与多模型生产
-- **[New API](/blog/new-api/)**：开源自托管，完全掌握密钥与数据，带计费与多协议互转
-- **[LiteLLM](/blog/litellm/)**：Python 库 + 自托管网关双形态，偏工程集成与预算治理
+- **[New API](/project/new-api/)**：开源自托管，完全掌握密钥与数据，带计费与多协议互转
+- **[LiteLLM](/project/litellm/)**：Python 库 + 自托管网关双形态，偏工程集成与预算治理
 
-不想运维、想最快接入最多模型选 OpenRouter；必须数据/密钥自持则看 New API 或 LiteLLM。[Claw-Eval](/blog/claw-eval/) 等评测跑多模型时也常用它作统一入口。
+不想运维、想最快接入最多模型选 OpenRouter；必须数据/密钥自持则看 New API 或 LiteLLM。[Claw-Eval](/project/claw-eval/) 等评测跑多模型时也常用它作统一入口。
 
 ## 快速上手
 
@@ -51,7 +51,7 @@ LLM 网关对比：
 
 ## 总结
 
-OpenRouter 用「一个密钥 + OpenAI 兼容接口 + 300+ 模型」把多模型接入的复杂度降到了最低，加上透明定价与自动故障转移，既适合快速评测对比，也能扛生产流量。它与自托管的 [New API](/blog/new-api/)、库/网关双形态的 [LiteLLM](/blog/litellm/) 各占一端，按「要不要自己掌握数据与运维」来选即可。
+OpenRouter 用「一个密钥 + OpenAI 兼容接口 + 300+ 模型」把多模型接入的复杂度降到了最低，加上透明定价与自动故障转移，既适合快速评测对比，也能扛生产流量。它与自托管的 [New API](/project/new-api/)、库/网关双形态的 [LiteLLM](/project/litellm/) 各占一端，按「要不要自己掌握数据与运维」来选即可。
 
 ---
 

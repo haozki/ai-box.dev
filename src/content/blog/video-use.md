@@ -27,9 +27,9 @@ video-use 是 browser-use 开源的 Agent Skill（约 25K Star，skills.sh 安�
 视频剪辑与生产工具对比：
 
 - **对话式剪已有素材**：video-use，以 Skill 接入现有 Agent
-- **开源自托管剪辑器**：[OpenCut](/blog/opencut/)，图形界面 + 规划中的 Agent/MCP 能力
-- **从内容生成视频**：[html-video](/blog/html-video/)、[Pixelle-Video](/blog/pixelle-video/)，偏生成而非剪已有素材
-- **商业节点画布**：[LibTV](/blog/libtv/)，人工精细编排
+- **开源自托管剪辑器**：[OpenCut](/project/opencut/)，图形界面 + 规划中的 Agent/MCP 能力
+- **从内容生成视频**：[html-video](/project/html-video/)、[Pixelle-Video](/project/pixelle-video/)，偏生成而非剪已有素材
+- **商业节点画布**：[LibTV](/project/libtv/)，人工精细编排
 
 手里已经有录好的素材、只想快速后期出片，video-use 的对话方式比手动拖时间轴省事得多。
 

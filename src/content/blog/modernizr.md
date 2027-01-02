@@ -29,7 +29,7 @@ Modernizr 是开源的前端特性检测库（约 25.7K Star，MIT）。它在�
 - **特性检测**：Modernizr，按能力而非浏览器名分支
 - **CSS 原生查询**：`@supports`，简单场景已可替代部分检测
 - ** polyfill 库**：core-js 等，补齐缺失能力而非检测
-- **早期工具链搭档**：常与 [HTML5 Boilerplate](/blog/html5-boilerplate/) 一同构成 HTML5 时代最佳实践
+- **早期工具链搭档**：常与 [HTML5 Boilerplate](/project/html5-boilerplate/) 一同构成 HTML5 时代最佳实践
 
 今天大多数特性已是 Baseline，但在需要兼容长尾浏览器或按能力分级下发体验时，它仍有用武之地。
 

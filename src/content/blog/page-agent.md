@@ -27,8 +27,8 @@ PageAgent 是 [alibaba/page-agent](https://github.com/alibaba/page-agent)（官�
 浏览器 Agent 对比：
 
 - **住在页面里**：PageAgent，注入 script、读 DOM、纯文本模型
-- **从外驱动浏览器**：[browser-use](/blog/browser-use/)、[playwright](/blog/playwright/)，经 CDP / 无头浏览器
-- **视觉定位**：[midscene](/blog/midscene/)，靠截图与视觉模型
+- **从外驱动浏览器**：[browser-use](/project/browser-use/)、[playwright](/project/playwright/)，经 CDP / 无头浏览器
+- **视觉定位**：[midscene](/project/midscene/)，靠截图与视觉模型
 
 给自有 ERP、CRM、管理后台加一个「说一句话就帮你操作」的 AI 副驾，PageAgent 的接入成本极低。
 

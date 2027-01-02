@@ -26,9 +26,9 @@ Kimi WebBridge 是 Moonshot AI（月之暗面）Kimi 团队推出的浏览器桥
 
 「Agent 操作用户已登录浏览器」桥接方案对比：
 
-- **扩展 + 本地守护进程**：Kimi WebBridge、[browserskill](/blog/browserskill/)（腾讯开源），形态最接近
-- **自带共享浏览器**：[ego-lite](/blog/ego-lite/)、[browseros](/blog/browseros/)，需换浏览器本体
-- **另起实例的框架**：[browser-use](/blog/browser-use/)，不复用本机登录态
+- **扩展 + 本地守护进程**：Kimi WebBridge、[browserskill](/project/browserskill/)（腾讯开源），形态最接近
+- **自带共享浏览器**：[ego-lite](/project/ego-lite/)、[browseros](/project/browseros/)，需换浏览器本体
+- **另起实例的框架**：[browser-use](/project/browser-use/)，不复用本机登录态
 
 想在现有 Chrome 上让编码 Agent 直接办已登录站点的活，WebBridge 是门槛很低的一条路。
 

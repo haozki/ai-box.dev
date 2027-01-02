@@ -27,8 +27,8 @@ Frontend Design 是 Anthropic 官方技能（所属仓库约 152K Star，skills.
 前端审美类技能形成了一个小生态：
 
 - **美学方向引导型**：Frontend Design，重在设计前的方向决策与整体连贯性
-- **品味约束型**：[taste-skill](/blog/taste-skill/)，用风格变体与参数调节方差、动效与密度
-- **规范/工程型**：[agent-skills](/blog/agent-skills/) 管 React 工程正确性，[ui-ux-pro-max](/blog/ui-ux-pro-max/) 提供风格与配色数据库
+- **品味约束型**：[taste-skill](/project/taste-skill/)，用风格变体与参数调节方差、动效与密度
+- **规范/工程型**：[agent-skills](/project/agent-skills/) 管 React 工程正确性，[ui-ux-pro-max](/project/ui-ux-pro-max/) 提供风格与配色数据库
 
 想要「设计得有想法」，Frontend Design 与 taste-skill 更对口；想要「工程不出错」或「海量风格配色备选」，则看后两者。
 
@@ -53,7 +53,7 @@ Agent 会先确认美学方向与关键约束，再产出带 CSS 变量主题、
 
 - **给一个明确方向**：哪怕只说「粗野主义」或「日式极简」，也比「做得高级点」更容易出独特结果
 - **说明使用场景**：品牌官网、作品集、SaaS 后台的排版密度与动效强度截然不同
-- **结合组件库落地**：风格确定后，可再让编码 Agent 按 [agent-skills](/blog/agent-skills/) 的规范组织组件代码
+- **结合组件库落地**：风格确定后，可再让编码 Agent 按 [agent-skills](/project/agent-skills/) 的规范组织组件代码
 
 ## 注意事项
 

@@ -27,7 +27,7 @@ Netlify 是前端部署与 Serverless 托管平台（官网 netlify.com，官方
 前端托管平台对比：
 
 - **Netlify**：老牌 Git 驱动托管，CLI 成熟，函数/边缘/表单等配套齐全
-- **[Vercel](/blog/vercel/)**：与 Next.js 生态绑定最深，框架体验与边缘网络突出
+- **[Vercel](/project/vercel/)**：与 Next.js 生态绑定最深，框架体验与边缘网络突出
 - **GitHub Pages + 自建流水线**（本项目所用）：完全免费可控，但需自己组织构建与部署
 
 与 Vercel 同类，CLI 均开源（MIT）、平台为商业托管；差异主要在框架生态与函数/边缘能力的侧重。
@@ -63,7 +63,7 @@ netlify deploy --prod  # 直接发布到生产
 
 ## 总结
 
-Netlify 把「Git 推送 → 自动构建 → 预览 → 上线 → 回滚」做成了前端部署的标准范式，配套的开源 CLI 又补上了本地函数调试与一键发布。对希望少操心运维、快速交付静态站点与轻量 Serverless 应用的团队，它和 [Vercel](/blog/vercel/) 是最成熟的两个托管选择；追求完全自控与零成本则可像本站一样走 GitHub Pages。
+Netlify 把「Git 推送 → 自动构建 → 预览 → 上线 → 回滚」做成了前端部署的标准范式，配套的开源 CLI 又补上了本地函数调试与一键发布。对希望少操心运维、快速交付静态站点与轻量 Serverless 应用的团队，它和 [Vercel](/project/vercel/) 是最成熟的两个托管选择；追求完全自控与零成本则可像本站一样走 GitHub Pages。
 
 ---
 

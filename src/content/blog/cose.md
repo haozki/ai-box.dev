@@ -28,8 +28,8 @@ COSE 是 Doocs 开源的浏览器扩展（约 754 Star，Apache-2.0，官网 md.
 Markdown 文章同步类扩展有几款代表：
 
 - **绑定专用编辑器型**：COSE，必须配合 doocs/md 使用
-- **通用采集/编辑型**：[SyncCaster](/blog/synccaster/) 可采集网页或内置写作后同步，[Wechatsync](/blog/wechatsync/) 支持公众号文章/Markdown/网页正文
-- **社交平台型**：[MultiPost](/blog/multipost/) 偏文字图片视频的社交分发
+- **通用采集/编辑型**：[SyncCaster](/project/synccaster/) 可采集网页或内置写作后同步，[Wechatsync](/project/wechatsync/) 支持公众号文章/Markdown/网页正文
+- **社交平台型**：[MultiPost](/project/multipost/) 偏文字图片视频的社交分发
 
 如果你本来就习惯用 doocs/md 写作，COSE 是最顺手的零摩擦选择；想从任意网页采集或独立写作，SyncCaster / Wechatsync 更灵活。
 

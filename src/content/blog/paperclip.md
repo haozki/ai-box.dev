@@ -25,10 +25,10 @@ Paperclip 是 paperclipai 开源的 AI 智能体团队编排平台（MIT，约 1
 
 ### 市场定位
 
-Agent 编排平台里，[Buzz](/blog/buzz/) 侧重「人与 Agent 平等协作的房间」，[Octop](/blog/octop/) 侧重「多用户与工作区后端隔离」，而 Paperclip 的独特点是「**公司化的目标 / 预算 / 治理层**」：
+Agent 编排平台里，[Buzz](/project/buzz/) 侧重「人与 Agent 平等协作的房间」，[Octop](/project/octop/) 侧重「多用户与工作区后端隔离」，而 Paperclip 的独特点是「**公司化的目标 / 预算 / 治理层**」：
 
 - 官方自述：「若 OpenClaw 是员工，Paperclip 就是公司」
-- 与 [MonkeyCode](/blog/monkeycode/)、[OpenHands](/blog/openhands/) 相比，Paperclip 更偏业务目标与成本治理，而非具体开发环境
+- 与 [MonkeyCode](/project/monkeycode/)、[OpenHands](/project/openhands/) 相比，Paperclip 更偏业务目标与成本治理，而非具体开发环境
 
 适合已经有一批 Agent、需要把它们纳入预算与审批体系来规模化运营的团队。
 

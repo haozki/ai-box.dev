@@ -21,16 +21,16 @@ Buzz 是 Block 开源的人机协作工作区（Apache-2.0，约 33.2K Star）�
 2. **分支即房间**：一条 feature 分支可变成一个协作房间，补丁、CI、评审与合并决策集中在一处
 3. **统一可搜索日志**：消息、补丁、工作流运行与审批落在同一个事件日志里，全程留痕可回溯
 4. **完整技术栈**：桌面端 Tauri + React，服务端 Rust，Postgres + Redis + S3/MinIO
-5. **双 CLI 接入**：`buzz-cli`（JSON in / JSON out）与 `buzz-acp`（接入 Goose、[Codex](/blog/codex/)、Claude Code）
+5. **双 CLI 接入**：`buzz-cli`（JSON in / JSON out）与 `buzz-acp`（接入 Goose、[Codex](/project/codex/)、Claude Code）
 
 ### 市场定位
 
 Agent 协作平台大致分两类：
 
-- **任务看板类**：如 [Paperclip](/blog/paperclip/)，以目标与预算为中心管理一支 Agent 团队
+- **任务看板类**：如 [Paperclip](/project/paperclip/)，以目标与预算为中心管理一支 Agent 团队
 - **事件/房间协作类**：如 Buzz，把人与 Agent 放在同一消息与代码空间里，强调身份对等与审计链
 
-Buzz 的独特之处在于「自托管 relay + 签名事件」这一底层抽象：所有协作行为都是同一种可验证事件，适合对数据主权、审计合规有要求的团队。相较 [CowAgent](/blog/cowagent/) 这类侧重多 IM 渠道应答的助理型产品，Buzz 更强调身份对等与代码协作的审计留痕。
+Buzz 的独特之处在于「自托管 relay + 签名事件」这一底层抽象：所有协作行为都是同一种可验证事件，适合对数据主权、审计合规有要求的团队。相较 [CowAgent](/project/cowagent/) 这类侧重多 IM 渠道应答的助理型产品，Buzz 更强调身份对等与代码协作的审计留痕。
 
 ## 快速上手
 

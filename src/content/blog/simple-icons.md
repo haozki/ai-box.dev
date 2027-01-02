@@ -27,9 +27,9 @@ Simple Icons 是 simple-icons 组织维护的品牌图标库（约 25.9K Star，
 图标库对比：
 
 - **品牌图标专精**：Simple Icons，技术栈与品牌墙首选
-- **界面通用图标**：[Font Awesome](/blog/font-awesome/)、[Lucide](/blog/lucide/)，品类偏功能图标
-- **跨端双风格**：[Ionicons](/blog/ionicons/)，移动应用向
-- **实时提取**：[OpenBrand](/blog/openbrand/)，预置库没有的品牌走原站抓取
+- **界面通用图标**：[Font Awesome](/project/font-awesome/)、[Lucide](/project/lucide/)，品类偏功能图标
+- **跨端双风格**：[Ionicons](/project/ionicons/)，移动应用向
+- **实时提取**：[OpenBrand](/project/openbrand/)，预置库没有的品牌走原站抓取
 
 界面图标与品牌图标是两类需求，Simple Icons 精准覆盖后者。
 
@@ -68,7 +68,7 @@ URL 后缀即品牌色，一行代码完成带色引用。
 
 - 数据 CC0 释放，但**图标中的商标仍归各自品牌所有**，使用前阅读其法律免责声明
 - 品牌图标随品牌改版更新，偶有图标变更或移除，重要场合定期核对
-- 单色设计（仅路径），需要彩色原版 Logo 时改用 [logo.wine](/blog/logo-wine/) 或 OpenBrand
+- 单色设计（仅路径），需要彩色原版 Logo 时改用 [logo.wine](/project/logo-wine/) 或 OpenBrand
 - 官网 simpleicons.org 提供搜索与即时预览
 
 ## 总结

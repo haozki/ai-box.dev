@@ -27,8 +27,8 @@ Puppeteer 是 [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer)（�
 浏览器自动化库对比：
 
 - **Chrome 纵深 + Node.js**：Puppeteer，DevTools 协议与扩展测试见长
-- **跨浏览器 + 多语言**：[playwright](/blog/playwright/)，由 Puppeteer 前核心成员在微软创建，同源而更全能
-- **AI 驱动代理**：[browser-use](/blog/browser-use/)、[stagehand](/blog/stagehand/)，多基于 Playwright，Puppeteer 为可选底座
+- **跨浏览器 + 多语言**：[playwright](/project/playwright/)，由 Puppeteer 前核心成员在微软创建，同源而更全能
+- **AI 驱动代理**：[browser-use](/project/browser-use/)、[stagehand](/project/stagehand/)，多基于 Playwright，Puppeteer 为可选底座
 
 若场景锁定 Chrome 且看重 DevTools 集成或扩展测试，Puppeteer 依然很趁手。
 

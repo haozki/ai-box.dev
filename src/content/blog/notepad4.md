@@ -28,8 +28,8 @@ Notepad4 是 zufuliu（Zufu Liu）开源（BSD 3-Clause，约 5.0K Star）的 Wi
 Notepad2 系对比：
 
 - **Notepad4**：现代 C++ 重写、语法标准最新、单文件绿色，偏「轻量代码编辑」
-- **[Notepad3](/blog/notepad3/)**：更强调便携与系统记事本替换，内置 grepWin 与文件加密
-- **[Notepad--](/blog/notepad--/)**：跨平台分支，支持 Linux/macOS 与国产系统
+- **[Notepad3](/project/notepad3/)**：更强调便携与系统记事本替换，内置 grepWin 与文件加密
+- **[Notepad--](/project/notepad--/)**：跨平台分支，支持 Linux/macOS 与国产系统
 
 要语法新、单文件干净看 Notepad4；要 grepWin/加密与记事本替换看 Notepad3；跨平台看 Notepad--。
 
@@ -57,7 +57,7 @@ Notepad2 系对比：
 
 ## 总结
 
-Notepad4 在 Notepad2 的轻快骨架上用现代 C++ 焕了新，语法标准、补全与实用小功能都跟得上当下，单文件绿色又免去安装负担。它是 Windows 上「轻量但认真」的代码/文本编辑选择，与 [Notepad3](/blog/notepad3/)、[Notepad--](/blog/notepad--/) 各按侧重取舍即可。
+Notepad4 在 Notepad2 的轻快骨架上用现代 C++ 焕了新，语法标准、补全与实用小功能都跟得上当下，单文件绿色又免去安装负担。它是 Windows 上「轻量但认真」的代码/文本编辑选择，与 [Notepad3](/project/notepad3/)、[Notepad--](/project/notepad--/) 各按侧重取舍即可。
 
 ---
 

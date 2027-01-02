@@ -25,10 +25,10 @@ Paseo 是 getpaseo（Mohamed Boudra）开源的编码 Agent 开发环境（主�
 
 ### 市场定位
 
-多端编码 Agent 工作台里，[Orca](/blog/orca/) 主打「扇出多路择优」，[T3 Code](/blog/t3-code/) 主打「统一控制平面 + 权限模式」，而 Paseo 的特点是「**多端同源 + 可编程 Hub + 端到端加密 relay**」：
+多端编码 Agent 工作台里，[Orca](/project/orca/) 主打「扇出多路择优」，[T3 Code](/project/t3-code/) 主打「统一控制平面 + 权限模式」，而 Paseo 的特点是「**多端同源 + 可编程 Hub + 端到端加密 relay**」：
 
-- 与 [Orca](/blog/orca/) 同属「并行调度多个编码 Agent 的多端工作台」
-- 同层还有 [T3 Code](/blog/t3-code/)、[Cindy](/blog/cindy/)
+- 与 [Orca](/project/orca/) 同属「并行调度多个编码 Agent 的多端工作台」
+- 同层还有 [T3 Code](/project/t3-code/)、[Cindy](/project/cindy/)
 
 若你既想要多端接力，又希望用 SDK / MCP / Hub 把 Agent 接进 issue、Slack 与定时任务，Paseo 的可编程性更突出。
 

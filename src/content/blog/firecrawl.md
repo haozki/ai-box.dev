@@ -27,8 +27,8 @@ Firecrawl 是 [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)（�
 网页采集工具对比：
 
 - **交付 AI 数据**：Firecrawl，面向 RAG 与 LLM 的抓取 API/服务
-- **Python 抓取库**：[scrapling](/blog/scrapling/)，可 import、自适应选择器、自带隐身后端
-- **驱动浏览器**：[playwright](/blog/playwright/)、[stagehand](/blog/stagehand/)，偏控制浏览器而非交付清洗数据
+- **Python 抓取库**：[scrapling](/project/scrapling/)，可 import、自适应选择器、自带隐身后端
+- **驱动浏览器**：[playwright](/project/playwright/)、[stagehand](/project/stagehand/)，偏控制浏览器而非交付清洗数据
 
 如果你的目标是「把网站内容送进知识库或模型」，Firecrawl 省事程度最高；需要精细控制抓取逻辑则看 scrapling。
 

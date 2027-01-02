@@ -27,8 +27,8 @@ Ponytail 是 DietrichGebert 开源的 AI 编码行为约束规则集（MIT 许�
 「约束 AI 编码行为」的规则集里：
 
 - **阶梯式行为约束型**：Ponytail，以结构化七级阶梯 + 成组子技能呈现
-- **准则型**：[andrej-karpathy-skills](/blog/andrej-karpathy-skills/)，一份简洁的 CLAUDE.md 准则
-- **方法论型**：[superpower](/blog/superpower/)，用完整流程规范开发
+- **准则型**：[andrej-karpathy-skills](/project/andrej-karpathy-skills/)，一份简洁的 CLAUDE.md 准则
+- **方法论型**：[superpower](/project/superpower/)，用完整流程规范开发
 
  Ponytail 的定位是「落笔前的取舍约束」，不是代码生成器、Linter 或风格指南；设计理念为 "Lazy, not negligent"——能省则省，但安全绝不省。
 

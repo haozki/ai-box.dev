@@ -27,10 +27,10 @@ FastChat 是 LMSYS Org（UC Berkeley SkyLab 等）开源（Apache-2.0，约 39.5
 本地模型服务方案对比：
 
 - **FastChat**：老牌全栈平台，训练/服务/评测兼备，研究色彩浓
-- **[Ollama](/blog/ollama/) / [LocalAI](/blog/localai/)**：更聚焦「一键在本地跑模型」，部署与生态更轻量
+- **[Ollama](/project/ollama/) / [LocalAI](/project/localai/)**：更聚焦「一键在本地跑模型」，部署与生态更轻量
 - **vLLM / SGLang**：专注高性能推理吞吐，适合生产级 serving
 
-FastChat 的历史意义还在于孵化了 [Arena](/blog/arena/)（Chatbot Arena）与 Vicuna；三者同源，故在资料库中并存而不合并。其组织 [LMSYS](/blog/lmsys/) 另有独立条目。
+FastChat 的历史意义还在于孵化了 [Arena](/project/arena/)（Chatbot Arena）与 Vicuna；三者同源，故在资料库中并存而不合并。其组织 [LMSYS](/project/lmsys/) 另有独立条目。
 
 ## 快速上手
 
@@ -51,7 +51,7 @@ python3 -m fastchat.serve.cli --model-path lmsys/vicuna-7b-v1.5
 ## 使用建议
 
 - **研究/对比场景首选**：需要训练、评测与多模型混跑时，FastChat 的全栈能力仍很顺手
-- **纯本地推理可考虑更轻工具**：只求快速跑起一个模型，[Ollama](/blog/ollama/) 的安装与模型管理更省心
+- **纯本地推理可考虑更轻工具**：只求快速跑起一个模型，[Ollama](/project/ollama/) 的安装与模型管理更省心
 - **API 型模型统一入口**：借它把多家 API 收成 OpenAI 格式，方便做一致性测试
 
 ## 注意事项
@@ -62,7 +62,7 @@ python3 -m fastchat.serve.cli --model-path lmsys/vicuna-7b-v1.5
 
 ## 总结
 
-FastChat 是开源 LLM 史上的里程碑项目：Vicuna 与 Chatbot Arena 都从这里诞生，训练、服务、评测一条龙且提供 OpenAI 兼容接口。虽然组织重心已转向更新的推理引擎，它仍是理解本地模型服务架构与复现经典评测的极佳参考；新项目追求轻量部署可搭配 [Ollama](/blog/ollama/)，追求吞吐则看 SGLang / vLLM。
+FastChat 是开源 LLM 史上的里程碑项目：Vicuna 与 Chatbot Arena 都从这里诞生，训练、服务、评测一条龙且提供 OpenAI 兼容接口。虽然组织重心已转向更新的推理引擎，它仍是理解本地模型服务架构与复现经典评测的极佳参考；新项目追求轻量部署可搭配 [Ollama](/project/ollama/)，追求吞吐则看 SGLang / vLLM。
 
 ---
 

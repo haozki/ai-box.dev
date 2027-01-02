@@ -25,12 +25,12 @@ Orca 是 stablyai 开源的并行 Agent 开发环境（ADE，MIT，约 70.9K Sta
 
 ### 市场定位
 
-多 Agent 并行工作台里，[Paseo](/blog/paseo/)、[T3 Code](/blog/t3-code/)、[Cindy](/blog/cindy/) 都支持多路调度：
+多 Agent 并行工作台里，[Paseo](/project/paseo/)、[T3 Code](/project/t3-code/)、[Cindy](/project/cindy/) 都支持多路调度：
 
 - **Orca**：侧重「一条提示扇出多路 + 并排对比择优 + 移动伴侣遥控」
 - **Paseo / T3 Code**：更强调「多端同源的控制平面 + 可编程扩展」
 
-与 [Buzz](/blog/buzz/)、[Cherry Studio](/blog/cherry-studio/) 同属「多 Agent 工作台」形态，Orca 的核心标签是并行 worktree 调度与跨端遥控。
+与 [Buzz](/project/buzz/)、[Cherry Studio](/project/cherry-studio/) 同属「多 Agent 工作台」形态，Orca 的核心标签是并行 worktree 调度与跨端遥控。
 
 ## 快速上手
 

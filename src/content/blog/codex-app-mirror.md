@@ -28,9 +28,9 @@ Codex App Mirror 是 Wangnov 开源（MIT，约 3.6K Star，官网 codexapp.agen
 
 - **Codex App Mirror**：专注官方 Codex 桌面包的可校验镜像 + 增量更新源
 - **官方 Microsoft Store / OpenAI 静态地址**：一手来源、权威，但部分地区访问受限
-- **[Codex++](/blog/codex-plusplus/)**：同为 Codex 桌面周边配套，但属增强层而非分发层
+- **[Codex++](/project/codex-plusplus/)**：同为 Codex 桌面周边配套，但属增强层而非分发层
 
-与 [Codex](/blog/codex/) 是「官方应用 ↔ 安装包镜像」关系；同作者另有 Codex App Manager 与皮肤生态共用官网。
+与 [Codex](/project/codex/) 是「官方应用 ↔ 安装包镜像」关系；同作者另有 Codex App Manager 与皮肤生态共用官网。
 
 ## 快速上手
 
@@ -60,7 +60,7 @@ Apple Silicon Mac  https://codexapp.agentsmirror.com/latest/mac-arm64
 
 ## 总结
 
-Codex App Mirror 用「原样镜像 + 校验和 + 国内分流 + 增量更新」把 Codex 桌面应用的获取门槛降了下来，且边界清晰、不碰授权逻辑。对下载不便地区的 Codex 用户很实用；想要界面/供应商增强再看 [Codex++](/blog/codex-plusplus/)。
+Codex App Mirror 用「原样镜像 + 校验和 + 国内分流 + 增量更新」把 Codex 桌面应用的获取门槛降了下来，且边界清晰、不碰授权逻辑。对下载不便地区的 Codex 用户很实用；想要界面/供应商增强再看 [Codex++](/project/codex-plusplus/)。
 
 ---
 

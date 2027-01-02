@@ -28,8 +28,8 @@ Astro 是 withastro 开源的面向内容驱动网站的 Web 框架（约 63K St
 
 - **内容优先 + 岛屿架构**：Astro，博客、文档、营销页的最优解
 - **全功能应用框架**：Next.js、Nuxt，适合强交互的应用型站点
-- **传统组件框架**：[Ember.js](/blog/emberjs/)，面向长期维护的大型 SPA
-- **纯静态起步模板**：[HTML5 Boilerplate](/blog/html5-boilerplate/)，无框架绑定的骨架
+- **传统组件框架**：[Ember.js](/project/emberjs/)，面向长期维护的大型 SPA
+- **纯静态起步模板**：[HTML5 Boilerplate](/project/html5-boilerplate/)，无框架绑定的骨架
 
 如果你的站点以内容为主、交互为辅，Astro 的默认输出体积优势很难被超越。
 

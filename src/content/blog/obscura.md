@@ -27,9 +27,9 @@ Obscura 是 [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)（官�
 浏览器引擎对比：
 
 - **轻量无头引擎**：Obscura，替代 Chrome 运行时，主打资源与速度
-- **完整浏览器内核**：[ungoogled-chromium](/blog/ungoogled-chromium/)、[helium](/blog/helium/)，桌面日常使用
-- **整台桌面 Computer-Use**：[cua](/blog/cua/)，覆盖原生应用
-- **上层抓取应用**：[maigret](/blog/maigret/)，基于网页请求做账号排查
+- **完整浏览器内核**：[ungoogled-chromium](/project/ungoogled-chromium/)、[helium](/project/helium/)，桌面日常使用
+- **整台桌面 Computer-Use**：[cua](/project/cua/)，覆盖原生应用
+- **上层抓取应用**：[maigret](/project/maigret/)，基于网页请求做账号排查
 
 需要大规模并发渲染/抓取又想压住内存开销，Obscura 的 Rust 引擎很有吸引力。
 

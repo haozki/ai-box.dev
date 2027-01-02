@@ -28,8 +28,8 @@ Last30Days 是 mvanhorn 开源的多来源调研技能（MIT 许可，约 62K St
 研究类技能各有分工：
 
 - **实时社媒舆情型**：Last30Days，专做近 30 天多平台讨论与热度排序
-- **结构化深研型**：[deep-research-skills](/blog/deep-research-skills/)，先定大纲再逐节调查，适合成文报告
-- **搜索接口型**：[tavily-ai-skills](/blog/tavily-ai-skills/)，提供通用网页搜索与爬取能力
+- **结构化深研型**：[deep-research-skills](/project/deep-research-skills/)，先定大纲再逐节调查，适合成文报告
+- **搜索接口型**：[tavily-ai-skills](/project/tavily-ai-skills/)，提供通用网页搜索与爬取能力
 
 追「最近大家怎么说」用 Last30Days，写「系统研究报告」用 deep-research-skills，两者可互补。
 

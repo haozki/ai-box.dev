@@ -27,8 +27,8 @@ UI/UX Pro Max 是 nextlevelbuilder 开源的技能（约 93K Star，官网 uupm.
 设计类技能的三种取向：
 
 - **设计数据库型**：UI/UX Pro Max，靠丰富的风格/配色/UX 库给 AI 提供「选项」
-- **方向引导型**：[frontend-design](/blog/frontend-design/)，先定美学方向再实现
-- **品味参数型**：[taste-skill](/blog/taste-skill/)，用变体与参数控制设计质感
+- **方向引导型**：[frontend-design](/project/frontend-design/)，先定美学方向再实现
+- **品味参数型**：[taste-skill](/project/taste-skill/)，用变体与参数控制设计质感
 
 拿不准选什么风格配色、又希望覆盖多端技术栈时，UI/UX Pro Max 的库最全；想把单个页面做得出彩，frontend-design 更聚焦。
 

@@ -28,9 +28,9 @@ LiteLLM 是 Berri AI（Y Combinator W23）开源（约 59.2K Star，官网 litel
 模型网关 / 路由层对比：
 
 - **LiteLLM**：Python 库 + 自托管网关双形态，功能最全、生态最成熟
-- **[OpenRouter](/blog/openrouter/)**：托管式模型路由，免运维、按量计费，省去自己搭网关
-- **[AI SDK](/blog/ai-sdk/)**：TypeScript 侧的统一模型层，偏前端/全栈应用开发
-- **[omniroute](/blog/omniroute/)**、**[codex-router](/blog/codex-router/)**、**[freerouter](/blog/freerouter/)**：同类路由/中转，定位更聚焦
+- **[OpenRouter](/project/openrouter/)**：托管式模型路由，免运维、按量计费，省去自己搭网关
+- **[AI SDK](/project/ai-sdk/)**：TypeScript 侧的统一模型层，偏前端/全栈应用开发
+- **[omniroute](/project/omniroute/)**、**[codex-router](/project/codex-router/)**、**[freerouter](/project/freerouter/)**：同类路由/中转，定位更聚焦
 
 需要完全掌控数据、预算与密钥，且是 Python 技术栈，LiteLLM 是首选；不想运维网关则可看 OpenRouter。
 
@@ -74,7 +74,7 @@ litellm --model gpt-4o
 
 ## 总结
 
-LiteLLM 把「多模型统一接入 + 团队级 AI 网关治理」做成了 Python 生态最成熟的一站式方案，库与网关双形态覆盖了从个人脚本到企业平台的各种规模。对需要自托管、精细化控费与密钥管理的团队，它是当前最稳妥的选型；与 [FastAPI](/blog/fastapi/) 搭配还可承载自定义网关服务。
+LiteLLM 把「多模型统一接入 + 团队级 AI 网关治理」做成了 Python 生态最成熟的一站式方案，库与网关双形态覆盖了从个人脚本到企业平台的各种规模。对需要自托管、精细化控费与密钥管理的团队，它是当前最稳妥的选型；与 [FastAPI](/project/fastapi/) 搭配还可承载自定义网关服务。
 
 ---
 

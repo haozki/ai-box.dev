@@ -27,8 +27,8 @@ Scrapling 是 [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)（文档
 网页采集工具对比：
 
 - **可 import 的自适应抓取库**：Scrapling，偏「抓取 + 解析 + 隐身」
-- **面向 AI 的抓取服务**：[firecrawl](/blog/firecrawl/)，交付 Markdown/JSON API
-- **驱动浏览器**：[playwright](/blog/playwright/)、[browser-use](/blog/browser-use/)，偏控制而非解析
+- **面向 AI 的抓取服务**：[firecrawl](/project/firecrawl/)，交付 Markdown/JSON API
+- **驱动浏览器**：[playwright](/project/playwright/)、[browser-use](/project/browser-use/)，偏控制而非解析
 
 想要一个纯 Python、抗改版、能绕常见反爬的抓取库，Scrapling 的综合能力很突出。
 

@@ -27,9 +27,9 @@ Yeti 是 Foundation 出品的 CSS 优先、原生、零构建的布局与样式�
 前端框架对比：
 
 - **零构建、CSS 优先**：Yeti，渐进增强与现代 CSS 的结合
-- **生态最大**：[Bootstrap](/blog/bootstrap/)，组件与社区覆盖面第一
-- **属性式轻量**：[UIkit](/blog/uikit/)，声明式交互组件
-- **内容站点框架**：[Astro](/blog/astro/)，框架级方案而非纯 CSS
+- **生态最大**：[Bootstrap](/project/bootstrap/)，组件与社区覆盖面第一
+- **属性式轻量**：[UIkit](/project/uikit/)，声明式交互组件
+- **内容站点框架**：[Astro](/project/astro/)，框架级方案而非纯 CSS
 
 想要「链个 CSS 就能用、又能整体调设计」的框架，Yeti 代表了后构建时代的新方向。
 

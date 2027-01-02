@@ -24,13 +24,13 @@ Claude Code 是 Anthropic 推出的终端 AI 编码智能体（商业工具）�
 
 ### 市场定位
 
-终端编码 Agent 目前的主要对手包括 [Codex](/blog/codex/)、[OpenCode](/blog/opencode/)、[Pi](/blog/pi/) 等：
+终端编码 Agent 目前的主要对手包括 [Codex](/project/codex/)、[OpenCode](/project/opencode/)、[Pi](/project/pi/) 等：
 
 - **Claude Code**：强在大代码库理解与长任务执行，配套 checkpoint 安全网
 - **Codex**：与 ChatGPT 订阅整合、官方账号体系稳定
 - **OpenCode / Pi**：开源、模型不限、可扩展性强
 
-Claude Code 更适合愿意为稳定工程质量付费、处理复杂重构的开发者；若偏好开源与多模型自由切换，可以看 [OpenCode](/blog/opencode/)。围绕它做多智能体编排的还有 [oh-my-claudecode](/blog/oh-my-claudecode/)。
+Claude Code 更适合愿意为稳定工程质量付费、处理复杂重构的开发者；若偏好开源与多模型自由切换，可以看 [OpenCode](/project/opencode/)。围绕它做多智能体编排的还有 [oh-my-claudecode](/project/oh-my-claudecode/)。
 
 ## 快速上手
 
@@ -63,7 +63,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 
 ## 总结
 
-Claude Code 代表了终端编码 Agent「理解全局、自主闭环、可安全回滚」的成熟形态。对处理复杂工程任务的中高级开发者来说，它是目前最省心的选择之一；预算敏感或需要模型自由的话，可对比 [Codex](/blog/codex/) 与 [OpenCode](/blog/opencode/)。
+Claude Code 代表了终端编码 Agent「理解全局、自主闭环、可安全回滚」的成熟形态。对处理复杂工程任务的中高级开发者来说，它是目前最省心的选择之一；预算敏感或需要模型自由的话，可对比 [Codex](/project/codex/) 与 [OpenCode](/project/opencode/)。
 
 ---
 

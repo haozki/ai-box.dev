@@ -27,8 +27,8 @@ WeWrite 是 oaker-io 开源的公众号全流程技能（约 2.5K Star，官网 
 公众号类技能对比：
 
 - **热点驱动全流程型**：WeWrite，强调从热点抓取起步并直推草稿箱
-- **环节细分套件型**：[wechat-article-skills](/blog/wechat-article-skills/)（9 个子技能）、[baoyu-skills](/blog/baoyu-skills/)（创作+效率合集）
-- **排版专精型**：[xiaohu-wechat-format](/blog/xiaohu-wechat-format/)、[humanizer-zh](/blog/humanizer-zh/)（去 AI 味）
+- **环节细分套件型**：[wechat-article-skills](/project/wechat-article-skills/)（9 个子技能）、[baoyu-skills](/project/baoyu-skills/)（创作+效率合集）
+- **排版专精型**：[xiaohu-wechat-format](/project/xiaohu-wechat-format/)、[humanizer-zh](/project/humanizer-zh/)（去 AI 味）
 
 想让 AI 从「今天写什么」一路管到「进草稿箱」，WeWrite 最一气呵成；想逐环节精调或只做排版，另两者更灵活。
 
@@ -53,7 +53,7 @@ Agent 会按流程依次完成热点检索、选题、成文、配图与排版�
 
 - **先配好微信凭据**：草稿箱推送依赖授权，提前验证避免最后一步卡住
 - **选题后人工确认**：热点自动选题快，但账号定位与观点仍需你把关
-- **发布前过一遍去 AI 味**：可接 [humanizer-zh](/blog/humanizer-zh/) 润色，减少模板腔
+- **发布前过一遍去 AI 味**：可接 [humanizer-zh](/project/humanizer-zh/) 润色，减少模板腔
 
 ## 注意事项
 

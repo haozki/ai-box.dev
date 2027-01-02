@@ -27,9 +27,9 @@ Stable Diffusion Online 是免安装的网页版 Stable Diffusion 图像生成�
 SD 使用方式对比：
 
 - **托管在线、零配置**：Stable Diffusion Online，最省事的浏览器出图
-- **中文模型社区 + 在线训练 LoRA**：[LiblibAI](/blog/liblibai/)，模型与工作流更丰富
-- **本地表单式前端**：[Stable Diffusion WebUI](/blog/stable-diffusion-webui/)，完全自控、可装 LoRA
-- **本地节点式前端**：[ComfyUI](/blog/comfyui/)，复杂可复现流水线
+- **中文模型社区 + 在线训练 LoRA**：[LiblibAI](/project/liblibai/)，模型与工作流更丰富
+- **本地表单式前端**：[Stable Diffusion WebUI](/project/stable-diffusion-webui/)，完全自控、可装 LoRA
+- **本地节点式前端**：[ComfyUI](/project/comfyui/)，复杂可复现流水线
 
 只想快速出几张图、不想折腾环境，这类在线服务最合适；要深度定制模型与工作流则回到本地方案。
 
@@ -51,12 +51,12 @@ SD 使用方式对比：
 
 - 闭源商业工具，无开源仓库；**非 Stability AI 官方产品或关联服务**
 - 站名相近的 `stable-diffusion-web.com`（带连字符）是另一站点，注意区分
-- 与 [Stable Diffusion](/blog/stable-diffusion/)、[Stable Diffusion WebUI](/blog/stable-diffusion-webui/) 的区别是「托管在线」与「本地运行」
+- 与 [Stable Diffusion](/project/stable-diffusion/)、[Stable Diffusion WebUI](/project/stable-diffusion-webui/) 的区别是「托管在线」与「本地运行」
 - 依赖服务端算力，高峰期速度、免费额度与排队情况以站点实时策略为准
 
 ## 总结
 
-Stable Diffusion Online 把 SDXL 出图压缩成「打开网页、填一句话」，免配置、带提示词库，是本地方案之外最省心的轻量入口。适合快速验证想法或偶尔出图，需要精细控制时再转向 [ComfyUI](/blog/comfyui/)。
+Stable Diffusion Online 把 SDXL 出图压缩成「打开网页、填一句话」，免配置、带提示词库，是本地方案之外最省心的轻量入口。适合快速验证想法或偶尔出图，需要精细控制时再转向 [ComfyUI](/project/comfyui/)。
 
 ---
 

@@ -9,7 +9,7 @@ tags: ["AI", "模型数据库", "LLM", "TypeScript", "开源"]
 icon: "/icons/models-dev.png"
 ---
 
-做模型选型或成本核算时，最费劲的往往是「挨个抄各家官网的价格和能力表」。Models.dev 把这件事做成了开源结构化数据：用统一字段记录上百家模型的上下文、模态、能力与每百万 token 价格，一条 `curl` 就能拿到完整 JSON，而且模型 ID 直接和 [AI SDK](/blog/ai-sdk/) 对齐。
+做模型选型或成本核算时，最费劲的往往是「挨个抄各家官网的价格和能力表」。Models.dev 把这件事做成了开源结构化数据：用统一字段记录上百家模型的上下文、模态、能力与每百万 token 价格，一条 `curl` 就能拿到完整 JSON，而且模型 ID 直接和 [AI SDK](/project/ai-sdk/) 对齐。
 
 ## 什么是 Models.dev？
 
@@ -28,8 +28,8 @@ Models.dev 是 Anomaly（anomalyco，原 sst）开源（MIT，约 6.8K Star，�
 模型信息源对比：
 
 - **Models.dev**：只收「规格与定价元数据」，机器可读、面向选型与成本核算
-- **[Hugging Face](/blog/hugging-face/) / [ModelScope](/blog/modelscope/)**：托管模型权重本身，侧重下载与推理
-- **[OpenRouter](/blog/openrouter/)**：可实际调用的路由网关，价格信息附带于调用入口
+- **[Hugging Face](/project/hugging-face/) / [ModelScope](/project/modelscope/)**：托管模型权重本身，侧重下载与推理
+- **[OpenRouter](/project/openrouter/)**：可实际调用的路由网关，价格信息附带于调用入口
 
 定位清晰：Models.dev 不是模型市场，而是「模型参数与价格的开放目录」；OpenCode 内部即以它作为模型目录，二者同属 Anomaly。
 
@@ -63,7 +63,7 @@ curl https://models.dev/logos/anthropic.svg
 
 ## 总结
 
-Models.dev 把散落各家官网的模型规格与价格收敛成一份机器可读的开放数据，让「比较模型」和「算成本」第一次有了统一接口。做 AI 应用选型、预算核算或想让代码里的模型 ID 有个权威来源，它都是很实用的基础设施；与 [AI SDK](/blog/ai-sdk/)、[OpenRouter](/blog/openrouter/) 搭配尤其顺。
+Models.dev 把散落各家官网的模型规格与价格收敛成一份机器可读的开放数据，让「比较模型」和「算成本」第一次有了统一接口。做 AI 应用选型、预算核算或想让代码里的模型 ID 有个权威来源，它都是很实用的基础设施；与 [AI SDK](/project/ai-sdk/)、[OpenRouter](/project/openrouter/) 搭配尤其顺。
 
 ---
 

@@ -27,8 +27,8 @@ Sub-Store 是 [sub-store-org/Sub-Store](https://github.com/sub-store-org/Sub-Sto
 订阅处理工具对比：
 
 - **订阅管理与节点处理**：Sub-Store
-- **纯订阅转换（前端）**：[sub-web](/blog/sub-web/)、[subconverter](/blog/subconverter/)
-- **内置 Sub-Store 的客户端**：[clashparty](/blog/clashparty/)
+- **纯订阅转换（前端）**：[sub-web](/project/sub-web/)、[subconverter](/project/subconverter/)
+- **内置 Sub-Store 的客户端**：[clashparty](/project/clashparty/)
 
 需要「长期管理多份订阅、精细加工节点」而非一次性转换，Sub-Store 更对路。
 

@@ -27,9 +27,9 @@ ComfyUI 是 Comfy-Org 维护的开源 AI 图像生成前端（约 130.9K Star，
 本地 SD 前端横向对比：
 
 - **节点式、最灵活**：ComfyUI，适合复杂流程与批量生产
-- **表单式、上手最快**：[Stable Diffusion WebUI](/blog/stable-diffusion-webui/)（AUTOMATIC1111），用户基数最大，插件多
-- **在线托管、免显卡**：[LiblibAI](/blog/liblibai/) 与 [Stable Diffusion Online](/blog/stablediffusionweb/)，浏览器直接用
-- **节点式商业平台**：[LibTV](/blog/libtv/)，把节点画布延伸到视频与团队协作
+- **表单式、上手最快**：[Stable Diffusion WebUI](/project/stable-diffusion-webui/)（AUTOMATIC1111），用户基数最大，插件多
+- **在线托管、免显卡**：[LiblibAI](/project/liblibai/) 与 [Stable Diffusion Online](/project/stablediffusionweb/)，浏览器直接用
+- **节点式商业平台**：[LibTV](/project/libtv/)，把节点画布延伸到视频与团队协作
 
 如果你需要把生成流程沉淀成可复用的资产，ComfyUI 是这批工具里最值得投入学习成本的一个。
 
@@ -65,7 +65,7 @@ python main.py
 
 ## 注意事项
 
-- 节点自由度高的代价是**学习曲线较陡**，纯新手建议先用 [Stable Diffusion WebUI](/blog/stable-diffusion-webui/) 熟悉基本概念
+- 节点自由度高的代价是**学习曲线较陡**，纯新手建议先用 [Stable Diffusion WebUI](/project/stable-diffusion-webui/) 熟悉基本概念
 - 模型权重需自行从 Hugging Face 等渠道下载并放对目录，ComfyUI 本体不含模型
 - 自定义节点来源复杂，安装第三方插件前留意其维护状态与安全性
 - GPL-3.0 许可，商用集成时需评估合规要求

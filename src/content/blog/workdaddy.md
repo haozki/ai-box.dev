@@ -27,8 +27,8 @@ WorkDaddy 是 babygoton 开源（AGPL-3.0，约 1.2K Star，官网 workdaddy.dev
 WorkBuddy 生态增强对比：
 
 - **WorkDaddy**：CDP 注入式功能增强，侧重会话续接、免打扰与自动签到
-- **[workbuddy-switch](/blog/workbuddy-switch/)**：Tauri 账号库管理，侧重四端账号切换与用量监控
-- **[kiro-account-manager](/blog/kiro-account-manager/)**：同类多账号本地管理，但面向 Kiro IDE
+- **[workbuddy-switch](/project/workbuddy-switch/)**：Tauri 账号库管理，侧重四端账号切换与用量监控
+- **[kiro-account-manager](/project/kiro-account-manager/)**：同类多账号本地管理，但面向 Kiro IDE
 
 同为 WorkBuddy 多账号，workbuddy-switch 偏「账号与用量管理」、WorkDaddy 偏「客户端功能增强与自动化」，可按需组合。
 
@@ -64,7 +64,7 @@ bash scripts/relaunch-with-cdp.sh   # 以调试模式启动客户端（端口 92
 
 ## 总结
 
-WorkDaddy 用零侵入 CDP 注入给 WorkBuddy 桌面端补上了多账号独立备份、会话迁移与自动续接、免打扰长任务和自动签到等实用增强。它与 [workbuddy-switch](/blog/workbuddy-switch/) 侧重不同、可互补；由于涉及本地凭据与自动操作，使用前务必备份并评估账号安全与 AGPL 许可。
+WorkDaddy 用零侵入 CDP 注入给 WorkBuddy 桌面端补上了多账号独立备份、会话迁移与自动续接、免打扰长任务和自动签到等实用增强。它与 [workbuddy-switch](/project/workbuddy-switch/) 侧重不同、可互补；由于涉及本地凭据与自动操作，使用前务必备份并评估账号安全与 AGPL 许可。
 
 ---
 

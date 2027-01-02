@@ -13,7 +13,7 @@ icon: "/icons/bootstrap-admin-template.png"
 
 ## 什么是 Bootstrap-Admin-Template？
 
-Bootstrap-Admin-Template 是 puikinsh（Colorlib）维护的免费后台管理模板，产品名 Metis（约 2.8K Star，MIT，预览地址 preview.colorlib.com/theme/metis）。它基于 Bootstrap 5.3 + Alpine.js + Vite 的现代技术栈，提供仪表盘、表单、表格、图表、登录页等成套页面与组件，内置 [Chart.js](/blog/chartjs/) 图表与 Bootstrap Icons 图标，并将字体、图表与高亮等资源全部自托管，支持离线运行与严格 CSP。
+Bootstrap-Admin-Template 是 puikinsh（Colorlib）维护的免费后台管理模板，产品名 Metis（约 2.8K Star，MIT，预览地址 preview.colorlib.com/theme/metis）。它基于 Bootstrap 5.3 + Alpine.js + Vite 的现代技术栈，提供仪表盘、表单、表格、图表、登录页等成套页面与组件，内置 [Chart.js](/project/chartjs/) 图表与 Bootstrap Icons 图标，并将字体、图表与高亮等资源全部自托管，支持离线运行与严格 CSP。
 
 ### 核心优势
 
@@ -28,7 +28,7 @@ Bootstrap-Admin-Template 是 puikinsh（Colorlib）维护的免费后台管理�
 
 - **Bootstrap 5 + 自托管**：Bootstrap-Admin-Template（Metis），适合内网与严格 CSP 场景
 - **功能最全的老牌方案**：AdminLTE（同为 Colorlib 出品但是不同项目），社区更大
-- **组件拼装**：直接用 [Bootstrap](/blog/bootstrap/) 组件自行搭建，自由度最高
+- **组件拼装**：直接用 [Bootstrap](/project/bootstrap/) 组件自行搭建，自由度最高
 - **其他后台框架**：Ant Design Pro、Element Plus Admin 等，绑定特定组件库
 
 想基于 Bootstrap 生态快速起后台，Metis 是轻量且现代的起点。
@@ -48,7 +48,7 @@ Vite 开发服务器启动后，浏览器即可浏览并修改成套后台页面
 
 ### 二次开发
 
-页面即模板：直接改对应 HTML/JS 文件；图表换数据源接 [Chart.js](/blog/chartjs/) 配置；需要新页面时复制结构最接近的现有页面改造。
+页面即模板：直接改对应 HTML/JS 文件；图表换数据源接 [Chart.js](/project/chartjs/) 配置；需要新页面时复制结构最接近的现有页面改造。
 
 ## 使用建议
 

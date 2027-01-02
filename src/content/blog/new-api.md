@@ -20,7 +20,7 @@ New API 是 QuantumNous（原 Calcium-Ion）开源（AGPL-3.0，约 48K Star，�
 1. **多协议互转**：OpenAI ⇄ Claude、OpenAI → Gemini、Gemini → OpenAI，老客户端也能调新模型
 2. **智能渠道路由**：加权随机、失败自动重试、用户级模型限流与可视化看板
 3. **计费与配额**：对接易支付 / Stripe，支持按请求、按用量、缓存命中计费，覆盖主流国内外模型
-4. **生态兼容**：兼容原 One API 数据库，支持 Midjourney-Proxy、Suno-API、[Dify](/blog/dify/)、Rerank 与多语言界面
+4. **生态兼容**：兼容原 One API 数据库，支持 Midjourney-Proxy、Suno-API、[Dify](/project/dify/)、Rerank 与多语言界面
 5. **统一登录与令牌管控**：Discord / LinuxDO / Telegram / OIDC 登录，令牌分组与模型限制
 
 ### 市场定位
@@ -28,8 +28,8 @@ New API 是 QuantumNous（原 Calcium-Ion）开源（AGPL-3.0，约 48K Star，�
 LLM 网关对比：
 
 - **New API**：开源自托管、多协议互转、计费与多用户管理完整，密钥数据自己掌控
-- **[OpenRouter](/blog/openrouter/)**：托管型商业网关，免运维、按量透传原价
-- **[LiteLLM](/blog/litellm/)**：Python 库 + 网关双形态，偏工程集成与预算治理
+- **[OpenRouter](/project/openrouter/)**：托管型商业网关，免运维、按量透传原价
+- **[LiteLLM](/project/litellm/)**：Python 库 + 网关双形态，偏工程集成与预算治理
 
 要完全掌握密钥与数据、又需要计费和多协议互转，New API 是国内自托管场景的热门选择；不想运维则看 OpenRouter。
 
@@ -63,7 +63,7 @@ docker run --name new-api -d --restart always \
 
 ## 总结
 
-New API 把「多模型聚合 + 协议互转 + 渠道路由 + 计费管控」做成了一套可私有部署的完整网关，特别适合需要自己掌管密钥、给团队统一发额度并让旧应用兼容新模型的场景。它与免运维的 [OpenRouter](/blog/openrouter/)、偏 Python 工程集成的 [LiteLLM](/blog/litellm/) 构成三条清晰路线；采用前记得留意 AGPL 许可义务。
+New API 把「多模型聚合 + 协议互转 + 渠道路由 + 计费管控」做成了一套可私有部署的完整网关，特别适合需要自己掌管密钥、给团队统一发额度并让旧应用兼容新模型的场景。它与免运维的 [OpenRouter](/project/openrouter/)、偏 Python 工程集成的 [LiteLLM](/project/litellm/) 构成三条清晰路线；采用前记得留意 AGPL 许可义务。
 
 ---
 

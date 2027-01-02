@@ -29,7 +29,7 @@ Highlight.js 是 highlightjs 组织维护的语法高亮库（约 25K Star，BSD
 - **自动检测、语言最全**：Highlight.js，通用文档站首选
 - **正则驱动、主题多**：Prism.js，插件生态丰富
 - **Shiki**：基于 VS Code 语法定义，色彩最精确但偏构建侧
-- **中文排版搭配**：代码高亮常与 [typo.css](/blog/typo-css/) 一并使用
+- **中文排版搭配**：代码高亮常与 [typo.css](/project/typo-css/) 一并使用
 
 追求「引入即用 + 什么代码都认识」，Highlight.js 的平衡点最好。
 

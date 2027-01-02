@@ -25,7 +25,7 @@ GitHub Copilot 是 GitHub（微软旗下）推出的商业 AI 编程助手，以
 
 ### 市场定位
 
-IDE 插件型助手里，[Fitten Code](/blog/fitten-code/) 主打国产自研与毫秒响应，[CodeGeeX](/blog/codegeex/) 开源可翻译，而 Copilot 的护城河是：
+IDE 插件型助手里，[Fitten Code](/project/fitten-code/) 主打国产自研与毫秒响应，[CodeGeeX](/project/codegeex/) 开源可翻译，而 Copilot 的护城河是：
 
 - **生态最完整**：从 IDE 到 GitHub 网页、PR 审查、Actions 一条龙
 - **企业合规成熟**：面向团队与企业的管理、策略与审计能力完善

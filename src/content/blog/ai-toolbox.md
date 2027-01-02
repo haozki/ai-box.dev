@@ -28,8 +28,8 @@ AI Toolbox 是 coulsontl 开源（MIT，约 1.7K Star）的跨平台桌面应用
 AI 编程助手配置管理对比：
 
 - **AI Toolbox**：覆盖 7 类助手 + 内置代理网关 + MCP/Skills 管理，功能最综合
-- **[cc-switch](/blog/cc-switch/)**：桌面应用，聚焦 Claude Code 单一生态，无代理网关
-- **[cc-switch-cli](/blog/cc-switch-cli/)**：cc-switch 的命令行/TUI 版，适合脚本与无 GUI 环境
+- **[cc-switch](/project/cc-switch/)**：桌面应用，聚焦 Claude Code 单一生态，无代理网关
+- **[cc-switch-cli](/project/cc-switch-cli/)**：cc-switch 的命令行/TUI 版，适合脚本与无 GUI 环境
 
 要跨多助手统管并需要代理网关，AI Toolbox 更全面；只管 Claude Code 且喜欢轻量可看 cc-switch 系列。
 
@@ -65,7 +65,7 @@ scoop install ai-toolbox/ai-toolbox
 
 ## 总结
 
-AI Toolbox 把「多 AI 编程助手配置混乱」这个现实痛点一次性理顺：统管 7 类工具、内置代理网关、兼顾 MCP/Skills 与多端同步。对同时维护多个编码 Agent 的开发者，它比逐个改配置文件省心太多；单一生态轻量需求则可看 [cc-switch](/blog/cc-switch/)。
+AI Toolbox 把「多 AI 编程助手配置混乱」这个现实痛点一次性理顺：统管 7 类工具、内置代理网关、兼顾 MCP/Skills 与多端同步。对同时维护多个编码 Agent 的开发者，它比逐个改配置文件省心太多；单一生态轻量需求则可看 [cc-switch](/project/cc-switch/)。
 
 ---
 

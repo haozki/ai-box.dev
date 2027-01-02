@@ -28,7 +28,7 @@ Knap 是 Obsidian 官方（obsidianmd）开源（MIT，约 631 Star，官网 kna
 
 - **Knap**：安全受限、专为 Markdown 笔记设计，宿主授权能力
 - **Jinja / Handlebars / EJS**：通用模板引擎，能力更强但需信任模板来源
-- **[Summarize](/blog/summarize/)**、**[MarkItDown](/blog/markitdown/)**：同属 Markdown 内容处理层，方向是摘要与转换而非模板渲染
+- **[Summarize](/project/summarize/)**、**[MarkItDown](/project/markitdown/)**：同属 Markdown 内容处理层，方向是摘要与转换而非模板渲染
 
 要安全地让用户自定义笔记模板（如剪藏、导入），Knap 的沙箱化设计很合适。
 
@@ -69,7 +69,7 @@ const engine = createEngine({ filters: standardFilters });
 
 ## 总结
 
-Knap 用「AST 解释 + 无 eval」把 Markdown 模板渲染做得安全又克制，且已在 Obsidian 官方产品里经实战检验。做剪藏、导入或任何「让用户写模板生成笔记」的场景，它是比通用模板引擎更稳妥的选择；与 [MarkItDown](/blog/markitdown/)、[Summarize](/blog/summarize/) 一起构成了 Markdown 内容处理的实用工具集。
+Knap 用「AST 解释 + 无 eval」把 Markdown 模板渲染做得安全又克制，且已在 Obsidian 官方产品里经实战检验。做剪藏、导入或任何「让用户写模板生成笔记」的场景，它是比通用模板引擎更稳妥的选择；与 [MarkItDown](/project/markitdown/)、[Summarize](/project/summarize/) 一起构成了 Markdown 内容处理的实用工具集。
 
 ---
 

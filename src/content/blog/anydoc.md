@@ -28,8 +28,8 @@ anydoc 是 Firecrawl 开源（MIT，约 21.7K Star，文档页 firecrawl.github.
 文档转 Markdown 工具对比：
 
 - **anydoc**：纯 Rust、统一模型、格式覆盖广、多形态分发，快且一致
-- **[MarkItDown](/blog/markitdown/)**：微软出品、Python 生态、同样面向 AI 消费文档
-- **[Firecrawl](/blog/firecrawl/)**：偏网页抓取与结构化，anydoc 是其 Parse 的文档底层
+- **[MarkItDown](/project/markitdown/)**：微软出品、Python 生态、同样面向 AI 消费文档
+- **[Firecrawl](/project/firecrawl/)**：偏网页抓取与结构化，anydoc 是其 Parse 的文档底层
 
 本地批量转办公文档喂 AI，anydoc 的速度与一致性很能打；扫描件需 OCR 时可选用其云端 Firecrawl Parse。
 
@@ -67,7 +67,7 @@ npx @firecrawl/anydoc scan.pdf --ocr hosted     # 扫描页走云端 OCR
 
 ## 总结
 
-anydoc 用「统一文档模型 + 纯 Rust」把办公文档转 Markdown 做得又快又一致，五种形态覆盖了从命令行到 Agent Skill 的各种用法。它是给 LLM/RAG 准备文档输入的优质底座，与 [MarkItDown](/blog/markitdown/) 可按语言生态与一致性需求取舍；网页抓取则交给 [Firecrawl](/blog/firecrawl/)。
+anydoc 用「统一文档模型 + 纯 Rust」把办公文档转 Markdown 做得又快又一致，五种形态覆盖了从命令行到 Agent Skill 的各种用法。它是给 LLM/RAG 准备文档输入的优质底座，与 [MarkItDown](/project/markitdown/) 可按语言生态与一致性需求取舍；网页抓取则交给 [Firecrawl](/project/firecrawl/)。
 
 ---
 

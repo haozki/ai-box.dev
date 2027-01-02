@@ -27,8 +27,8 @@ awesome-agent-skills 是 [VoltAgent/awesome-agent-skills](https://github.com/Vol
 技能清单对比：
 
 - **跨助手宽覆盖**：awesome-agent-skills，官方 + 社区、按提供方与语言分节
-- **聚焦 Claude 且随仓带技能文件**：[awesome-claude-skills](/blog/awesome-claude-skills/)
-- **OpenClaw 生态策展**：[clawskills-sh](/blog/clawskills-sh/)、[clawhub-ai](/blog/clawhub-ai/)
+- **聚焦 Claude 且随仓带技能文件**：[awesome-claude-skills](/project/awesome-claude-skills/)
+- **OpenClaw 生态策展**：[clawskills-sh](/project/clawskills-sh/)、[clawhub-ai](/project/clawhub-ai/)
 
 如果你用多款编码助手、想横向挑技能，这份清单的覆盖面与路径对照最实用。
 

@@ -27,8 +27,8 @@ Taste Skill 是 Leonxlnx 开源的技能（约 45.9K Star，官网 tasteskill.de
 前端设计类技能各有侧重：
 
 - **品味约束型**：Taste Skill，用风格变体与参数控制设计质感
-- **美学方向引导型**：[frontend-design](/blog/frontend-design/)，实现前先定美学方向
-- **风格数据库型**：[ui-ux-pro-max](/blog/ui-ux-pro-max/)，提供 67 种 UI 风格与海量配色字体配对
+- **美学方向引导型**：[frontend-design](/project/frontend-design/)，实现前先定美学方向
+- **风格数据库型**：[ui-ux-pro-max](/project/ui-ux-pro-max/)，提供 67 种 UI 风格与海量配色字体配对
 
 想给 AI 的界面「提品味」且希望参数化微调，Taste Skill 直接；想要成套风格与行业配色参考，ui-ux-pro-max 素材更丰富。
 
@@ -53,7 +53,7 @@ Agent 会依风格约束调整间距节奏、排版比例与交互细节。
 
 - **先选风格变体**：极简、粗野主义等方向差异很大，先定调再调参
 - **用参数匹配产品**：后台类降低动效与方差、提高信息密度；品牌页可反过来
-- **与工程规范配合**：品味管视觉，[agent-skills](/blog/agent-skills/) 管 React 工程正确性，两者互补
+- **与工程规范配合**：品味管视觉，[agent-skills](/project/agent-skills/) 管 React 工程正确性，两者互补
 
 ## 注意事项
 

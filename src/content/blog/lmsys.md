@@ -13,7 +13,7 @@ icon: "/icons/lmsys.png"
 
 ## 什么是 LMSYS Org？
 
-LMSYS Org（Large Model Systems Organization，官网 lmsys.org，2023 年成立）由 UC Berkeley SkyLab 等高校研究者共建，专注开放、可扩展的大模型与系统。它孵化了开源聊天模型 Vicuna、LLM 训练/服务/评测平台 [FastChat](/blog/fastchat/)、高性能推理引擎 SGLang（已迁至独立组织 `sgl-project`）、路由框架 RouteLLM，并产出 [Chatbot Arena](/blog/arena/)、MT-Bench、LMSYS-Chat-1M 百万真实对话等评测与数据集。成果广泛用于模型训练、推理部署与横向评测，旗舰仓库为 `lm-sys/FastChat`（约 39.5K Star，Apache-2.0）。
+LMSYS Org（Large Model Systems Organization，官网 lmsys.org，2023 年成立）由 UC Berkeley SkyLab 等高校研究者共建，专注开放、可扩展的大模型与系统。它孵化了开源聊天模型 Vicuna、LLM 训练/服务/评测平台 [FastChat](/project/fastchat/)、高性能推理引擎 SGLang（已迁至独立组织 `sgl-project`）、路由框架 RouteLLM，并产出 [Chatbot Arena](/project/arena/)、MT-Bench、LMSYS-Chat-1M 百万真实对话等评测与数据集。成果广泛用于模型训练、推理部署与横向评测，旗舰仓库为 `lm-sys/FastChat`（约 39.5K Star，Apache-2.0）。
 
 ### 核心优势
 
@@ -30,7 +30,7 @@ LMSYS Org（Large Model Systems Organization，官网 lmsys.org，2023 年成立
 - **Hugging Face**：社区与模型/数据集托管平台，生态规模最大
 - **其他高校实验室**：多聚焦单一方向，少有像 LMSYS 这样贯穿模型、系统与评测的完整矩阵
 
-资料库中 [FastChat](/blog/fastchat/)、[Arena](/blog/arena/) 与 LMSYS 是「平台 / 产品 / 组织」关系，故并存不合并；另需注意 [OpenLM](/blog/openlm/) 的「Chatbot Arena+」榜单虽同名但非同源。
+资料库中 [FastChat](/project/fastchat/)、[Arena](/project/arena/) 与 LMSYS 是「平台 / 产品 / 组织」关系，故并存不合并；另需注意 [OpenLM](/project/openlm/) 的「Chatbot Arena+」榜单虽同名但非同源。
 
 ## 快速上手
 
@@ -57,7 +57,7 @@ python -m fastchat.serve.cli --model-path lmsys/vicuna-7b-v1.5
 
 ## 总结
 
-LMSYS Org 以「开放模型 + 开放系统 + 开放评测」重塑了大模型的研究范式：Vicuna 让开源聊天模型有了标杆，FastChat 提供了全栈基础设施，Chatbot Arena 则成了衡量模型的公共擂台。理解这条脉络，基本就理解了近两年开源 LLM 生态的主线；具体动手可从 [FastChat](/blog/fastchat/) 或 [Arena](/blog/arena/) 进入。
+LMSYS Org 以「开放模型 + 开放系统 + 开放评测」重塑了大模型的研究范式：Vicuna 让开源聊天模型有了标杆，FastChat 提供了全栈基础设施，Chatbot Arena 则成了衡量模型的公共擂台。理解这条脉络，基本就理解了近两年开源 LLM 生态的主线；具体动手可从 [FastChat](/project/fastchat/) 或 [Arena](/project/arena/) 进入。
 
 ---
 

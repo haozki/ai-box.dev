@@ -27,8 +27,8 @@ Oil Visual 是 oil-oil 开源的配图技能（MIT 许可，官网 oiloil.org）
 「给 Agent 定死画风」的技能有几条路线：
 
 - **单一成品风格型**：Oil Visual，只覆盖一种墨线风格，交付物是配图本身
-- **宽风格编号库型**：[handraw-style](/blog/handraw-style/)，372 种风格、产出提示词交由生图模型
-- **确定性排版型**：[screenshot-infographic-skill](/blog/screenshot-infographic-skill/)，HTML/CSS 出图、零模型费用
+- **宽风格编号库型**：[handraw-style](/project/handraw-style/)，372 种风格、产出提示词交由生图模型
+- **确定性排版型**：[screenshot-infographic-skill](/project/screenshot-infographic-skill/)，HTML/CSS 出图、零模型费用
 
 想要「整篇配图调性统一、拿来即用」，Oil Visual 省心；要挑选多种画风或零成本确定性出图，看后两者。
 

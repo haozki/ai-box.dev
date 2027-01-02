@@ -31,7 +31,7 @@ Python Web 框架对比：
 - **Django / Django REST**：大而全、自带 ORM 与后台，适合传统全栈 Web
 - **Flask**：轻量灵活，但校验、异步与文档都要自己搭插件
 
-做模型服务、网关或数据接口，FastAPI 几乎是目前 Python 生态的默认起点；与 [LiteLLM](/blog/litellm/) 叠用时，用 FastAPI 承载自定义网关服务是常见组合。
+做模型服务、网关或数据接口，FastAPI 几乎是目前 Python 生态的默认起点；与 [LiteLLM](/project/litellm/) 叠用时，用 FastAPI 承载自定义网关服务是常见组合。
 
 ## 快速上手
 

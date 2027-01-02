@@ -28,10 +28,10 @@ Strata 是 Niko Veit（Niko1221）开源（MIT，约 72.6K Star，2026-09 建仓
 本地推理引擎对比：
 
 - **Strata**：分层加载 + 桌面工作台 + 兼容 Claude/Codex，主打「消费级硬件跑大模型并接编码工具」
-- **[Ollama](/blog/ollama/)**：CLI 极简、模型库与 Agent 生态最广
-- **[LocalAI](/blog/localai/)**：多模态与广泛 drop-in API 兼容，无需 GPU 可跑
+- **[Ollama](/project/ollama/)**：CLI 极简、模型库与 Agent 生态最广
+- **[LocalAI](/project/localai/)**：多模态与广泛 drop-in API 兼容，无需 GPU 可跑
 
-三者解决同一层问题（模型在哪跑），Strata 的差异点是显存分级卸载与自带桌面工作台；[E2B](/blog/e2b/) 则是 Agent 代码执行沙箱，属另一层。
+三者解决同一层问题（模型在哪跑），Strata 的差异点是显存分级卸载与自带桌面工作台；[E2B](/project/e2b/) 则是 Agent 代码执行沙箱，属另一层。
 
 ## 快速上手
 
@@ -73,7 +73,7 @@ strata connect    # 查看接入编码工具的配置说明
 
 ## 总结
 
-Strata 用「显存 + 内存 + SSD 分层加载」巧妙绕开了消费级硬件的显存瓶颈，再以桌面/终端双形态与 OpenAI/Anthropic 兼容接口把本地模型直接接进编码工作流。对显卡有限又想在本地跑大模型、且希望 Claude Code / Codex 用本地后端的开发者，它是非常有针对性的选择；与更极简的 [Ollama](/blog/ollama/) 可按硬件与需求取舍。
+Strata 用「显存 + 内存 + SSD 分层加载」巧妙绕开了消费级硬件的显存瓶颈，再以桌面/终端双形态与 OpenAI/Anthropic 兼容接口把本地模型直接接进编码工作流。对显卡有限又想在本地跑大模型、且希望 Claude Code / Codex 用本地后端的开发者，它是非常有针对性的选择；与更极简的 [Ollama](/project/ollama/) 可按硬件与需求取舍。
 
 ---
 

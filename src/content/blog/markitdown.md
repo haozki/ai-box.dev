@@ -27,10 +27,10 @@ markitdown 是 Microsoft 开源（MIT，约 185.1K Star）的文档转换库与 
 文档转 Markdown 对比：
 
 - **markitdown**：Python 生态、微软背书、可选依赖 + 插件 + Azure 扩展，库定位
-- **[anydoc](/blog/anydoc/)**：纯 Rust、各格式统一序列化器、中位 < 5ms，无外部服务
-- **[Knap](/blog/knap/)**：同属 Markdown 内容处理层，方向是模板渲染
+- **[anydoc](/project/anydoc/)**：纯 Rust、各格式统一序列化器、中位 < 5ms，无外部服务
+- **[Knap](/project/knap/)**：同属 Markdown 内容处理层，方向是模板渲染
 
-追求 Python 集成与云服务扩展选 markitdown；追求极致速度与离线一致性可看 [anydoc](/blog/anydoc/)。
+追求 Python 集成与云服务扩展选 markitdown；追求极致速度与离线一致性可看 [anydoc](/project/anydoc/)。
 
 ## 快速上手
 
@@ -66,7 +66,7 @@ Python 里用 `MarkItDown().convert("test.xlsx").markdown` 取结果。
 
 ## 总结
 
-markitdown 把「各类文档 → 面向 LLM 的 Markdown」做成了 Python 生态最易集成的库之一，可选依赖与插件体系兼顾轻量与扩展。它是搭 RAG 知识库、给 AI 喂办公文档的常用底座；要纯离线极速可对比 [anydoc](/blog/anydoc/)。
+markitdown 把「各类文档 → 面向 LLM 的 Markdown」做成了 Python 生态最易集成的库之一，可选依赖与插件体系兼顾轻量与扩展。它是搭 RAG 知识库、给 AI 喂办公文档的常用底座；要纯离线极速可对比 [anydoc](/project/anydoc/)。
 
 ---
 

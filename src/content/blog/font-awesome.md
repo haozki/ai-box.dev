@@ -27,9 +27,9 @@ Font Awesome 是 FortAwesome 维护的图标库与工具包（约 76.9K Star，�
 图标库对比：
 
 - **品类最全、风格多**：Font Awesome，通用项目首选
-- **线条统一、框架包细**：[Lucide](/blog/lucide/)，1600+ 枚 24×24 描边风格
-- **移动端双风格**：[Ionicons](/blog/ionicons/)，iOS 与 Material 两套变体
-- **品牌单色图标**：[Simple Icons](/blog/simple-icons/)，3400+ 品牌标附官方色
+- **线条统一、框架包细**：[Lucide](/project/lucide/)，1600+ 枚 24×24 描边风格
+- **移动端双风格**：[Ionicons](/project/ionicons/)，iOS 与 Material 两套变体
+- **品牌单色图标**：[Simple Icons](/project/simple-icons/)，3400+ 品牌标附官方色
 
 需要「什么图标都能找到」时，Font Awesome 的覆盖面仍无可替代。
 

@@ -27,7 +27,7 @@ Watermarks Remover 是 guillaumemeyer 开源（MIT，约 22.2K Star，Agent Skil
 内容隐私/卫生工具对比：
 
 - **Watermarks Remover**：清除不可见标记与元数据，面向自有内容隐私
-- **[Bulk Crap Uninstaller](/blog/bulk-crap-uninstaller/)**：同属「本地卫生」方向但对象是系统与软件残留
+- **[Bulk Crap Uninstaller](/project/bulk-crap-uninstaller/)**：同属「本地卫生」方向但对象是系统与软件残留
 - **专业元数据编辑器（ExifTool 等）**：仅元数据层，不含文本水印处理
 
 想给自有图文、文档、音视频做统一「去痕」，它的三层覆盖较完整。

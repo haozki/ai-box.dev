@@ -27,10 +27,10 @@ Codex Router 是 duolahypercho 开源（MIT，约 3.6K Star，官网 codex-route
 Codex 周边模型路由对比：
 
 - **Codex Router**：专注外部模型并入 Codex 原生选择器，轻且聚焦
-- **[Codex++](/blog/codex-plusplus/)**：CDP 注入式综合增强，含供应商管理与界面扩展
-- **[cc-switch](/blog/cc-switch/)**：多 CLI 工具的 API 配置切换，不限 Codex
+- **[Codex++](/project/codex-plusplus/)**：CDP 注入式综合增强，含供应商管理与界面扩展
+- **[cc-switch](/project/cc-switch/)**：多 CLI 工具的 API 配置切换，不限 Codex
 
-只想在 Codex 里多几个模型选项，Codex Router 最轻；要界面增强与供应商全管理看 Codex++。与 [LiteLLM](/blog/litellm/)、[New API](/blog/new-api/) 同属模型路由层，但作用点在 Codex 客户端侧。
+只想在 Codex 里多几个模型选项，Codex Router 最轻；要界面增强与供应商全管理看 Codex++。与 [LiteLLM](/project/litellm/)、[New API](/project/new-api/) 同属模型路由层，但作用点在 Codex 客户端侧。
 
 ## 快速上手
 
@@ -59,7 +59,7 @@ curl -fsSL https://raw.githubusercontent.com/duolahypercho/codex-router/main/ins
 
 ## 总结
 
-Codex Router 用极轻的方式把外部模型塞进了 Codex 原生选择器，让 DeepSeek、Kimi、GLM 等能直接在同一套界面里对比使用，配置可回滚也降低了折腾风险。它是 Codex 用户扩展模型选择的最简单入口；需要更全面的供应商与界面增强再看 [Codex++](/blog/codex-plusplus/)。
+Codex Router 用极轻的方式把外部模型塞进了 Codex 原生选择器，让 DeepSeek、Kimi、GLM 等能直接在同一套界面里对比使用，配置可回滚也降低了折腾风险。它是 Codex 用户扩展模型选择的最简单入口；需要更全面的供应商与界面增强再看 [Codex++](/project/codex-plusplus/)。
 
 ---
 

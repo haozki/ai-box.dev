@@ -28,11 +28,11 @@ OpenRelay 是 romgX 开源（MIT，Pro 功能另附商业授权，约 2.3K Star�
 本地配额聚合对比：
 
 - **OpenRelay**：含 IDE 代理、45 Provider、覆盖面最广，单文件免运行时
-- **[OmniRoute](/blog/omniroute/)**：自托管重网关，带压缩管线与桌面端，token 优化突出
-- **[magpie](/blog/magpie/)**：菜单栏轻管理，配额自动切换
-- **[Codex Router](/blog/codex-router/)**：专服务 Codex
+- **[OmniRoute](/project/omniroute/)**：自托管重网关，带压缩管线与桌面端，token 优化突出
+- **[magpie](/project/magpie/)**：菜单栏轻管理，配额自动切换
+- **[Codex Router](/project/codex-router/)**：专服务 Codex
 
-想把本机零散免费额度串成一条链、连 IDE 一起接管，OpenRelay 很贴合；要压缩省 token 可看 [OmniRoute](/blog/omniroute/)。
+想把本机零散免费额度串成一条链、连 IDE 一起接管，OpenRelay 很贴合；要压缩省 token 可看 [OmniRoute](/project/omniroute/)。
 
 ## 快速上手
 
@@ -64,7 +64,7 @@ export ANTHROPIC_API_KEY=unused
 
 ## 总结
 
-OpenRelay 用「本地端点 + 45 Provider + IDE 代理 + 模型组故障转移」把分散的免费额度整合成统一入口，单文件免运行时也很省心。它是同时用多个编码工具与 IDE、想榨干现有额度的实用选择；与更重的 [OmniRoute](/blog/omniroute/)、更轻的 [magpie](/blog/magpie/) 按需求取舍即可。
+OpenRelay 用「本地端点 + 45 Provider + IDE 代理 + 模型组故障转移」把分散的免费额度整合成统一入口，单文件免运行时也很省心。它是同时用多个编码工具与 IDE、想榨干现有额度的实用选择；与更重的 [OmniRoute](/project/omniroute/)、更轻的 [magpie](/project/magpie/) 按需求取舍即可。
 
 ---
 

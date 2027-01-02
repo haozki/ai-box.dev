@@ -28,8 +28,8 @@ LiblibAI 是 2023 年上线的本土 AI 图像创作平台与模型分享社区�
 
 - **中文模型社区 + 在线训练 + 工作流复用**：LiblibAI，最适合国内 SD 创作者
 - **国际老牌模型社区**：Civitai，模型海量但以英文生态为主
-- **节点式本地前端**：[ComfyUI](/blog/comfyui/)，模型与算力自备、流程完全可控
-- **同门视频平台**：[LibTV](/blog/libtv/)，哩布哩布 AI 旗下的节点画布视频创作平台
+- **节点式本地前端**：[ComfyUI](/project/comfyui/)，模型与算力自备、流程完全可控
+- **同门视频平台**：[LibTV](/project/libtv/)，哩布哩布 AI 旗下的节点画布视频创作平台
 
 想快速找模型、复现社区作品，又不想折腾本地环境，LiblibAI 是中文圈最顺手的入口之一。
 
@@ -56,7 +56,7 @@ LiblibAI 是 2023 年上线的本土 AI 图像创作平台与模型分享社区�
 
 - 闭源商业工具，无开源仓库；商业模式为免费每日算力 + VIP 订阅（基础版约 35 元/月）
 - 自研旗舰模型「星流」（XingLiu）闭源，与开源 SD 生态并存
-- 与 [Stable Diffusion](/blog/stable-diffusion/)、[ComfyUI](/blog/comfyui/) 的关系是「托管在线服务」与「本地运行」之别
+- 与 [Stable Diffusion](/project/stable-diffusion/)、[ComfyUI](/project/comfyui/) 的关系是「托管在线服务」与「本地运行」之别
 - 商用出图留意所用模型的许可条款与内容合规
 
 ## 总结

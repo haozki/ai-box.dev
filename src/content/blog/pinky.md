@@ -27,8 +27,8 @@ Pinky 是 [DIYgod/pinky](https://github.com/DIYgod/pinky)（Apache-2.0，pre-alp
 「Agent 操作真实设备 UI」的执行桥对比：
 
 - **手机真机**：Pinky，经 MCP 操作 iPhone/Android，带审批网关
-- **桌面浏览器**：[browserskill](/blog/browserskill/)、[kimi-webbridge](/blog/kimi-webbridge/)，操作已登录网页
-- **整台桌面**：[cua](/blog/cua/)，覆盖原生桌面应用
+- **桌面浏览器**：[browserskill](/project/browserskill/)、[kimi-webbridge](/project/kimi-webbridge/)，操作已登录网页
+- **整台桌面**：[cua](/project/cua/)，覆盖原生桌面应用
 
 想把移动端 App 纳入 Agent 自动化，Pinky 在安全审批上的设计相当扎实。
 

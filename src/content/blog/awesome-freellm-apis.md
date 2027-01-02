@@ -27,8 +27,8 @@ awesome-freellm-apis 是 [open-free-llm-api/awesome-freellm-apis](https://github
 免费 API 清单对比：
 
 - **工具配置 + 在线站点**：awesome-freellm-apis
-- **纯净清单、模型表详实**：[awesome-free-llm-apis](/blog/awesome-free-llm-apis/)
-- **免费开发资源合集**：[free-for-dev](/blog/free-for-dev/)
+- **纯净清单、模型表详实**：[awesome-free-llm-apis](/project/awesome-free-llm-apis/)
+- **免费开发资源合集**：[free-for-dev](/project/free-for-dev/)
 
 想最快把免费模型接进常用编码工具，这份清单带配置的优势最明显。
 

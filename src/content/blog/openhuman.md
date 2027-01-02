@@ -25,7 +25,7 @@ OpenHuman 是 tinyhumansai 开源的个人 AI 超级智能框架（GPL-3.0，约
 
 ### 市场定位
 
-个人 AI 助手里，[Manus](/blog/manus/) 是云端通用执行、[CowAgent](/blog/cowagent/) 偏多 IM 渠道应答，而 OpenHuman 独辟蹊径：
+个人 AI 助手里，[Manus](/project/manus/) 是云端通用执行、[CowAgent](/project/cowagent/) 偏多 IM 渠道应答，而 OpenHuman 独辟蹊径：
 
 - **任务执行型 / 渠道助理型**：重在「帮你干活 / 随时应答」
 - **个人记忆型**：如 OpenHuman，重在「先真正了解你」，再基于记忆主动给建议

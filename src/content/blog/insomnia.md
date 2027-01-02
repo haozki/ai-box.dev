@@ -28,7 +28,7 @@ Insomnia 是 API 网关厂商 Kong 维护的开源（Apache-2.0，约 40K Star�
 API 客户端对比：
 
 - **Insomnia**：原生 OpenAPI 编辑 + 三种存储后端，桌面体验与版本管理兼顾
-- **[Hoppscotch](/blog/hoppscotch/)**：浏览器优先、协议最多、形态最全，免安装与自托管突出
+- **[Hoppscotch](/project/hoppscotch/)**：浏览器优先、协议最多、形态最全，免安装与自托管突出
 - **Postman**：协作生态最成熟，但闭源且商业化限制较多
 
 想要「接口定义随 Git 走」或看重 OpenAPI 设计能力，Insomnia 更合拍；追求免安装与多协议则可看 Hoppscotch。
@@ -61,7 +61,7 @@ API 客户端对比：
 
 ## 总结
 
-Insomnia 以「三种存储后端 + 原生 OpenAPI 编辑 + 测试/Mock/CLI」在开源 API 客户端里占据了独特位置，尤其适合希望接口定义纳入 Git 版本管理的团队。它与更轻量的 [Hoppscotch](/blog/hoppscotch/) 各有侧重，按是否需要 OpenAPI 设计与仓库协同来选即可。
+Insomnia 以「三种存储后端 + 原生 OpenAPI 编辑 + 测试/Mock/CLI」在开源 API 客户端里占据了独特位置，尤其适合希望接口定义纳入 Git 版本管理的团队。它与更轻量的 [Hoppscotch](/project/hoppscotch/) 各有侧重，按是否需要 OpenAPI 设计与仓库协同来选即可。
 
 ---
 

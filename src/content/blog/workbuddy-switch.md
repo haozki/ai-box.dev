@@ -28,10 +28,10 @@ workbuddy-switch 是 changexbc 开源（MIT，约 1.2K Star，Rust + Tauri）的
 账号配置切换工具对比：
 
 - **workbuddy-switch**：面向 WorkBuddy / CodeBuddy 全家桶的账号与用量管理
-- **[WorkDaddy](/blog/workdaddy/)**：同为 WorkBuddy 桌面增强，侧重 CDP 注入、自动签到与会话续接
-- **[cc-switch](/blog/cc-switch/)**：面向 Claude Code、Codex 等 CLI 的 API/MCP 配置切换
+- **[WorkDaddy](/project/workdaddy/)**：同为 WorkBuddy 桌面增强，侧重 CDP 注入、自动签到与会话续接
+- **[cc-switch](/project/cc-switch/)**：面向 Claude Code、Codex 等 CLI 的 API/MCP 配置切换
 
-管 WorkBuddy/CodeBuddy 账号选它；要自动签到与免打扰长任务可看 [WorkDaddy](/blog/workdaddy/)；其他 CLI 看 cc-switch。
+管 WorkBuddy/CodeBuddy 账号选它；要自动签到与免打扰长任务可看 [WorkDaddy](/project/workdaddy/)；其他 CLI 看 cc-switch。
 
 ## 快速上手
 
@@ -53,11 +53,11 @@ workbuddy-switch 是 changexbc 开源（MIT，约 1.2K Star，Rust + Tauri）的
 
 - 无官网，仓库提供 GitHub Pages 只读在线演示（数据虚构、业务操作已禁用）
 - 涉及多账号本地登录态存储，注意设备与账号安全
-- 与 [WorkDaddy](/blog/workdaddy/) 机制不同（本项 Tauri 管理、后者 CDP 注入），可按需组合
+- 与 [WorkDaddy](/project/workdaddy/) 机制不同（本项 Tauri 管理、后者 CDP 注入），可按需组合
 
 ## 总结
 
-workbuddy-switch 把 WorkBuddy / CodeBuddy 全家桶的多账号切换、积分到期与 Token 用量监控、会话跨账号复制整合成一个 Tauri 桌面应用，省去逐端登录与手盯账单的麻烦。它是 WorkBuddy/CodeBuddy 重度多账号用户的顺手助手；要自动签到与无人值守长任务再看 [WorkDaddy](/blog/workdaddy/)。
+workbuddy-switch 把 WorkBuddy / CodeBuddy 全家桶的多账号切换、积分到期与 Token 用量监控、会话跨账号复制整合成一个 Tauri 桌面应用，省去逐端登录与手盯账单的麻烦。它是 WorkBuddy/CodeBuddy 重度多账号用户的顺手助手；要自动签到与无人值守长任务再看 [WorkDaddy](/project/workdaddy/)。
 
 ---
 

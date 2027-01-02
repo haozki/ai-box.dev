@@ -27,9 +27,9 @@ KuroCat 是 [chanke17/KuroCat](https://github.com/chanke17/KuroCat)（官网 kur
 键鼠同步桌宠对比：
 
 - **原生轻量 + OBS 叠加 + 皮肤工坊**：KuroCat
-- **Live2D 换模型 + 插件中心**：[bongocat](/blog/bongocat/)
-- **八猫轮班 + 换猫动画**：[clack-clack](/blog/clack-clack/)
-- **强制休息、已闭源**：[keycat](/blog/keycat/)
+- **Live2D 换模型 + 插件中心**：[bongocat](/project/bongocat/)
+- **八猫轮班 + 换猫动画**：[clack-clack](/project/clack-clack/)
+- **强制休息、已闭源**：[keycat](/project/keycat/)
 
 直播主播与看重原生性能的用户，KuroCat 的叠加与皮肤能力最贴合。
 

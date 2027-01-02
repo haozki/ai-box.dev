@@ -31,7 +31,7 @@ Windows 卸载/清理工具对比：
 - **系统自带「应用和功能」**：只能单个卸载、不清理残留
 - **Geek Uninstaller / Revo**：单应用深度清理体验好，批量能力弱于 BCU
 
-需要成批装/卸、做系统标准化或清理顽固残留，BCU 的效率优势明显；与 [Watermarks Remover](/blog/watermarks-remover/) 同属本地系统卫生方向但对象不同。
+需要成批装/卸、做系统标准化或清理顽固残留，BCU 的效率优势明显；与 [Watermarks Remover](/project/watermarks-remover/) 同属本地系统卫生方向但对象不同。
 
 ## 快速上手
 

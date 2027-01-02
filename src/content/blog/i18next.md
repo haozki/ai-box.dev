@@ -29,7 +29,7 @@ i18next 是开源的 JavaScript 国际化框架（约 8.6K Star，MIT，官网 i
 - **功能最全、生态最大**：i18next，通用 JS 项目的默认选择
 - **轻量替代**：day.js 级别的轻量 i18n 库，功能面窄
 - **框架内置**：Vue I18n、Angular 内建 i18n，绑定单框架
-- **企业级框架搭配**：[Ember.js](/blog/emberjs/) 项目常与其组合使用
+- **企业级框架搭配**：[Ember.js](/project/emberjs/) 项目常与其组合使用
 
 界面语言多、翻译流程复杂的项目，i18next 的完整度最让人省心。
 

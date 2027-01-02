@@ -27,10 +27,10 @@ Hugging Face 是全球最大的 AI 开源社区与模型托管平台（官网 hu
 AI 模型与社区平台对比：
 
 - **Hugging Face**：开源社区 + 模型/数据集托管 + 工具库，学术与开源事实标准
-- **[ModelScope](/blog/modelscope/)**：阿里发起的国内模型社区，中文资源与本土化生态更顺
-- **[Models.dev](/blog/models-dev/)**：偏模型能力/价格元信息目录，不托管权重
+- **[ModelScope](/project/modelscope/)**：阿里发起的国内模型社区，中文资源与本土化生态更顺
+- **[Models.dev](/project/models-dev/)**：偏模型能力/价格元信息目录，不托管权重
 
-[Stable Diffusion](/blog/stable-diffusion/) 的官方权重即托管在 HF 的 `stabilityai` 组织下；想在本机跑这些权重，可配合 [Ollama](/blog/ollama/) 或 [LocalAI](/blog/localai/)。
+[Stable Diffusion](/project/stable-diffusion/) 的官方权重即托管在 HF 的 `stabilityai` 组织下；想在本机跑这些权重，可配合 [Ollama](/project/ollama/) 或 [LocalAI](/project/localai/)。
 
 ## 快速上手
 
@@ -65,7 +65,7 @@ print(gen("Hello, AI!"))
 
 ## 总结
 
-Hugging Face 用「Hub + 统一库 + Spaces」把 AI 资源的发现、复用与发布串成一套开放基础设施，是当代开源 AI 生态的中枢。无论是查模型、下数据集还是做微调部署，它几乎都是第一站；国内场景可与 [ModelScope](/blog/modelscope/) 搭配使用。
+Hugging Face 用「Hub + 统一库 + Spaces」把 AI 资源的发现、复用与发布串成一套开放基础设施，是当代开源 AI 生态的中枢。无论是查模型、下数据集还是做微调部署，它几乎都是第一站；国内场景可与 [ModelScope](/project/modelscope/) 搭配使用。
 
 ---
 

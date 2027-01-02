@@ -27,7 +27,7 @@ Understand Anything 是 Egonex-AI 开源的代码知识图谱技能（MIT 许可
 「代码库 → 知识图谱」方向三种路线：
 
 - **多 Agent 语义型**：Understand Anything，流水线分析 + 语义搜索，理解与 onboarding 能力强
-- **本地确定性图型**：[graphify](/blog/graphify/)、[codegraph](/blog/codegraph/)，强调本地解析、可复现与省 token
+- **本地确定性图型**：[graphify](/project/graphify/)、[codegraph](/project/codegraph/)，强调本地解析、可复现与省 token
 
 想快速「读懂并上手」一个陌生大项目，Understand Anything 的语义问答与 onboard 子技能更顺手；在意本地化与成本确定性，则看 graphify / codegraph。
 

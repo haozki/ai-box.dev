@@ -27,7 +27,7 @@ Moment.js 是经典的 JavaScript 日期时间处理库（约 47.9K Star，MIT�
 - **官方定调**：Moment 已列为**遗留项目**，不再新增特性，官方建议新项目迁移到 day.js、luxon 或 date-fns
 - **体积问题**：Moment 为可变对象且无法 tree-shake，包体积在现代前端是硬伤
 - **继任者**：day.js（API 兼容、2KB）、date-fns（函数式、可摇树）、luxon（现代 API 设计）
-- **国际化搭配**：多语言界面常与 [i18next](/blog/i18next/) 配合处理文案与日期本地化
+- **国际化搭配**：多语言界面常与 [i18next](/project/i18next/) 配合处理文案与日期本地化
 
 ## 快速上手（维护存量项目）
 

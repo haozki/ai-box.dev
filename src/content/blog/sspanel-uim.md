@@ -27,8 +27,8 @@ SSPanel-UIM 是 [Anankke/SSPanel-UIM](https://github.com/Anankke/SSPanel-UIM)（
 网络工具链分层：
 
 - **服务端运营面板**：SSPanel-UIM
-- **客户端**：[clashparty](/blog/clashparty/)、[hiddify](/blog/hiddify/)、[clashmi](/blog/clashmi/)
-- **订阅处理与规则**：[sub-store](/blog/sub-store/)、[subconverter](/blog/subconverter/)
+- **客户端**：[clashparty](/project/clashparty/)、[hiddify](/project/hiddify/)、[clashmi](/project/clashmi/)
+- **订阅处理与规则**：[sub-store](/project/sub-store/)、[subconverter](/project/subconverter/)
 
 面向自建服务的运营方，SSPanel-UIM 是「后台那一半」的成熟开源选项。
 

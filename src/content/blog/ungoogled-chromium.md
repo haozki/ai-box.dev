@@ -13,7 +13,7 @@ icon: "/icons/ungoogled-chromium.png"
 
 ## 什么是 ungoogled-chromium？
 
-ungoogled-chromium 是 [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium)（官网 ungoogled-software.github.io，约 27.8K Star，BSD-3-Clause）从源码构建的 Chromium 去 Google 化版本。它用**域名替换**（把源码中 Google 域名改写成 `qjz9zk` 等不可解析占位并在运行时阻断请求）、**剥离预置二进制**与**禁用 Google 集成功能**实现去 Google 化，同时新增一批命令行开关与 `chrome://flags` 项、Omnibox 的 "No Search" 搜索引擎等。主仓库只含各平台通用代码，安装需借平台仓库或发行版包管理器；它也是 [helium](/blog/helium/) 等隐私浏览器的上游基座。
+ungoogled-chromium 是 [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium)（官网 ungoogled-software.github.io，约 27.8K Star，BSD-3-Clause）从源码构建的 Chromium 去 Google 化版本。它用**域名替换**（把源码中 Google 域名改写成 `qjz9zk` 等不可解析占位并在运行时阻断请求）、**剥离预置二进制**与**禁用 Google 集成功能**实现去 Google 化，同时新增一批命令行开关与 `chrome://flags` 项、Omnibox 的 "No Search" 搜索引擎等。主仓库只含各平台通用代码，安装需借平台仓库或发行版包管理器；它也是 [helium](/project/helium/) 等隐私浏览器的上游基座。
 
 ### 核心优势
 
@@ -27,8 +27,8 @@ ungoogled-chromium 是 [ungoogled-software/ungoogled-chromium](https://github.co
 隐私向 Chromium 对比：
 
 - **纯去 Google 化构建**：ungoogled-chromium，不预装拦截、开关手动开
-- **加料开箱即用**：[helium](/blog/helium/)，在其上内置广告拦截与补丁
-- **无头引擎**：[obscura](/blog/obscura/)，面向抓取而非桌面浏览
+- **加料开箱即用**：[helium](/project/helium/)，在其上内置广告拦截与补丁
+- **无头引擎**：[obscura](/project/obscura/)，面向抓取而非桌面浏览
 
 想要最干净、可控的 Chromium 基座，或自己基于它做二次构建，ungoogled-chromium 是首选。
 

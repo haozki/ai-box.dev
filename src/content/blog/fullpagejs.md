@@ -27,9 +27,9 @@ fullPage.js 是 Álvaro Trigo 开发的整屏滚动 JavaScript 库（约 35.4K S
 滚动与演示方案对比：
 
 - **一屏一节的落地页**：fullPage.js，产品官网叙事首选
-- **3D 空间演示**：[impress.js](/blog/impressjs/)，CSS3 变换做非线性幻灯片
-- **元素级引导**：[driver.js](/blog/driverjs/)，高亮元素而非整屏切换
-- **内容轮播**：[slick](/blog/slick/)，卡片列表滑动而非整屏
+- **3D 空间演示**：[impress.js](/project/impressjs/)，CSS3 变换做非线性幻灯片
+- **元素级引导**：[driver.js](/project/driverjs/)，高亮元素而非整屏切换
+- **内容轮播**：[slick](/project/slick/)，卡片列表滑动而非整屏
 
 想让访客按你的节奏看完一个故事，整屏滚动比自由滚动有效得多。
 

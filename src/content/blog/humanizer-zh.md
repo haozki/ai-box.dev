@@ -27,8 +27,8 @@ Humanizer-zh 是郭浩（op7418）维护的 Humanizer 汉化版技能（约 10.7
 文字润色与改写类技能有不同侧重：
 
 - **去 AI 味型**：Humanizer-zh，专注识别并消除套路化表达
-- **公众号全流程型**：[baoyu-skills](/blog/baoyu-skills/)、[wewrite](/blog/wewrite/) 覆盖写作到发布
-- **风格/品味型**：[taste-skill](/blog/taste-skill/) 面向界面，不涉文字
+- **公众号全流程型**：[baoyu-skills](/project/baoyu-skills/)、[wewrite](/project/wewrite/) 覆盖写作到发布
+- **风格/品味型**：[taste-skill](/project/taste-skill/) 面向界面，不涉文字
 
 交稿前给文字做一轮「去 AI 味」体检，Humanizer-zh 是专门干这件事的；若要连同选题排版一起做，再接内容创作套件。
 

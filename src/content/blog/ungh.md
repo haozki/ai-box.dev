@@ -28,10 +28,10 @@ ungh 是 unjs（Unified JavaScript Tools，作者 pi0 / Pooya Parsa）开源（M
 GitHub 元数据取数方式对比：
 
 - **ungh**：输出精简结构化 JSON，免鉴权、带边缘缓存，适合脚本与站点构建
-- **[Shields.io](/blog/shields-io/)**：把元数据渲染成徽章图片，适合 README 展示
+- **[Shields.io](/project/shields-io/)**：把元数据渲染成徽章图片，适合 README 展示
 - **GitHub REST / GraphQL API**：数据最全、需鉴权，适合复杂与写操作
 
-与 Shields.io 同为 GitHub API 限流时的兜底取数源，区别是一个给 JSON、一个给图片；与 [Models.dev](/blog/models-dev/) 同属「把上游数据整理成稳定接口的开源基建」。
+与 Shields.io 同为 GitHub API 限流时的兜底取数源，区别是一个给 JSON、一个给图片；与 [Models.dev](/project/models-dev/) 同属「把上游数据整理成稳定接口的开源基建」。
 
 ## 快速上手
 
@@ -65,7 +65,7 @@ pnpm dev
 
 ## 总结
 
-ungh 用「免 token + 精简 JSON + 边缘缓存」把查 GitHub 元数据这件小事做到了极致省心，特别适合脚本、静态站点构建和 API 限流时的兜底取数。要的是图片徽章看 [Shields.io](/blog/shields-io/)，要的是结构化数据就用 ungh。
+ungh 用「免 token + 精简 JSON + 边缘缓存」把查 GitHub 元数据这件小事做到了极致省心，特别适合脚本、静态站点构建和 API 限流时的兜底取数。要的是图片徽章看 [Shields.io](/project/shields-io/)，要的是结构化数据就用 ungh。
 
 ---
 

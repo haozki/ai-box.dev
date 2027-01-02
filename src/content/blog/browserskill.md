@@ -26,10 +26,10 @@ BrowserSkill 是 [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
 
 「Agent 操作真实浏览器」桥接方案对比：
 
-- **独立窗口 + 人工审批**：BrowserSkill、[kimi-webbridge](/blog/kimi-webbridge/)，形态最接近
-- **共享浏览器的 AI 浏览器**：[ego-lite](/blog/ego-lite/)、[browseros](/blog/browseros/)，自带浏览器本体
-- **薄 CDP 执行层**：[browser-harness](/blog/browser-harness/)，直连调试端口、Agent 自补 helper
-- **自主代理框架**：[browser-use](/blog/browser-use/)，另起浏览器实例循环决策
+- **独立窗口 + 人工审批**：BrowserSkill、[kimi-webbridge](/project/kimi-webbridge/)，形态最接近
+- **共享浏览器的 AI 浏览器**：[ego-lite](/project/ego-lite/)、[browseros](/project/browseros/)，自带浏览器本体
+- **薄 CDP 执行层**：[browser-harness](/project/browser-harness/)，直连调试端口、Agent 自补 helper
+- **自主代理框架**：[browser-use](/project/browser-use/)，另起浏览器实例循环决策
 
 如果你的核心诉求是「安全地让编码 Agent 用我自己的登录态办事」，BrowserSkill 的隔离与审批设计相当贴合。
 

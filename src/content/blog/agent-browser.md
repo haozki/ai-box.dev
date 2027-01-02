@@ -27,9 +27,9 @@ agent-browser 是 [vercel-labs/agent-browser](https://github.com/vercel-labs/age
 浏览器自动化工具对比：
 
 - **CLI 型代理工具**：agent-browser，命令式、多浏览器模式，TypeScript/skill 形态
-- **Python 代理框架**：[browser-use](/blog/browser-use/)，给 agent 一句任务自主循环决策
-- **薄执行层**：[browser-harness](/blog/browser-harness/)，一条 CDP WebSocket 直连本机 Chrome
-- **底层自动化引擎**：[playwright](/blog/playwright/)、[puppeteer](/blog/puppeteer/)，确定性的测试与抓取底座
+- **Python 代理框架**：[browser-use](/project/browser-use/)，给 agent 一句任务自主循环决策
+- **薄执行层**：[browser-harness](/project/browser-harness/)，一条 CDP WebSocket 直连本机 Chrome
+- **底层自动化引擎**：[playwright](/project/playwright/)、[puppeteer](/project/puppeteer/)，确定性的测试与抓取底座
 
 想要「让终端里的代理快速操作网页」，agent-browser 的命令行形态最轻量。
 

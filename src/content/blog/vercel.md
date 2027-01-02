@@ -20,17 +20,17 @@ Vercel 是前端开发与部署平台（官网 vercel.com，CLI 与核心开源�
 1. **Git 推送即上线**：自动构建部署，PR 预览与一键回滚，发布链路极短
 2. **Next.js 深度优化**：同一团队出品，SSR / ISR / 边缘渲染等能力开箱即用
 3. **Serverless + 边缘计算**：静态站点与函数、边缘逻辑混合部署，全球边缘网络加速
-4. **开源 CLI**：`vercel` 命令本地即可关联仓库并部署，与 [Netlify](/blog/netlify/) 的 CLI 思路相近
+4. **开源 CLI**：`vercel` 命令本地即可关联仓库并部署，与 [Netlify](/project/netlify/) 的 CLI 思路相近
 
 ### 市场定位
 
 前端托管平台对比：
 
 - **Vercel**：Next.js / React 生态最契合，框架体验与边缘能力突出
-- **[Netlify](/blog/netlify/)**：老牌 Git 驱动托管，CLI 成熟、函数/表单配套全
+- **[Netlify](/project/netlify/)**：老牌 Git 驱动托管，CLI 成熟、函数/表单配套全
 - **GitHub Pages + 自建 CI**（本站所用）：免费可控，但要自己组织构建与部署
 
-Vercel 也是一整个工具生态的核心：同门的 [AI SDK](/blog/ai-sdk/)、[Chat SDK](/blog/chat-sdk/)、[v0.dev](/blog/v0-dev/) 与 [Bolt.new](/blog/bolt-new/)（StackBlitz）共同覆盖了 AI 应用的模型层、UI 生成到部署。
+Vercel 也是一整个工具生态的核心：同门的 [AI SDK](/project/ai-sdk/)、[Chat SDK](/project/chat-sdk/)、[v0.dev](/project/v0-dev/) 与 [Bolt.new](/project/bolt-new/)（StackBlitz）共同覆盖了 AI 应用的模型层、UI 生成到部署。
 
 ## 快速上手
 
@@ -58,7 +58,7 @@ npm install -g vercel
 
 ## 总结
 
-Vercel 把现代前端的「构建 → 预览 → 全球部署 → 边缘逻辑」做成了顺滑的一体化体验，尤其对 Next.js 生态几乎是无可替代的默认选择。它与 [Netlify](/blog/netlify/) 是商业托管的两大主力，与自建 GitHub Pages 则是「省心」与「完全可控」的取舍；做 Next.js 或 Vercel 系 AI 应用，[AI SDK](/blog/ai-sdk/) + Vercel 的组合尤其完整。
+Vercel 把现代前端的「构建 → 预览 → 全球部署 → 边缘逻辑」做成了顺滑的一体化体验，尤其对 Next.js 生态几乎是无可替代的默认选择。它与 [Netlify](/project/netlify/) 是商业托管的两大主力，与自建 GitHub Pages 则是「省心」与「完全可控」的取舍；做 Next.js 或 Vercel 系 AI 应用，[AI SDK](/project/ai-sdk/) + Vercel 的组合尤其完整。
 
 ---
 

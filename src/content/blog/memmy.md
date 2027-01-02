@@ -27,10 +27,10 @@ Memmy 是 MemTensor 开源（MIT，约 1.9K Star，官网 memmy.bot）的本地�
 Agent 记忆方案对比：
 
 - **Memmy**：跨多个编码 Agent 共享本地记忆中枢，强调「换工具不丢上下文」
-- **[Hindsight](/blog/hindsight/)**：独立记忆服务 + 多语言 SDK，强调「会学习」，可自托管
+- **[Hindsight](/project/hindsight/)**：独立记忆服务 + 多语言 SDK，强调「会学习」，可自托管
 - **各 Agent 自带记忆**：局限于单一工具，无法跨 Agent 共享
 
-要在多个编码 Agent 间无缝续上下文，Memmy 的跨工具视角很贴合；偏服务化与多语言 SDK 可看 [Hindsight](/blog/hindsight/)。
+要在多个编码 Agent 间无缝续上下文，Memmy 的跨工具视角很贴合；偏服务化与多语言 SDK 可看 [Hindsight](/project/hindsight/)。
 
 ## 快速上手
 
@@ -67,7 +67,7 @@ memmy                  # 进入交互式 TUI
 
 ## 总结
 
-Memmy 精准命中「多编码 Agent 各记各的、换工具就丢上下文」的痛点，用本地共享记忆中枢把协作历史沉淀下来供所有 Agent 复用。它本地优先、零改动接入，适合同时用多个编码助手的开发者；与更偏服务化的 [Hindsight](/blog/hindsight/) 可按集成方式取舍。
+Memmy 精准命中「多编码 Agent 各记各的、换工具就丢上下文」的痛点，用本地共享记忆中枢把协作历史沉淀下来供所有 Agent 复用。它本地优先、零改动接入，适合同时用多个编码助手的开发者；与更偏服务化的 [Hindsight](/project/hindsight/) 可按集成方式取舍。
 
 ---
 

@@ -28,8 +28,8 @@ VoiceStudio 是 debpalash 开发的开源本地语音工具箱（约 57.9K Star�
 
 - **全本地开源语音套件**：VoiceStudio，隐私优先、零订阅
 - **闭源云端标杆**：ElevenLabs，音质与生态成熟，但按量收费且需上传音频
-- **视频后期里的配音环节**：[video-use](/blog/video-use/) 可接 ElevenLabs 配音，偏剪辑流水线的一部分
-- **全自动短视频配音**：[Pixelle-Video](/blog/pixelle-video/) 内置 TTS，面向整条出片
+- **视频后期里的配音环节**：[video-use](/project/video-use/) 可接 ElevenLabs 配音，偏剪辑流水线的一部分
+- **全自动短视频配音**：[Pixelle-Video](/project/pixelle-video/) 内置 TTS，面向整条出片
 
 如果配音素材涉及隐私、或希望长期免订阅，VoiceStudio 是最对口的本地方案。
 
@@ -64,7 +64,7 @@ Windows 在 PowerShell 执行 `irm https://voicestudio.sh/install | iex`；也�
 
 ## 总结
 
-VoiceStudio 把一整套语音创作能力搬回本地，音频不出机、免订阅、语种覆盖广，是隐私敏感型创作者的理想选择。配合 [video-use](/blog/video-use/) 等剪辑工具，可拼出一条完全本地的音视频生产链。
+VoiceStudio 把一整套语音创作能力搬回本地，音频不出机、免订阅、语种覆盖广，是隐私敏感型创作者的理想选择。配合 [video-use](/project/video-use/) 等剪辑工具，可拼出一条完全本地的音视频生产链。
 
 ---
 

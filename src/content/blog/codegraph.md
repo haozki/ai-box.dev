@@ -26,9 +26,9 @@ CodeGraph 是 colbymchenry 开源的本地 MCP 服务（MIT 许可，约 71K Sta
 
 「代码库 → 知识图谱」方向近一年出现多个方案：
 
-- **本地确定性解析型**：CodeGraph（AST + SQLite）与 [graphify](/blog/graphify/)（tree-sitter + 图遍历），都强调代码不出本机
-- **多 Agent 语义型**：[understand-anything](/blog/understand-anything/)，走多 Agent 流水线与语义搜索
-- **MCP 其他用途**：[chrome-devtools-mcp](/blog/chrome-devtools-mcp/) 面向浏览器调试，与代码检索互补
+- **本地确定性解析型**：CodeGraph（AST + SQLite）与 [graphify](/project/graphify/)（tree-sitter + 图遍历），都强调代码不出本机
+- **多 Agent 语义型**：[understand-anything](/project/understand-anything/)，走多 Agent 流水线与语义搜索
+- **MCP 其他用途**：[chrome-devtools-mcp](/project/chrome-devtools-mcp/) 面向浏览器调试，与代码检索互补
 
 若你关心 token 成本与可复现性、希望零云端依赖，CodeGraph 与 graphify 这类本地方案更契合；想补文档、PDF 等多模态材料的语义理解，可看 graphify 或 understand-anything。
 

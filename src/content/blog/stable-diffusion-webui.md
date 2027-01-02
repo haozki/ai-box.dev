@@ -27,9 +27,9 @@ Stable Diffusion WebUI 是基于 Gradio 实现的 Stable Diffusion 网页操作�
 本地 SD 前端对比：
 
 - **表单式、上手最快**：Stable Diffusion WebUI（AUTOMATIC1111），新手与轻度用户首选
-- **节点式、可复现流水线**：[ComfyUI](/blog/comfyui/)，复杂工作流与批量生产更优
+- **节点式、可复现流水线**：[ComfyUI](/project/comfyui/)，复杂工作流与批量生产更优
 - **WebUI 分支**：Forge（修过老依赖、支持新模型）、SD.Next（更新激进）、InvokeAI（画布式）
-- **托管在线**：[LiblibAI](/blog/liblibai/)、[Stable Diffusion Online](/blog/stablediffusionweb/)，免本地显卡
+- **托管在线**：[LiblibAI](/project/liblibai/)、[Stable Diffusion Online](/project/stablediffusionweb/)，免本地显卡
 
 先用它熟悉文生图、LoRA、采样器等概念，再按需迁移到 ComfyUI，是很多人的自然路径。
 
@@ -58,14 +58,14 @@ webui-user.bat
 
 - **新手先别装太多插件**：原生功能够用，插件过多容易引发依赖冲突
 - **用 XYZ plot 系统调参**：一次网格对比多个采样器/CFG/权重，比逐个试高效
-- **复杂流程转向 ComfyUI**：当工作流多步骤、需要固定复现时，[ComfyUI](/blog/comfyui/) 更合适
+- **复杂流程转向 ComfyUI**：当工作流多步骤、需要固定复现时，[ComfyUI](/project/comfyui/) 更合适
 
 ## 注意事项
 
 - 2024 年后项目转入**低活跃维护**，新模型与新特性支持放缓，追求新模型可考虑 Forge 或 ComfyUI
 - AGPL-3.0 许可，商用集成需评估合规
 - 依赖 Python 与本地显卡，首次启动下载依赖耗时较长
-- 需自行准备模型权重（参见 [Stable Diffusion](/blog/stable-diffusion/) 的生态选型）
+- 需自行准备模型权重（参见 [Stable Diffusion](/project/stable-diffusion/) 的生态选型）
 
 ## 总结
 

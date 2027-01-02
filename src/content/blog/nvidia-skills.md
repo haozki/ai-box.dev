@@ -26,8 +26,8 @@ NVIDIA Skills 是 NVIDIA 官方发布的技能集合（仓库 `NVIDIA/skills`，
 
 技能库按来源可分：
 
-- **厂商官方库类**：NVIDIA Skills、[agent-skills](/blog/agent-skills/)（Vercel），各自深耕自家技术栈
-- **通用发现入口**：[find-skills](/blog/find-skills/)，负责跨生态搜索
+- **厂商官方库类**：NVIDIA Skills、[agent-skills](/project/agent-skills/)（Vercel），各自深耕自家技术栈
+- **通用发现入口**：[find-skills](/project/find-skills/)，负责跨生态搜索
 
 如果你的项目涉及 CUDA、cuOPT、NIM 或 NVIDIA AI Blueprint，NVIDIA Skills 是官方一手资料；若以 React/前端为主，则 Vercel Agent Skills 更对口。
 

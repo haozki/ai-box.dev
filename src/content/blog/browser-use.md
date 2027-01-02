@@ -27,10 +27,10 @@ Browser Use 是 [browser-use/browser-use](https://github.com/browser-use/browser
 浏览器 AI 自动化对比：
 
 - **自主代理框架**：Browser Use，一句任务自主循环决策
-- **CLI 工具**：[agent-browser](/blog/agent-browser/)，命令式、代理友好
-- **薄执行层**：[browser-harness](/blog/browser-harness/)，同组织出品，直连 CDP 可自补 helper
-- **视觉驱动测试**：[midscene](/blog/midscene/)，纯截图定位、跨端覆盖
-- **确定性底层**：[playwright](/blog/playwright/)，Browser Use 的底层引擎
+- **CLI 工具**：[agent-browser](/project/agent-browser/)，命令式、代理友好
+- **薄执行层**：[browser-harness](/project/browser-harness/)，同组织出品，直连 CDP 可自补 helper
+- **视觉驱动测试**：[midscene](/project/midscene/)，纯截图定位、跨端覆盖
+- **确定性底层**：[playwright](/project/playwright/)，Browser Use 的底层引擎
 
 需要从无 API 的网页门户抽数据、跑预订下单流程，Browser Use 是成熟度与社区活跃度都很高的选择。
 

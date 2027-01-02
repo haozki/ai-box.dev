@@ -28,7 +28,7 @@ typo.css 是 sofish 开源的中文网页排版样式（约 4.5K Star，MIT，�
 
 - **正文排版优化**：typo.css，内容页开箱即用
 - **汉字标准格式**：汉字标准格式（CSS 重置更全面但体积更大）
-- **代码高亮搭配**：技术博客常与 [Highlight.js](/blog/highlightjs/) 组合使用
+- **代码高亮搭配**：技术博客常与 [Highlight.js](/project/highlightjs/) 组合使用
 - **自写排版**：灵活但要自己啃中文排版规范
 
 中文内容站想要「读起来舒服」，这是成本最低的一条路。

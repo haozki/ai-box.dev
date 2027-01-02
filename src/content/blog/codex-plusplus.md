@@ -28,10 +28,10 @@ Codex++ 是 BigPizzaV3 开源（AGPL-3.0，约 31.8K Star，官网 codexpp.cc）
 Codex 桌面增强对比：
 
 - **Codex++**：CDP 注入 + 供应商管理 + 界面增强，不 patch 官方文件
-- **[Codex Router](/blog/codex-router/)**：只做外部模型并入 Codex 原生选择器，更聚焦
-- **[Codex App Mirror](/blog/codex-app-mirror/)**：分发层，提供官方包镜像
+- **[Codex Router](/project/codex-router/)**：只做外部模型并入 Codex 原生选择器，更聚焦
+- **[Codex App Mirror](/project/codex-app-mirror/)**：分发层，提供官方包镜像
 
-与 [Codex](/blog/codex/) 是「宿主应用 ↔ 增强工具」关系；注意同名 `b-nnett/codex-plusplus` 是 patch `app.asar` 的另一项目，与本项无关。
+与 [Codex](/project/codex/) 是「宿主应用 ↔ 增强工具」关系；注意同名 `b-nnett/codex-plusplus` 是 patch `app.asar` 的另一项目，与本项无关。
 
 ## 快速上手
 
@@ -57,7 +57,7 @@ Codex 桌面增强对比：
 
 ## 总结
 
-Codex++ 用「外部启动器 + CDP 注入」给 Codex 桌面应用补齐了供应商管理、协议转换与界面增强，又不碰官方安装文件，升级友好度更高。它是 Codex 重度用户扩展能力的强力工具；采用前留意 AGPL 许可与官方更新适配节奏，只需外部模型路由可看更轻的 [Codex Router](/blog/codex-router/)。
+Codex++ 用「外部启动器 + CDP 注入」给 Codex 桌面应用补齐了供应商管理、协议转换与界面增强，又不碰官方安装文件，升级友好度更高。它是 Codex 重度用户扩展能力的强力工具；采用前留意 AGPL 许可与官方更新适配节奏，只需外部模型路由可看更轻的 [Codex Router](/project/codex-router/)。
 
 ---
 

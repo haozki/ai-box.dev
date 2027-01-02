@@ -25,13 +25,13 @@ oh-my-claudecode 是 Yeachan-Heo 开源的 Claude Code 多智能体编排 CLI + 
 
 ### 市场定位
 
-同作者还有面向 Codex 的 [oh-my-codex](/blog/oh-my-codex/) 与面向 Pi 的 [oh-my-pi](/blog/oh-my-pi/)；它们都是「给某款终端 Agent 叠加多智能体编排」的增强层：
+同作者还有面向 Codex 的 [oh-my-codex](/project/oh-my-codex/) 与面向 Pi 的 [oh-my-pi](/project/oh-my-pi/)；它们都是「给某款终端 Agent 叠加多智能体编排」的增强层：
 
 - **oh-my-claudecode**：服务 Claude Code，团队优先的多智能体编排
 - **oh-my-codex**：服务 Codex CLI，按阶段拆分的团队流水线
 - **oh-my-pi**：基于 Pi 的开箱即用 Rust 工作台
 
-若你主力用 Claude Code 且想并行化大型任务，oh-my-claudecode 是最直接的搭配；与 [Freebuff](/blog/freebuff/) 的差异在于它专注编排层而非免费模型。
+若你主力用 Claude Code 且想并行化大型任务，oh-my-claudecode 是最直接的搭配；与 [Freebuff](/project/freebuff/) 的差异在于它专注编排层而非免费模型。
 
 ## 快速上手
 

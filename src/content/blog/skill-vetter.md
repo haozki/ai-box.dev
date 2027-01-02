@@ -27,10 +27,10 @@ Skill Vetter 是 app-incubator-xyz 开源的安全审计技能（约 38 Star，s
 技能生态的安全与质量工具链：
 
 - **安全审计型**：Skill Vetter，查恶意代码与注入风险
-- **质量优化型**：[darwin-skill](/blog/darwin-skill/)、[skill-creator](/blog/skill-creator/)，管的是好不好用而非安不安全
-- **发现入口**：[find-skills](/blog/find-skills/)，负责搜罗技能
+- **质量优化型**：[darwin-skill](/project/darwin-skill/)、[skill-creator](/project/skill-creator/)，管的是好不好用而非安不安全
+- **发现入口**：[find-skills](/project/find-skills/)，负责搜罗技能
 
-从 [find-skills](/blog/find-skills/) 搜到技能后，先过一遍 Skill Vetter 再 `npx skills add`，是较稳妥的引入流程。
+从 [find-skills](/project/find-skills/) 搜到技能后，先过一遍 Skill Vetter 再 `npx skills add`，是较稳妥的引入流程。
 
 ## 快速上手
 

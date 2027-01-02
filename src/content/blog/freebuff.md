@@ -25,12 +25,12 @@ Freebuff 是 CodebuffAI 开源的免费 AI 编码 Agent（Apache-2.0，约 12.4K
 
 ### 市场定位
 
-编码 Agent 里，绝大多数要么闭源订阅（[Claude Code](/blog/claude-code/)、[Cursor](/blog/cursor/)），要么开源但要自备模型 Key（[OpenCode](/blog/opencode/)、[Codex](/blog/codex/)）：
+编码 Agent 里，绝大多数要么闭源订阅（[Claude Code](/project/claude-code/)、[Cursor](/project/cursor/)），要么开源但要自备模型 Key（[OpenCode](/project/opencode/)、[Codex](/project/codex/)）：
 
 - **订阅/自带 Key 类**：质量稳定但需付费或配置密钥
 - **Freebuff**：以广告支撑的免费内置模型 + 多入口覆盖，降低尝鲜门槛
 
-与库内 [CowAgent](/blog/cowagent/)、[MonkeyCode](/blog/monkeycode/) 同属 AI 编码 Agent，差异点是「零成本 + 广告支撑 + 五入口覆盖」。
+与库内 [CowAgent](/project/cowagent/)、[MonkeyCode](/project/monkeycode/) 同属 AI 编码 Agent，差异点是「零成本 + 广告支撑 + 五入口覆盖」。
 
 ## 快速上手
 

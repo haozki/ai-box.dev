@@ -27,8 +27,8 @@ Lovable 是瑞典团队开发的闭源商业 AI 全栈工程师平台（官网 l
 AI 应用生成平台对比：
 
 - **Lovable**：全栈 + 强调代码所有权与生产级输出，偏「从 0 做一个真产品」
-- **[Bolt.new](/blog/bolt-new/)**：浏览器内 WebContainers 环境，开发者向的可控沙箱
-- **[v0.dev](/blog/v0-dev/)**：偏前端 UI 组件与界面生成，常配 Vercel 落地
+- **[Bolt.new](/project/bolt-new/)**：浏览器内 WebContainers 环境，开发者向的可控沙箱
+- **[v0.dev](/project/v0-dev/)**：偏前端 UI 组件与界面生成，常配 Vercel 落地
 
 三者同属 prompt-to-app 赛道，Lovable 更强调「生成即可上线的完整代码」与所有权。
 
@@ -50,7 +50,7 @@ AI 应用生成平台对比：
 
 ## 总结
 
-Lovable 把「描述需求 → 得到可部署的全栈代码」这条链路做得完整且强调代码所有权，适合快速验证产品想法、给非技术团队搭内部工具或做 MVP。它与偏沙箱可控的 [Bolt.new](/blog/bolt-new/)、偏 UI 的 [v0.dev](/blog/v0-dev/) 形成同一赛道的不同侧重；真正上生产仍需工程师把关架构与安全。
+Lovable 把「描述需求 → 得到可部署的全栈代码」这条链路做得完整且强调代码所有权，适合快速验证产品想法、给非技术团队搭内部工具或做 MVP。它与偏沙箱可控的 [Bolt.new](/project/bolt-new/)、偏 UI 的 [v0.dev](/project/v0-dev/) 形成同一赛道的不同侧重；真正上生产仍需工程师把关架构与安全。
 
 ---
 

@@ -27,9 +27,9 @@ OfficeCLI 是 iOfficeAI 开源的面向 AI 智能体的 Office 命令行套件�
 AI 办公文档工具对比：
 
 - **纯 CLI + 结构化 JSON**：OfficeCLI，智能体的文件读写后端
-- **带桌面的完整套件**：[GenOffice](/blog/genoffice/)，编辑器界面 + 字节保留式编辑
-- **从零生成演示文稿**：[ppt-master](/blog/ppt-master/)、[presenton](/blog/presenton/)
-- **给开发者内嵌的 SDK**：[Univer](/blog/univer/)，在自有产品里嵌入表格/文档编辑器
+- **带桌面的完整套件**：[GenOffice](/project/genoffice/)，编辑器界面 + 字节保留式编辑
+- **从零生成演示文稿**：[ppt-master](/project/ppt-master/)、[presenton](/project/presenton/)
+- **给开发者内嵌的 SDK**：[Univer](/project/univer/)，在自有产品里嵌入表格/文档编辑器
 
 只想要一个「Agent 能调的命令行 Office 后端」，OfficeCLI 的定位最纯粹。
 
@@ -72,7 +72,7 @@ officecli view deck.pptx screenshot -o /tmp/deck.png
 ## 注意事项
 
 - **同名项目务必区分**：`officecli/officecli`（约 106 星，Shell）是另一团队「从零生成」文档的工具；本项 `iOfficeAI/OfficeCLI` 是 C# 编写的读写自动化套件
-- 不含桌面端，面向命令行与 JSON；需要图形编辑器用 [GenOffice](/blog/genoffice/)
+- 不含桌面端，面向命令行与 JSON；需要图形编辑器用 [GenOffice](/project/genoffice/)
 - 依赖文件结构路径（如 `/body/p[1]/r[1]`），复杂文档先 `view` 确认结构
 - 迭代密集（v1.0.153），命令参数以官网文档为准
 

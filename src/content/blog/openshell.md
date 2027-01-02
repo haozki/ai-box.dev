@@ -27,10 +27,10 @@ OpenShell 是 NVIDIA 开源（Apache-2.0，约 15.8K Star，Rust 编写，文档
 Agent 沙箱对比：
 
 - **OpenShell**：私有运行时 + 隔离沙箱 + 多语言 SDK，偏「自管一批自主 Agent」的运行时
-- **[E2B](/blog/e2b/)**：SDK 驱动的云端 microVM 沙箱，可托管或 BYOC
-- **[exe.dev](/blog/exe-dev/)**：可 SSH 的完整持久 Linux 虚拟机，偏开发/部署机
+- **[E2B](/project/e2b/)**：SDK 驱动的云端 microVM 沙箱，可托管或 BYOC
+- **[exe.dev](/project/exe-dev/)**：可 SSH 的完整持久 Linux 虚拟机，偏开发/部署机
 
-要在本机或自有虚拟化上安全运行一批自主 Agent，OpenShell 的私有运行时定位很清晰；与 [E2B](/blog/e2b/) 是执行隔离层的两种部署取向。
+要在本机或自有虚拟化上安全运行一批自主 Agent，OpenShell 的私有运行时定位很清晰；与 [E2B](/project/e2b/) 是执行隔离层的两种部署取向。
 
 ## 快速上手
 
@@ -58,7 +58,7 @@ curl -LsSf https://raw.githubusercontent.com/NVIDIA/OpenShell/main/install.sh | 
 
 ## 总结
 
-OpenShell 把「让自主 Agent 安全干活」落成了一个可自管的私有运行时：隔离沙箱、最小镜像、多语言 SDK 与官方技能齐备，又带 NVIDIA 的工程背书。对在意数据私有、希望在本机/自有虚拟化上受控运行 Agent 的团队，它与云端取向的 [E2B](/blog/e2b/) 形成互补；留意其匿名遥测与支持平台范围即可。
+OpenShell 把「让自主 Agent 安全干活」落成了一个可自管的私有运行时：隔离沙箱、最小镜像、多语言 SDK 与官方技能齐备，又带 NVIDIA 的工程背书。对在意数据私有、希望在本机/自有虚拟化上受控运行 Agent 的团队，它与云端取向的 [E2B](/project/e2b/) 形成互补；留意其匿名遥测与支持平台范围即可。
 
 ---
 

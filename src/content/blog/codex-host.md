@@ -27,8 +27,8 @@ CodexHost 是 BytePioneer-AI 开源（MIT，约 2.4K Star，首发于 linux.do �
 Agent 宿主/运行环境对比：
 
 - **CodexHost**：以 Codex Desktop 为壳，多 Harness 同窗与协作
-- **[AI Toolbox](/blog/ai-toolbox/)**：统管多个助手的配置与代理网关，侧重配置管理而非同窗运行
-- **[CLI-Anything](/blog/cli-anything/)**：把外部普通软件包装成 Agent CLI，对象是软件而非 Harness
+- **[AI Toolbox](/project/ai-toolbox/)**：统管多个助手的配置与代理网关，侧重配置管理而非同窗运行
+- **[CLI-Anything](/project/cli-anything/)**：把外部普通软件包装成 Agent CLI，对象是软件而非 Harness
 
 要在同一个界面里并排比较或接力使用多个编码 Harness，CodexHost 的思路很直接；与 CLI-Anything 同属「把外部能力接进当前 Agent 环境」，但接入对象不同。
 
@@ -56,7 +56,7 @@ Agent 宿主/运行环境对比：
 
 ## 总结
 
-CodexHost 把 Codex Desktop 改造成了一个多 Agent Harness 的统一工作台，同窗对比、接力协作都很方便，还保留原生交互。对经常在多个编码 Agent 之间切换或评测的开发者，它省去了反复开应用的麻烦；配置统管可配 [AI Toolbox](/blog/ai-toolbox/)。
+CodexHost 把 Codex Desktop 改造成了一个多 Agent Harness 的统一工作台，同窗对比、接力协作都很方便，还保留原生交互。对经常在多个编码 Agent 之间切换或评测的开发者，它省去了反复开应用的麻烦；配置统管可配 [AI Toolbox](/project/ai-toolbox/)。
 
 ---
 

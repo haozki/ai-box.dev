@@ -27,9 +27,9 @@ presenton 是 Presenton 开源的 AI 演示文稿生成器与 API（约 10.4K St
 AI 演示文稿工具对比：
 
 - **自托管应用 / API**：presenton，带界面、可 Docker 部署、可全本地模型
-- **编码 Agent 技能包**：[ppt-master](/blog/ppt-master/)，在对话里生成原生 PPTX
-- **本地原生 Office 套件**：[GenOffice](/blog/genoffice/)，改既有 pptx 的字节保留编辑
-- **单文件 HTML 幻灯片**：[Bento](/blog/bento/)，浏览器里编辑放映
+- **编码 Agent 技能包**：[ppt-master](/project/ppt-master/)，在对话里生成原生 PPTX
+- **本地原生 Office 套件**：[GenOffice](/project/genoffice/)，改既有 pptx 的字节保留编辑
+- **单文件 HTML 幻灯片**：[Bento](/project/bento/)，浏览器里编辑放映
 
 数据不能出内网、又要「生成 + 编辑 + 导出」完整的团队，presenton 的自托管形态正对口。
 

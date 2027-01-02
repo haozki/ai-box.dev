@@ -28,8 +28,8 @@ MultiPost 是 leaperone（UnderSky）开源的浏览器扩展（约 3.6K Star，
 社交分发与文章同步工具各有侧重：
 
 - **社交内容分发型**：MultiPost，文字/图片/视频通吃，强调免 Key 与双 API
-- **文章同步型**：[Wechatsync](/blog/wechatsync/)、[COSE](/blog/cose/)、[SyncCaster](/blog/synccaster/)，主打 Markdown 文章的样式保真
-- **海外排期型**：[Postiz](/blog/postiz/)，面向海外平台定时发布与数据分析
+- **文章同步型**：[Wechatsync](/project/wechatsync/)、[COSE](/project/cose/)、[SyncCaster](/project/synccaster/)，主打 Markdown 文章的样式保真
+- **海外排期型**：[Postiz](/project/postiz/)，面向海外平台定时发布与数据分析
 
 发图文视频动态、看重编程接口，选 MultiPost；以长文/Markdown 同步为主，选文章同步类。
 

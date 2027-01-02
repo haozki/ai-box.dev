@@ -13,7 +13,7 @@ icon: "/icons/oh-my-pi.png"
 
 ## 什么是 oh-my-pi？
 
-oh-my-pi（`omp`）是 can1357 开源的终端 AI 编程 Agent（MIT，约 31K Star），派生自极简 Agent [Pi](/blog/pi/) 并内置 30+ 工具开箱即用。它提供持久 Python/Bun 运行时、LSP 深度集成、调试适配器、浏览器/桌面自动化与子 Agent 并行分解，支持 40+ 模型提供商，以约 80k 行 Rust 内核保证编辑一次命中、读取智能摘要。
+oh-my-pi（`omp`）是 can1357 开源的终端 AI 编程 Agent（MIT，约 31K Star），派生自极简 Agent [Pi](/project/pi/) 并内置 30+ 工具开箱即用。它提供持久 Python/Bun 运行时、LSP 深度集成、调试适配器、浏览器/桌面自动化与子 Agent 并行分解，支持 40+ 模型提供商，以约 80k 行 Rust 内核保证编辑一次命中、读取智能摘要。
 
 ### 核心优势
 
@@ -27,10 +27,10 @@ oh-my-pi（`omp`）是 can1357 开源的终端 AI 编程 Agent（MIT，约 31K S
 
 终端编码 Agent 光谱里：
 
-- **极简可扩展型**：如 [Pi](/blog/pi/)，默认只给四个工具，靠扩展拼装
+- **极简可扩展型**：如 [Pi](/project/pi/)，默认只给四个工具，靠扩展拼装
 - **开箱即用全功能型**：如 oh-my-pi，内置 30+ 工具、LSP、运行时一步到位
 
-它和同作者的 [oh-my-claudecode](/blog/oh-my-claudecode/)、[oh-my-codex](/blog/oh-my-codex/) 名字相近但并非同一体系——后两者是给特定 Agent 加编排层，oh-my-pi 本身就是一个完整终端 Agent。与 [Reasonix](/blog/reasonix/)、[OpenCode](/blog/opencode/) 同属终端编码 Agent 赛道。
+它和同作者的 [oh-my-claudecode](/project/oh-my-claudecode/)、[oh-my-codex](/project/oh-my-codex/) 名字相近但并非同一体系——后两者是给特定 Agent 加编排层，oh-my-pi 本身就是一个完整终端 Agent。与 [Reasonix](/project/reasonix/)、[OpenCode](/project/opencode/) 同属终端编码 Agent 赛道。
 
 ## 快速上手
 
@@ -60,7 +60,7 @@ curl -fsSL https://omp.sh/install | sh
 
 ## 总结
 
-oh-my-pi 把「极简 Pi 的基因」和「开箱即用的全功能工具箱」结合起来，靠 Rust 内核与 LSP 联动提升编辑命中率。想要一个不折腾、装完就能干活的终端编码 Agent，它很值得试；偏爱自己拼装工作流则可看 [Pi](/blog/pi/)。
+oh-my-pi 把「极简 Pi 的基因」和「开箱即用的全功能工具箱」结合起来，靠 Rust 内核与 LSP 联动提升编辑命中率。想要一个不折腾、装完就能干活的终端编码 Agent，它很值得试；偏爱自己拼装工作流则可看 [Pi](/project/pi/)。
 
 ---
 

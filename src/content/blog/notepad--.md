@@ -27,7 +27,7 @@ Notepad-- 是 cxasm 开源（GPL-3.0，约 10.4K Star）的跨平台文本编辑
 轻量文本编辑器对比：
 
 - **Notepad--**：跨平台（含国产 Linux）+ Lua 插件，Notepad++ 的跨平台替代
-- **[Notepad3](/blog/notepad3/) / [Notepad4](/blog/notepad4/)**：Notepad2 系分支，专注 Windows 便携与绿色单文件
+- **[Notepad3](/project/notepad3/) / [Notepad4](/project/notepad4/)**：Notepad2 系分支，专注 Windows 便携与绿色单文件
 - **Notepad++**：Windows 老牌，插件生态最大但不跨平台
 
 需要跨 Windows/Linux/macOS 统一工具链，Notepad-- 是这一组里唯一的选择；只在 Windows 上要极致便携则看 Notepad3 / Notepad4。
@@ -66,7 +66,7 @@ cd build && make -j && cpack
 
 ## 总结
 
-Notepad-- 以「跨平台 + 国产 Linux 适配 + Lua 插件」在庞大的 Notepad 系编辑器里占住了独特位置，是国产系统与多平台办公场景下很实用的 Notepad++ 替代。只在 Windows 上追求单文件绿色可看 [Notepad3](/blog/notepad3/)、[Notepad4](/blog/notepad4/)；跨平台一致体验则首选它。
+Notepad-- 以「跨平台 + 国产 Linux 适配 + Lua 插件」在庞大的 Notepad 系编辑器里占住了独特位置，是国产系统与多平台办公场景下很实用的 Notepad++ 替代。只在 Windows 上追求单文件绿色可看 [Notepad3](/project/notepad3/)、[Notepad4](/project/notepad4/)；跨平台一致体验则首选它。
 
 ---
 

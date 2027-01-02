@@ -27,9 +27,9 @@ Dzine 是在线 AI 图像与视频设计平台（dzine.ai，闭源订阅制）�
 AI 设计平台对比：
 
 - **对话改图 + 图层可控 + 视频一体**：Dzine，面向需要反复精修的商业设计
-- **品牌套件与矢量导出**：[Lovart](/blog/lovart/)，更偏从零生成整套品牌资产
-- **本地开源合成 + Agent 可编程**：[Compositor](/blog/compositor/)，适合要掌控工程文件的人
-- **节点式图像工作流**：[ComfyUI](/blog/comfyui/)，适合模型玩家与批量流水线
+- **品牌套件与矢量导出**：[Lovart](/project/lovart/)，更偏从零生成整套品牌资产
+- **本地开源合成 + Agent 可编程**：[Compositor](/project/compositor/)，适合要掌控工程文件的人
+- **节点式图像工作流**：[ComfyUI](/project/comfyui/)，适合模型玩家与批量流水线
 
 如果团队协作里既要 AI 提速、又要能按甲方意见逐处微调，Dzine 这类「可控生成」平台比纯文生图工具更实用。
 

@@ -26,8 +26,8 @@ CodeGeeX 是开源的多语言代码生成模型（Apache-2.0），支持 Python
 
 AI 编程辅助大致分两类：
 
-- **补全/问答插件类**：如 CodeGeeX、[Fitten Code](/blog/fitten-code/)、[GitHub Copilot](/blog/github-copilot/)，嵌在 IDE 里做行级补全、注释与问答
-- **自主 Agent 类**：如 [Claude Code](/blog/claude-code/)、[Codex](/blog/codex/)，能理解整库并自主完成多步任务
+- **补全/问答插件类**：如 CodeGeeX、[Fitten Code](/project/fitten-code/)、[GitHub Copilot](/project/github-copilot/)，嵌在 IDE 里做行级补全、注释与问答
+- **自主 Agent 类**：如 [Claude Code](/project/claude-code/)、[Codex](/project/codex/)，能理解整库并自主完成多步任务
 
 CodeGeeX 定位偏前者，且带「开源模型 + 国产团队 + 免费插件」标签，适合日常编码辅助、或想在国产模型与开源Weights基础上做定制的团队。
 
@@ -63,7 +63,7 @@ pip install -e .
 
 ## 总结
 
-CodeGeeX 把「开源多语言代码模型」和「免费 IDE 插件」结合起来，适合想要轻量、免费、国产背景的日常编码辅助，或有模型研究需求的开发者。若追求更快的补全响应，可一并看看 [Fitten Code](/blog/fitten-code/)。
+CodeGeeX 把「开源多语言代码模型」和「免费 IDE 插件」结合起来，适合想要轻量、免费、国产背景的日常编码辅助，或有模型研究需求的开发者。若追求更快的补全响应，可一并看看 [Fitten Code](/project/fitten-code/)。
 
 ---
 

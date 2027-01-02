@@ -1,0 +1,322 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => {
+    return import.meta.env.PROD ? !data.draft : true;
+  });
+  
+  return posts.map(post => ({
+    params: { id: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+
+const formattedDate = post.data.pubDate.toLocaleDateString('zh-CN', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+---
+
+<BaseLayout title={`${post.data.title} - AIBOX`}>
+  <main class="blog-post">
+    <div class="container">
+      <article class="article" data-pagefind-body>
+        <header class="article-header">
+          {post.data.icon && (
+            <img class="article-icon" src={post.data.icon} alt={`${post.data.name} 图标`} width="56" height="56" />
+          )}
+          <div class="article-meta">
+            <time datetime={post.data.pubDate.toISOString()}>
+              {formattedDate}
+            </time>
+            <span class="article-author">{post.data.author}</span>
+          </div>
+          
+          <h1 class="article-title">{post.data.title}</h1>
+          
+          {post.data.tags.length > 0 && (
+            <div class="article-tags">
+              {post.data.tags.map(tag => (
+                <span class="tag">{tag}</span>
+              ))}
+            </div>
+          )}
+        </header>
+        
+        <div class="article-content">
+          <Content />
+        </div>
+        
+        <footer class="article-footer">
+          <nav class="back-link">
+            <a href="/explore/" class="btn btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+              返回发现
+            </a>
+          </nav>
+        </footer>
+      </article>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .blog-post {
+    padding: 4rem 0 5rem;
+    min-height: calc(100vh - 62px);
+  }
+  
+  .container {
+    max-width: var(--article-container, 800px);
+    margin: 0 auto;
+    padding: 0 2rem;
+    width: 100%;
+  }
+  
+  .article {
+    background: var(--surface);
+    border-radius: var(--card-stroke-radius);
+    border: var(--card-stroke-width) solid var(--card-stroke-color);
+    box-shadow: var(--card-stroke-shadow);
+    overflow: hidden;
+  }
+  
+  .article-header {
+    padding: var(--article-pad) var(--article-pad) calc(var(--article-pad) * 0.67);
+    border-bottom: 1px solid var(--border);
+  }
+  
+  .article-icon {
+    display: var(--article-icon-display);
+    width: 56px;
+    height: 56px;
+    border-radius: var(--icon-radius);
+    object-fit: cover;
+    margin-bottom: 1.25rem;
+  }
+  
+  .article-meta {
+    display: flex;
+    gap: 1.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .article-author {
+    color: var(--primary);
+    font-weight: 500;
+  }
+  
+  .article-title {
+    font-size: var(--article-title-size);
+    margin-bottom: 1.25rem;
+    line-height: var(--article-title-lh);
+    color: var(--text);
+  }
+  
+  .article-tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .tag {
+    background: var(--bg-secondary);
+    color: var(--primary);
+    padding: 0.375rem 1rem;
+    border-radius: var(--radius-lg);
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: 1px solid var(--border);
+    transition: all 0.2s ease;
+  }
+  
+  .tag:hover {
+    background: var(--tag-hover-bg);
+    color: var(--tag-hover-color);
+    border-color: var(--tag-hover-border);
+  }
+  
+  .article-content {
+    padding: var(--article-pad);
+    line-height: var(--article-body-lh);
+    color: var(--text);
+  }
+  
+  .article-content :global(h2) {
+    color: var(--primary);
+    font-size: var(--article-h2-size);
+    margin-top: var(--article-h2-mt);
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--border);
+  }
+  
+  .article-content :global(h3) {
+    color: var(--secondary);
+    font-size: var(--article-h3-size);
+    margin-top: var(--article-h3-mt);
+    margin-bottom: 0.75rem;
+  }
+  
+  .article-content :global(p) {
+    margin-bottom: 1.25rem;
+    font-size: var(--article-body-size);
+  }
+  
+  .article-content :global(ul),
+  .article-content :global(ol) {
+    margin-bottom: 1.25rem;
+    padding-left: 2rem;
+  }
+  
+  .article-content :global(li) {
+    margin-bottom: 0.65rem;
+    font-size: var(--article-body-size);
+  }
+  
+  .article-content :global(code) {
+    background: var(--bg-secondary);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    color: var(--primary);
+    border: 1px solid var(--border);
+  }
+  
+  .article-content :global(pre) {
+    background: var(--text);
+    color: var(--bg);
+    padding: 1.5rem;
+    border-radius: var(--radius-lg);
+    overflow-x: auto;
+    margin-bottom: 2rem;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  
+  .article-content :global(pre code) {
+    background: none;
+    padding: 0;
+    color: inherit;
+    border: none;
+  }
+  
+  .article-content :global(blockquote) {
+    border-left: 4px solid var(--primary);
+    padding: 1rem 1.5rem;
+    margin: 2rem 0;
+    background: var(--bg-secondary);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+  
+  .article-content :global(strong) {
+    color: var(--primary);
+    font-weight: 600;
+  }
+  
+  .article-content :global(a) {
+    color: var(--secondary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease;
+  }
+  
+  .article-content :global(a:hover) {
+    color: var(--primary);
+  }
+  
+  .article-footer {
+    padding: calc(var(--article-pad) * 0.67) var(--article-pad);
+    border-top: 1px solid var(--border);
+    background: var(--bg-secondary);
+  }
+  
+  .back-link {
+    display: flex;
+    justify-content: flex-start;
+  }
+  
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-lg);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .btn-secondary {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+  }
+  
+  .btn-secondary:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+  }
+  
+  .btn-icon {
+    width: 1rem;
+    height: 1rem;
+    transition: transform 0.3s ease;
+  }
+  
+  .btn:hover .btn-icon {
+    transform: translateX(-4px);
+  }
+  
+  @media (max-width: 768px) {
+    .blog-post {
+      padding: 2.5rem 0 3rem;
+    }
+    
+    .article-header {
+      padding: var(--article-pad-mobile) var(--article-pad-mobile) calc(var(--article-pad-mobile) * 0.75);
+    }
+    
+    .article-content {
+      padding: var(--article-pad-mobile);
+    }
+    
+    .article-footer {
+      padding: var(--article-pad-mobile);
+    }
+    
+    .article-title {
+      font-size: var(--article-title-size-mobile);
+    }
+    
+    .article-meta {
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    
+    .article-content :global(h2) {
+      font-size: var(--article-h2-size-mobile);
+    }
+    
+    .article-content :global(h3) {
+      font-size: var(--article-h3-size-mobile);
+    }
+  }
+</style>

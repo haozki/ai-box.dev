@@ -27,7 +27,7 @@ OpenPets 是 [OpenPetsHQ/openpets](https://github.com/OpenPetsHQ/openpets)（官
 桌面宠物对比：
 
 - **联动 AI 编程 Agent**：OpenPets
-- **键鼠输入同步陪伴**：[bongocat](/blog/bongocat/)、[clack-clack](/blog/clack-clack/)、[kurocat](/blog/kurocat/)、[keycat](/blog/keycat/)
+- **键鼠输入同步陪伴**：[bongocat](/project/bongocat/)、[clack-clack](/project/clack-clack/)、[kurocat](/project/kurocat/)、[keycat](/project/keycat/)
 
 OpenPets 把桌宠的场景从「打字装饰」扩展到「AI 协作氛围」，是这一波 Agent 桌宠的代表。
 

@@ -27,10 +27,10 @@ v0.dev 是 Vercel 推出的闭源商业前端 UI 生成工具（官网 v0.dev）
 AI 前端/应用生成对比：
 
 - **v0.dev**：聚焦 React + Tailwind UI 组件与页面，视觉质量与 Vercel 集成突出
-- **[Bolt.new](/blog/bolt-new/)**：浏览器内全栈环境，前后端 + 数据库一体
-- **[Lovable](/blog/lovable/)**：全栈应用生成，强调代码所有权与生产级输出
+- **[Bolt.new](/project/bolt-new/)**：浏览器内全栈环境，前后端 + 数据库一体
+- **[Lovable](/project/lovable/)**：全栈应用生成，强调代码所有权与生产级输出
 
-只想快速搞定界面、后端自己写，v0.dev 最轻；要完整全栈应用则看 Bolt.new 或 Lovable；与 [AI SDK](/blog/ai-sdk/)、[Vercel](/blog/vercel/) 同属 Vercel 生态。
+只想快速搞定界面、后端自己写，v0.dev 最轻；要完整全栈应用则看 Bolt.new 或 Lovable；与 [AI SDK](/project/ai-sdk/)、[Vercel](/project/vercel/) 同属 Vercel 生态。
 
 ## 快速上手
 
@@ -50,7 +50,7 @@ AI 前端/应用生成对比：
 
 ## 总结
 
-v0.dev 把「描述界面 → 拿到现代 React + Tailwind 代码」做到了快速且好看，是做 UI 原型、落地页和设计探索的高效率工具。它专注前端层，与覆盖全栈的 [Bolt.new](/blog/bolt-new/)、[Lovable](/blog/lovable/) 形成互补，并借 [Vercel](/blog/vercel/) 完成从生成到上线的闭环。
+v0.dev 把「描述界面 → 拿到现代 React + Tailwind 代码」做到了快速且好看，是做 UI 原型、落地页和设计探索的高效率工具。它专注前端层，与覆盖全栈的 [Bolt.new](/project/bolt-new/)、[Lovable](/project/lovable/) 形成互补，并借 [Vercel](/project/vercel/) 完成从生成到上线的闭环。
 
 ---
 

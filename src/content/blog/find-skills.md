@@ -27,8 +27,8 @@ Find Skills 是 `vercel-labs/skills` 中的官方技能（约 22.8K Star，官�
 技能生态里的「找」与「审」是两件事：
 
 - **发现与安装型**：Find Skills，解决「有没有、去哪装」
-- **安装前审计型**：[skill-vetter](/blog/skill-vetter/)，解决「装了安不安全」
-- **创作型**：[skill-creator](/blog/skill-creator/)，解决「没有就自己造」
+- **安装前审计型**：[skill-vetter](/project/skill-vetter/)，解决「装了安不安全」
+- **创作型**：[skill-creator](/project/skill-creator/)，解决「没有就自己造」
 
 Recommended 工作流是：先用 Find Skills 搜，再用 skill-vetter 过一遍安全，找不到合适的再考虑自己写。
 

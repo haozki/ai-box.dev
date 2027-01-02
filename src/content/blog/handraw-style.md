@@ -24,7 +24,7 @@ Handraw Style 是 yang0 开源的技能与提示词图鉴（约 8.3K Star，MIT 
 
 ### 市场定位
 
-「给 Agent 定死画风」的提示词型技能还有 [oil-visual](/blog/oil-visual/)：
+「给 Agent 定死画风」的提示词型技能还有 [oil-visual](/project/oil-visual/)：
 
 - **Handraw Style**：宽画风库 + 编号检索 + 产出提示词，真正出图交给 Midjourney / DALL·E 3 / SD / Flux 等模型
 - **Oil Visual**：只覆盖一种漫画墨线风格，交付物是配图本身

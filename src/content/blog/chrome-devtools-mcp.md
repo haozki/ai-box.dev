@@ -27,9 +27,9 @@ Chrome DevTools MCP 是 Google ChromeDevTools 团队开源的 MCP 服务与技�
 浏览器与 Web 质量相关技能可分两类：
 
 - **调试诊断型**：如 Chrome DevTools MCP，连上真实浏览器查运行时问题
-- **规范审计型**：如 [web-quality-skills](/blog/web-quality-skills/)、[ui-skills](/blog/ui-skills/)，基于 Lighthouse 与规则做静态/审计式优化
+- **规范审计型**：如 [web-quality-skills](/project/web-quality-skills/)、[ui-skills](/project/ui-skills/)，基于 Lighthouse 与规则做静态/审计式优化
 
-排查「页面为什么白屏、为什么卡、按钮为什么点不动」用 Chrome DevTools MCP；系统性提升 SEO、无障碍与性能评分，则配合 web-quality-skills 更全面。检索代码库结构的问题可交给 [codegraph](/blog/codegraph/)。
+排查「页面为什么白屏、为什么卡、按钮为什么点不动」用 Chrome DevTools MCP；系统性提升 SEO、无障碍与性能评分，则配合 web-quality-skills 更全面。检索代码库结构的问题可交给 [codegraph](/project/codegraph/)。
 
 ## 快速上手
 
@@ -54,7 +54,7 @@ Agent 会启动浏览器、读取控制台与 DOM 状态，定位问题后再改
 
 - **先起本地服务**：调试前确保目标页面可访问，本地开发服务器最方便反复验证
 - **问题说具体**：指明视口尺寸、复现步骤或关注指标（如 LCP、内存增长），能显著缩短排查路径
-- **与性能优化技能联用**：先靠本技能定位瓶颈，再按 [web-quality-skills](/blog/web-quality-skills/) 的规范系统优化
+- **与性能优化技能联用**：先靠本技能定位瓶颈，再按 [web-quality-skills](/project/web-quality-skills/) 的规范系统优化
 
 ## 注意事项
 

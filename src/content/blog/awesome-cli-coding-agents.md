@@ -27,7 +27,7 @@ awesome-cli-coding-agents 是 [bradAGI/awesome-cli-coding-agents](https://github
 终端代理生态清单对比：
 
 - **覆盖广、含闭源与编排层**：awesome-cli-coding-agents
-- **聚焦 opencode 一家**：[awesome-opencode](/blog/awesome-opencode/)，且条目数据化为 YAML
+- **聚焦 opencode 一家**：[awesome-opencode](/project/awesome-opencode/)，且条目数据化为 YAML
 
 想建立终端编码代理生态的整体认知，这份分层地图最适合起步。
 

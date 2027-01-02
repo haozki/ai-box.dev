@@ -26,9 +26,9 @@ ego lite 是 [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)（官�
 
 AI 浏览器对比：
 
-- **自带浏览器、人与 Agent 共享**：ego lite、[browseros](/blog/browseros/)，登录态真实可用
-- **桥接现有浏览器**：[browserskill](/blog/browserskill/)、[kimi-webbridge](/blog/kimi-webbridge/)，不换本体
-- **框架 + 另驱浏览器**：[browser-use](/blog/browser-use/)、[agent-browser](/blog/agent-browser/)
+- **自带浏览器、人与 Agent 共享**：ego lite、[browseros](/project/browseros/)，登录态真实可用
+- **桥接现有浏览器**：[browserskill](/project/browserskill/)、[kimi-webbridge](/project/kimi-webbridge/)，不换本体
+- **框架 + 另驱浏览器**：[browser-use](/project/browser-use/)、[agent-browser](/project/agent-browser/)
 
 想让 Claude Code / Codex / Cursor 安全复用本人登录态、并行完成网页操作，ego lite 的 Space 隔离很对味。
 

@@ -28,9 +28,9 @@ Postiz 是 gitroomhq 开源的社交媒体排期与分发平台（AGPL-3.0，约
 社媒分发工具按部署与平台侧重区分：
 
 - **海外排期自托管型**：Postiz，28+ 海外平台 + 完整排期/分析 + MCP
-- **国内视频矩阵型**：[MatrixMedia](/blog/matrixmedia/)，8 个国内视频平台 + Electron/MCP
-- **全链路营销型**：[AiToEarn](/blog/aitoearn/)，国内外 14 平台 + AI 创作与变现
-- **轻量同步扩展型**：[MultiPost](/blog/multipost/)、[Wechatsync](/blog/wechatsync/)
+- **国内视频矩阵型**：[MatrixMedia](/project/matrixmedia/)，8 个国内视频平台 + Electron/MCP
+- **全链路营销型**：[AiToEarn](/project/aitoearn/)，国内外 14 平台 + AI 创作与变现
+- **轻量同步扩展型**：[MultiPost](/project/multipost/)、[Wechatsync](/project/wechatsync/)
 
 经营海外社媒、看重排期与数据、又想掌控数据，Postiz 是最完整的开源方案。
 

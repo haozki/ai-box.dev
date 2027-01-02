@@ -27,7 +27,7 @@ Claw-Eval 是北大（PKU）与港大（HKU）学术团队（项目负责人 Lei
 Agent 评测框架对比：
 
 - **Claw-Eval**：学术严谨、强调安全与鲁棒、Pass^3 稳定性指标，适合深度评估自主 Agent
-- **[Arena](/blog/arena/)**：人类盲测投票，看模型综合主观口碑
+- **[Arena](/project/arena/)**：人类盲测投票，看模型综合主观口碑
 - **Terminal-Bench / SWE-bench**：聚焦终端与代码修复等单一能力维度
 
 需要判断「Agent 能不能在生产里稳定可靠地干活」，Claw-Eval 的三维度与多次试验设计更有参考价值。
@@ -68,7 +68,7 @@ claw-eval batch --config model_configs/claude_opus_46.yaml --sandbox --trials 3 
 
 ## 总结
 
-Claw-Eval 把「Agent 到底靠不靠谱」拆成完成度、安全性、鲁棒性三把尺子，再用 Pass^3 逼出稳定性真相。对要严肃评估自主 Agent 上线风险的团队，它比单次成功率的参考性强得多；与 [OpenRouter](/blog/openrouter/) 的模型接入配合可方便批量跑多模型对比。
+Claw-Eval 把「Agent 到底靠不靠谱」拆成完成度、安全性、鲁棒性三把尺子，再用 Pass^3 逼出稳定性真相。对要严肃评估自主 Agent 上线风险的团队，它比单次成功率的参考性强得多；与 [OpenRouter](/project/openrouter/) 的模型接入配合可方便批量跑多模型对比。
 
 ---
 

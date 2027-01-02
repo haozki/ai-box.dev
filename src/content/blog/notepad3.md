@@ -28,8 +28,8 @@ Notepad3 是 Rizonesoft 开源（BSD 3-Clause，约 6.7K Star，官网 rizonesof
 Notepad2 系轻量编辑器对比：
 
 - **Notepad3**：最侧重便携与系统记事本替换，功能均衡、绿色免安装
-- **[Notepad4](/blog/notepad4/)**：现代化 C++ 重写，语法标准更跟进、单文件绿色
-- **[Notepad--](/blog/notepad--/)**：跨平台分支，覆盖 Linux/macOS 与国产系统
+- **[Notepad4](/project/notepad4/)**：现代化 C++ 重写，语法标准更跟进、单文件绿色
+- **[Notepad--](/project/notepad--/)**：跨平台分支，覆盖 Linux/macOS 与国产系统
 
 三者和 Notepad++ 同属轻量编辑器谱系，Notepad3 的关键词是「便携 + 记事本替代」。
 
@@ -53,11 +53,11 @@ Notepad2 系轻量编辑器对比：
 
 - 许可为 BSD 3-Clause，许可文件实际位于 `Build/Docs/License.txt`（不在仓库根）
 - 官网为 Rizonesoft 产品页，中文站 notepad3.cn 为非官方
-- 仅面向 Windows，跨平台需求请看 [Notepad--](/blog/notepad--/)
+- 仅面向 Windows，跨平台需求请看 [Notepad--](/project/notepad--/)
 
 ## 总结
 
-Notepad3 把「绿色便携 + 免安装 + 可替换记事本」做到了极致，同时没在正则搜索、编码转换与文件加密上妥协。对经常在不固定电脑上处理文本、或想让记事本更好用的 Windows 用户，它是非常省心的选择；追新语法标准可看 [Notepad4](/blog/notepad4/)，跨平台则看 [Notepad--](/blog/notepad--/)。
+Notepad3 把「绿色便携 + 免安装 + 可替换记事本」做到了极致，同时没在正则搜索、编码转换与文件加密上妥协。对经常在不固定电脑上处理文本、或想让记事本更好用的 Windows 用户，它是非常省心的选择；追新语法标准可看 [Notepad4](/project/notepad4/)，跨平台则看 [Notepad--](/project/notepad--/)。
 
 ---
 

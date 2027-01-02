@@ -27,9 +27,9 @@ Lucide 是 lucide-icons 社区维护的开源 SVG 图标库（约 24.9K Star，I
 图标库对比：
 
 - **线条统一、框架包细**：Lucide，现代 Web 界面的默认线条图标
-- **品类最全**：[Font Awesome](/blog/font-awesome/)，冷门品类命中率高
-- **移动端双风格**：[Ionicons](/blog/ionicons/)，iOS/Material 变体
-- **品牌单色**：[Simple Icons](/blog/simple-icons/)，品牌标场景
+- **品类最全**：[Font Awesome](/project/font-awesome/)，冷门品类命中率高
+- **移动端双风格**：[Ionicons](/project/ionicons/)，iOS/Material 变体
+- **品牌单色**：[Simple Icons](/project/simple-icons/)，品牌标场景
 
 界面图标追求「干净、一致、好定制」，Lucide 是当下最顺手的答案。
 

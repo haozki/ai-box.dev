@@ -27,8 +27,8 @@ OpenCut 是 OpenCut-app 开源的免费多端视频编辑器（约 89.7K Star，
 视频编辑工具对比：
 
 - **开源自托管、多端规划**：OpenCut，面向想要可控与可扩展的剪辑
-- **对话式 Agent 剪辑**：[video-use](/blog/video-use/)，以 Skill 形式让 Agent 剪已有素材
-- **节点画布商业平台**：[LibTV](/blog/libtv/)，托管式视频创作与编排
+- **对话式 Agent 剪辑**：[video-use](/project/video-use/)，以 Skill 形式让 Agent 剪已有素材
+- **节点画布商业平台**：[LibTV](/project/libtv/)，托管式视频创作与编排
 - **闭源主流**：剪映 / CapCut，功能成熟但闭源云端
 
 想要一套能自托管、未来还能接 Agent 与插件的剪辑底座，OpenCut 是开源圈里最受关注的选择之一。

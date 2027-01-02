@@ -13,7 +13,7 @@ Clash 的配置里，规则往往是最长、最需要持续维护的一段。cl
 
 ## 什么是 clash-rules？
 
-clash-rules 是 [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules)（约 28.6K Star，GPL-3.0）面向 Clash Premium 内核的分流规则集。它把域名按直连（direct）、代理（proxy）、广告拦截（reject）、私有网络（private）四类，以纯文本列表形式每日自动构建发布，版本号即时间戳；规则文件可直接作为 `rule-providers` 的远程源接入，兼容 ClashX Pro、Clash for Windows、Clash Verge Rev、[clashparty](/blog/clashparty/) 等基于该内核的图形客户端，另提供约 12 小时延迟的 jsDelivr 镜像。仓库本身仅含 LICENSE 与 README，产出物是持续更新的规则数据。
+clash-rules 是 [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules)（约 28.6K Star，GPL-3.0）面向 Clash Premium 内核的分流规则集。它把域名按直连（direct）、代理（proxy）、广告拦截（reject）、私有网络（private）四类，以纯文本列表形式每日自动构建发布，版本号即时间戳；规则文件可直接作为 `rule-providers` 的远程源接入，兼容 ClashX Pro、Clash for Windows、Clash Verge Rev、[clashparty](/project/clashparty/) 等基于该内核的图形客户端，另提供约 12 小时延迟的 jsDelivr 镜像。仓库本身仅含 LICENSE 与 README，产出物是持续更新的规则数据。
 
 ### 核心优势
 
@@ -27,8 +27,8 @@ clash-rules 是 [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash
 分流规则集对比：
 
 - **四类 rule-providers 纯文本列表**：clash-rules
-- **碎片化规则 + 转换样例**：[acl4ssr](/blog/acl4ssr/)
-- **代理内核与客户端**：[clash](/blog/clash/)
+- **碎片化规则 + 转换样例**：[acl4ssr](/project/acl4ssr/)
+- **代理内核与客户端**：[clash](/project/clash/)
 
 偏好「分类清晰、标准 provider 接入」的用户，clash-rules 配置起来最干净。
 

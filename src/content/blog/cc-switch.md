@@ -27,8 +27,8 @@ cc-switch 是 farion1231 / 社区开源的跨平台桌面应用（MIT，官网 c
 AI 编程工具配置管理对比：
 
 - **cc-switch**：桌面 GUI，聚焦 Claude Code 等主流编码 CLI 的配置切换，简单直观
-- **[cc-switch-cli](/blog/cc-switch-cli/)**：其 CLI 衍生版，TUI / 脚本化，适合终端党，WebDAV 兼容
-- **[AI Toolbox](/blog/ai-toolbox/)**：覆盖 7 类助手 + 内置代理网关与用量统计，功能更综合
+- **[cc-switch-cli](/project/cc-switch-cli/)**：其 CLI 衍生版，TUI / 脚本化，适合终端党，WebDAV 兼容
+- **[AI Toolbox](/project/ai-toolbox/)**：覆盖 7 类助手 + 内置代理网关与用量统计，功能更综合
 
 只求图形界面快速切换供应商，cc-switch 最省心；要命令行或代理网关则看上面两者。
 
@@ -52,7 +52,7 @@ Windows / Linux 从项目 Releases 下载安装包。
 
 - **给 provider 起清晰名字**：按用途或供应商命名，切换时一眼分辨
 - **备份配置**：provider 信息积累多了价值不低，留意应用内的同步/导出能力
-- **与 CLI 版混用时开 WebDAV**：桌面版和 [cc-switch-cli](/blog/cc-switch-cli/) 可通过 WebDAV 共享配置
+- **与 CLI 版混用时开 WebDAV**：桌面版和 [cc-switch-cli](/project/cc-switch-cli/) 可通过 WebDAV 共享配置
 
 ## 注意事项
 
@@ -62,7 +62,7 @@ Windows / Linux 从项目 Releases 下载安装包。
 
 ## 总结
 
-cc-switch 把「多 AI 编程工具换供应商」从手改 JSON 变成了托盘点一下的事，界面清爽、上手门槛低。它是 Claude Code 等 CLI 多供应商用户的轻量首选；需要命令行自动化看 [cc-switch-cli](/blog/cc-switch-cli/)，需要跨多助手与代理网关看 [AI Toolbox](/blog/ai-toolbox/)。
+cc-switch 把「多 AI 编程工具换供应商」从手改 JSON 变成了托盘点一下的事，界面清爽、上手门槛低。它是 Claude Code 等 CLI 多供应商用户的轻量首选；需要命令行自动化看 [cc-switch-cli](/project/cc-switch-cli/)，需要跨多助手与代理网关看 [AI Toolbox](/project/ai-toolbox/)。
 
 ---
 

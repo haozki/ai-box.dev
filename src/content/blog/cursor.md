@@ -27,9 +27,9 @@ Cursor 是 Anysphere 推出的基于 VS Code 的 AI 原生代码编辑器（商�
 
 AI 编程工具大致分三派：
 
-- **AI 原生编辑器**：如 Cursor、[Trae](/blog/trae/)，在编辑器内深度集成 AI
-- **IDE 插件**：如 [GitHub Copilot](/blog/github-copilot/)、[CodeGeeX](/blog/codegeex/)、[Fitten Code](/blog/fitten-code/)，给既有 IDE 加 AI
-- **终端 / 自主 Agent**：如 [Claude Code](/blog/claude-code/)、[Codex](/blog/codex/)，命令行里接任务自主执行
+- **AI 原生编辑器**：如 Cursor、[Trae](/project/trae/)，在编辑器内深度集成 AI
+- **IDE 插件**：如 [GitHub Copilot](/project/github-copilot/)、[CodeGeeX](/project/codegeex/)、[Fitten Code](/project/fitten-code/)，给既有 IDE 加 AI
+- **终端 / 自主 Agent**：如 [Claude Code](/project/claude-code/)、[Codex](/project/codex/)，命令行里接任务自主执行
 
 Cursor 适合「手不离键盘、边写边用 AI」的开发者；若更想要端到端自主完成整段需求，可看 Trae 的 SOLO 或终端 Agent。
 
@@ -59,7 +59,7 @@ Cursor 适合「手不离键盘、边写边用 AI」的开发者；若更想要�
 
 ## 总结
 
-Cursor 把 AI 补全、内联修改与多文件 Composer 融进了熟悉的 VS Code 手感里，是「人机协同写代码」这条路线上的标杆。想让 AI 时刻陪在身旁又不离开编辑器，它是首选之一；想要更自动化的端到端执行，可以对比 [Trae](/blog/trae/) 和终端 Agent。
+Cursor 把 AI 补全、内联修改与多文件 Composer 融进了熟悉的 VS Code 手感里，是「人机协同写代码」这条路线上的标杆。想让 AI 时刻陪在身旁又不离开编辑器，它是首选之一；想要更自动化的端到端执行，可以对比 [Trae](/project/trae/) 和终端 Agent。
 
 ---
 

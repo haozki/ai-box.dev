@@ -27,9 +27,9 @@ HyperFrames 是 heygen-com 开源的 HTML/CSS 视频框架（约 49.4K Star，sk
 程序化视频框架对比：
 
 - **原生 HTML/CSS**：HyperFrames，最贴近 Web 技术栈，Agent 接入成熟
-- **React 组件**：[Remotion](/blog/remotion/)，适合已在 React 体系内的团队、逐帧控制更细
-- **TypeScript 生成器函数**：[Motion Canvas](/blog/motion-canvas/)，偏矢量信息动画与配音同步
-- **一体化工作台**：[html-video](/blog/html-video/)，把 HyperFrames 作为默认引擎包成产品
+- **React 组件**：[Remotion](/project/remotion/)，适合已在 React 体系内的团队、逐帧控制更细
+- **TypeScript 生成器函数**：[Motion Canvas](/project/motion-canvas/)，偏矢量信息动画与配音同步
+- **一体化工作台**：[html-video](/project/html-video/)，把 HyperFrames 作为默认引擎包成产品
 
 如果团队是 Web 背景、又想让 Agent 参与出片，HyperFrames 是这一路线里最主流的底座。
 

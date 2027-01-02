@@ -28,8 +28,8 @@ Graphify 是 Graphify Labs 开源的代码知识图谱技能（Apache-2.0，约 
 「代码库 → 知识图谱」方向有几个代表：
 
 - **多材料确定性图型**：Graphify，强调本地解析 + 非向量图查询 + 覆盖文档/PDF/SQL
-- **轻量索引型**：[codegraph](/blog/codegraph/)，AST + SQLite + MCP，主打工具调用与 token 节省
-- **多 Agent 语义型**：[understand-anything](/blog/understand-anything/)，多 Agent 流水线 + 语义搜索
+- **轻量索引型**：[codegraph](/project/codegraph/)，AST + SQLite + MCP，主打工具调用与 token 节省
+- **多 Agent 语义型**：[understand-anything](/project/understand-anything/)，多 Agent 流水线 + 语义搜索
 
 想追踪「这个改动会影响哪些文档与表」这类跨材料关系，Graphify 更全面；只求最快、最省 token 的代码符号查询，codegraph 更轻。
 

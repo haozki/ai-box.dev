@@ -31,7 +31,7 @@ Snipaste 是独立开发者维护的闭源截图与贴图软件（官网 snipast
 - **系统自带截图（Win+Shift+S / 微信截图）**：轻量但无钉屏与取色体系
 - **PixPix / ShareX**：ShareX 偏开源与上传分享，Snipaste 偏贴图与取色手感
 
-经常需要「对照参考改界面、取色、标注」，Snipaste 很难替代；与 [SpaceSniffer](/blog/spacesniffer/) 同属 Windows 桌面实用工具但用途不同。
+经常需要「对照参考改界面、取色、标注」，Snipaste 很难替代；与 [SpaceSniffer](/project/spacesniffer/) 同属 Windows 桌面实用工具但用途不同。
 
 ## 快速上手
 

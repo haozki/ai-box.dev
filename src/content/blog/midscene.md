@@ -27,8 +27,8 @@ Midscene.js 是 [web-infra-dev/midscene](https://github.com/web-infra-dev/midsce
 浏览器 / UI 自动化对比：
 
 - **视觉驱动 E2E**：Midscene.js，跨端、免 selector、面向测试
-- **自然语言代理**：[browser-use](/blog/browser-use/)、[stagehand](/blog/stagehand/)，偏代理式网页任务
-- **确定性底层**：[playwright](/blog/playwright/)、[puppeteer](/blog/puppeteer/)，Midscene 的 Web 集成底座
+- **自然语言代理**：[browser-use](/project/browser-use/)、[stagehand](/project/stagehand/)，偏代理式网页任务
+- **确定性底层**：[playwright](/project/playwright/)、[puppeteer](/project/puppeteer/)，Midscene 的 Web 集成底座
 
 当痛点是「用例因页面改版频繁失效」，且要覆盖移动端与桌面端时，Midscene 的视觉路线优势明显。
 

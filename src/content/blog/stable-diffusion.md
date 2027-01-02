@@ -28,8 +28,8 @@ Stable Diffusion 是由 CompVis（慕尼黑大学）与 Stability AI 支持提�
 
 - **模型权重**：以 Hugging Face 的 `stabilityai` 组织为准（SDXL 1.0、SD 3.5 Large / Medium / Turbo 等，采用 Stability AI Community License）
 - **训练/推理代码**：`Stability-AI/generative-models`（SDXL、SVD 等，MIT，官方新主入口）
-- **本地跑图前端**：[ComfyUI](/blog/comfyui/)（节点式、最推荐，支持 SD1.5/SDXL/SD3.5/FLUX）、[Stable Diffusion WebUI](/blog/stable-diffusion-webui/)（AUTOMATIC1111，用户基数最大）、SD WebUI Forge、SD.Next、InvokeAI
-- **托管在线服务**：[LiblibAI](/blog/liblibai/)、[Stable Diffusion Online](/blog/stablediffusionweb/)，免本地显卡
+- **本地跑图前端**：[ComfyUI](/project/comfyui/)（节点式、最推荐，支持 SD1.5/SDXL/SD3.5/FLUX）、[Stable Diffusion WebUI](/project/stable-diffusion-webui/)（AUTOMATIC1111，用户基数最大）、SD WebUI Forge、SD.Next、InvokeAI
+- **托管在线服务**：[LiblibAI](/project/liblibai/)、[Stable Diffusion Online](/project/stablediffusionweb/)，免本地显卡
 
 ### 快速上手
 
@@ -44,7 +44,7 @@ conda activate ldm
 python scripts/txt2img.py --prompt "a photograph of an astronaut riding a horse"
 ```
 
-实际使用中，多数人不会再直接跑这个原始仓库，而是选 [ComfyUI](/blog/comfyui/) 或 [Stable Diffusion WebUI](/blog/stable-diffusion-webui/) 载入新模型权重来出图：Windows 中文用户也可直接用秋叶整合包（非 GitHub 项目），把底模放 `models/Stable-diffusion/`、LoRA 放 `models/Lora/`。
+实际使用中，多数人不会再直接跑这个原始仓库，而是选 [ComfyUI](/project/comfyui/) 或 [Stable Diffusion WebUI](/project/stable-diffusion-webui/) 载入新模型权重来出图：Windows 中文用户也可直接用秋叶整合包（非 GitHub 项目），把底模放 `models/Stable-diffusion/`、LoRA 放 `models/Lora/`。
 
 ## 使用建议
 
@@ -61,7 +61,7 @@ python scripts/txt2img.py --prompt "a photograph of an astronaut riding a horse"
 
 ## 总结
 
-Stable Diffusion 的价值不只在某个版本，而在它把高质量文生图带进本地、并催生出模型权重 + 跑图前端 + LoRA 的完整生态。分清「权重去哪下、程序用哪个」，就能绕开过时教程，直接用上 [ComfyUI](/blog/comfyui/) 等现代工具。
+Stable Diffusion 的价值不只在某个版本，而在它把高质量文生图带进本地、并催生出模型权重 + 跑图前端 + LoRA 的完整生态。分清「权重去哪下、程序用哪个」，就能绕开过时教程，直接用上 [ComfyUI](/project/comfyui/) 等现代工具。
 
 ---
 

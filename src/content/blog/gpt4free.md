@@ -27,8 +27,8 @@ GPT4Free 是 xtekky 主导（主要维护者 hlohaus）开源（GPL-3.0，约 66
 多模型调用方案对比：
 
 - **GPT4Free**：社区聚合多服务方，入口与模态最杂，偏个人/实验性使用
-- **[LiteLLM](/blog/litellm/)**：正规多厂商统一层 + 企业网关治理，适合生产
-- **[OmniRoute](/blog/omniroute/)**：偏模型路由与免费渠道接入
+- **[LiteLLM](/project/litellm/)**：正规多厂商统一层 + 企业网关治理，适合生产
+- **[OmniRoute](/project/omniroute/)**：偏模型路由与免费渠道接入
 
 g4f 的聚合能力强、上手快，但依赖社区适配与第三方服务可用性，生产合规场景更宜用 LiteLLM 这类正规网关。
 
@@ -60,7 +60,7 @@ print(response.choices[0].message.content)
 ## 使用建议
 
 - **优先用 Docker 起本地网关**：省去依赖冲突，还能统一给局域网应用调用
-- **生产场景换正规网关**：需要 SLA、计费与合规时用 [LiteLLM](/blog/litellm/)
+- **生产场景换正规网关**：需要 SLA、计费与合规时用 [LiteLLM](/project/litellm/)
 - **看 README 的 LEGAL_NOTICE**：了解使用边界与服务方条款
 
 ## 注意事项
@@ -71,7 +71,7 @@ print(response.choices[0].message.content)
 
 ## 总结
 
-GPT4Free 用一套接口把多家模型服务与多模态生成聚合起来，入口形态之全在同类里少见，适合个人实验、快速原型与本地统一网关。但由于依赖社区适配与第三方服务、且为 GPL-3.0，正式生产更推荐 [LiteLLM](/blog/litellm/) 等治理完善的方案；仓库附有 Security/Privacy/Takedown 与法律声明，使用前请阅读。
+GPT4Free 用一套接口把多家模型服务与多模态生成聚合起来，入口形态之全在同类里少见，适合个人实验、快速原型与本地统一网关。但由于依赖社区适配与第三方服务、且为 GPL-3.0，正式生产更推荐 [LiteLLM](/project/litellm/) 等治理完善的方案；仓库附有 Security/Privacy/Takedown 与法律声明，使用前请阅读。
 
 ---
 

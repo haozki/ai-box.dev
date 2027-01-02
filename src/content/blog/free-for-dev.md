@@ -27,8 +27,8 @@ free-for-dev 是 [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-
 免费资源清单对比：
 
 - **基础设施服务免费额度**：free-for-dev
-- **可调用公开 API 接口**：[public-apis](/blog/public-apis/)
-- **免费 LLM 推理接口**：[awesome-free-llm-apis](/blog/awesome-free-llm-apis/)
+- **可调用公开 API 接口**：[public-apis](/project/public-apis/)
+- **免费 LLM 推理接口**：[awesome-free-llm-apis](/project/awesome-free-llm-apis/)
 
 要给个人项目或个人站挑选长期免费的基础设施，先看这份清单的额度表最省事。
 

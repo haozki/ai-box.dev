@@ -27,8 +27,8 @@ OpenBrand 是 tight-studio 开源的品牌资产提取工具（约 800 Star，MI
 品牌素材获取方式对比：
 
 - **按站点实时提取**：OpenBrand，长尾品牌与自动化的最优解
-- **预置单色图标库**：[Simple Icons](/blog/simple-icons/)，主流品牌命中率最高但只有单色标
-- **完整彩色标志站**：[logo.wine](/blog/logo-wine/)，人工挑选大牌最快但无法批量
+- **预置单色图标库**：[Simple Icons](/project/simple-icons/)，主流品牌命中率最高但只有单色标
+- **完整彩色标志站**：[logo.wine](/project/logo-wine/)，人工挑选大牌最快但无法批量
 - **商业 API**：Brandfetch 等，稳定但要付费
 
 要在自己产品里动态展示集成伙伴的品牌墙，OpenBrand 这类工具几乎是必经之路。

@@ -27,8 +27,8 @@ public-apis 是 [public-apis/public-apis](https://github.com/public-apis/public-
 免费资源清单对比：
 
 - **可调用公开 API 接口**：public-apis
-- **带免费额度的基础设施服务**：[free-for-dev](/blog/free-for-dev/)
-- **免费 LLM 推理接口**：[awesome-free-llm-apis](/blog/awesome-free-llm-apis/)
+- **带免费额度的基础设施服务**：[free-for-dev](/project/free-for-dev/)
+- **免费 LLM 推理接口**：[awesome-free-llm-apis](/project/awesome-free-llm-apis/)
 
 需要一个轻量、免认证或低门槛的数据源做 Demo，先翻 public-apis 对应分类。
 

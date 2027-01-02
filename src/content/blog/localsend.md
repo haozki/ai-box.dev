@@ -27,10 +27,10 @@ LocalSend 是 localsend 团队开源（Apache-2.0，约 93.2K Star，官网 loca
 局域网互传对比：
 
 - **LocalSend**：活跃开源、全平台、加密直传，综合最稳
-- **[LANDrop](/blog/landrop/)**：支持热点与跨网络 WebRTC，但仓库停更、现闭源维护
+- **[LANDrop](/project/landrop/)**：支持热点与跨网络 WebRTC，但仓库停更、现闭源维护
 - **AirDrop**：苹果生态无缝，但不跨平台
 
-要长期可靠、完全开源，LocalSend 是首选；跨设备收发短信通知可配合 [SMS Forwarder](/blog/smsforwarder/)。
+要长期可靠、完全开源，LocalSend 是首选；跨设备收发短信通知可配合 [SMS Forwarder](/project/smsforwarder/)。
 
 ## 快速上手
 
@@ -61,7 +61,7 @@ winget install localsend
 
 ## 总结
 
-LocalSend 用「开源 + 全平台 + HTTPS 加密直传 + 断网可用」把 AirDrop 的体验带到了所有设备，且社区活跃、维护稳定。与已转闭源的 [LANDrop](/blog/landrop/) 相比，它是当下跨平台局域网互传更值得长期依赖的选择。
+LocalSend 用「开源 + 全平台 + HTTPS 加密直传 + 断网可用」把 AirDrop 的体验带到了所有设备，且社区活跃、维护稳定。与已转闭源的 [LANDrop](/project/landrop/) 相比，它是当下跨平台局域网互传更值得长期依赖的选择。
 
 ---
 

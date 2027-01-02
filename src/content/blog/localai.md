@@ -28,10 +28,10 @@ LocalAI 是 mudler（Ettore Di Giacinto，SUSE）开源（MIT，约 49.1K Star�
 本地模型运行方案对比：
 
 - **LocalAI**：多模态 + 广泛 drop-in API 兼容，适合要一套服务覆盖多种模态与客户端的场景
-- **[Ollama](/blog/ollama/)**：聚焦 LLM 与极简 CLI，安装与模型管理最省心
-- **[FastChat](/blog/fastchat/)**：训练/服务/评测全栈，研究色彩更浓
+- **[Ollama](/project/ollama/)**：聚焦 LLM 与极简 CLI，安装与模型管理最省心
+- **[FastChat](/project/fastchat/)**：训练/服务/评测全栈，研究色彩更浓
 
-与 Ollama 同类而侧重不同：LocalAI 强调多模态与 API 兼容层，Ollama 强调 LLM 与简洁体验；[E2B](/blog/e2b/) 则解决另一层问题——Agent 代码的隔离执行，而非模型推理。
+与 Ollama 同类而侧重不同：LocalAI 强调多模态与 API 兼容层，Ollama 强调 LLM 与简洁体验；[E2B](/project/e2b/) 则解决另一层问题——Agent 代码的隔离执行，而非模型推理。
 
 ## 快速上手
 
@@ -64,7 +64,7 @@ local-ai chat --model llama-3.2-1b-instruct:q4_k_m
 
 ## 总结
 
-LocalAI 用「多模态 + 广泛 drop-in API 兼容 + 无 GPU 门槛」填上了本地自托管 AI 的一块重要拼图：只要一个容器，就能把原本指向云端 OpenAI 的应用切到本地。追求极简 LLM 体验可看 [Ollama](/blog/ollama/)，需要多模态与多 API 兼容则 LocalAI 更合适。
+LocalAI 用「多模态 + 广泛 drop-in API 兼容 + 无 GPU 门槛」填上了本地自托管 AI 的一块重要拼图：只要一个容器，就能把原本指向云端 OpenAI 的应用切到本地。追求极简 LLM 体验可看 [Ollama](/project/ollama/)，需要多模态与多 API 兼容则 LocalAI 更合适。
 
 ---
 

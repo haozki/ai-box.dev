@@ -24,7 +24,7 @@ Fitten Code 是非十科技（清华团队）推出的商业 AI 编程助手，�
 
 ### 市场定位
 
-补全型编程助手的竞品包括 [GitHub Copilot](/blog/github-copilot/)、[CodeGeeX](/blog/codegeex/)、[Cursor](/blog/cursor/)：
+补全型编程助手的竞品包括 [GitHub Copilot](/project/github-copilot/)、[CodeGeeX](/project/codegeex/)、[Cursor](/project/cursor/)：
 
 - **Copilot**：生态成熟、与 GitHub 深度整合
 - **CodeGeeX**：开源模型 + 免费插件，可跨语言翻译
@@ -46,7 +46,7 @@ Fitten Code 是非十科技（清华团队）推出的商业 AI 编程助手，�
 
 ## 使用建议
 
-- **与主力工具搭配用**：可以把 Fitten Code 当快速补全层，复杂任务再交给 [Claude Code](/blog/claude-code/) 之类的 Agent
+- **与主力工具搭配用**：可以把 Fitten Code 当快速补全层，复杂任务再交给 [Claude Code](/project/claude-code/) 之类的 Agent
 - **留意上下文窗口**：补全质量依赖项目上下文，保持相关文件打开有助于提升命中率
 - **核对生成代码**：尤其涉及 API 调用与安全逻辑时，补全结果仍要人工确认
 

@@ -27,8 +27,8 @@ Tabbit 是闭源商业的 AI 原生桌面浏览器（官网 tabbit.ai，运营�
 AI 原生浏览器对比：
 
 - **上下文引用 + 角色分工**：Tabbit，面向研究与写作流程
-- **页内 ChatGPT 侧边栏**：[Atlas](/blog/atlas/)，OpenAI 官方、绑定 ChatGPT
-- **开源本地优先**：[browseros](/blog/browseros/)、[ego-lite](/blog/ego-lite/)，可接自有模型
+- **页内 ChatGPT 侧边栏**：[Atlas](/project/atlas/)，OpenAI 官方、绑定 ChatGPT
+- **开源本地优先**：[browseros](/project/browseros/)、[ego-lite](/project/ego-lite/)，可接自有模型
 
 如果你的高频场景是「多源资料对比 + 写作产出」，Tabbit 的上下文引用与妙招沉淀很对路。
 

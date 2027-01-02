@@ -27,8 +27,8 @@ Planning With Files 是 OthmanAdi（Ahmad Othman）开源的技能（约 23.6K S
 「让 AI 有条理地干活」有几种思路：
 
 - **文件持久化型**：Planning With Files，以三个文件作外部记忆
-- **流程规约型**：[superpower](/blog/superpower/)（superpowers），用头脑风暴、TDD、审查约束开发流程
-- **决策盘问型**：[grill-me](/blog/grill-me/)，动手前先把方案问清楚
+- **流程规约型**：[superpower](/project/superpower/)（superpowers），用头脑风暴、TDD、审查约束开发流程
+- **决策盘问型**：[grill-me](/project/grill-me/)，动手前先把方案问清楚
 
 三者并不冲突：先用 grill-me 敲定方案，用 Planning With Files 持久化执行，用 superpowers 规范开发动作。
 

@@ -30,7 +30,7 @@ Windows 压缩软件对比：
 - **7-Zip**：经典可靠、兼容性最广，界面较旧
 - **WinRAR / Bandizip**：商业软件，体验与格式各有侧重
 
-喜欢 7-Zip 的可靠又想要现代界面，NanaZip 几乎是无缝升级；与 [Bulk Crap Uninstaller](/blog/bulk-crap-uninstaller/) 同属 Windows 系统工具序列。
+喜欢 7-Zip 的可靠又想要现代界面，NanaZip 几乎是无缝升级；与 [Bulk Crap Uninstaller](/project/bulk-crap-uninstaller/) 同属 Windows 系统工具序列。
 
 ## 快速上手
 

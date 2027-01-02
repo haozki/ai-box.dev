@@ -27,9 +27,9 @@ LibTV 是哩布哩布 AI（LiblibAI）旗下的商业 AI 视频创作平台（�
 AI 视频创作平台对比：
 
 - **节点画布 + 人工精细编排**：LibTV，商业托管、多端打通、按量计费
-- **本地自托管的节点式图像工作流**：[ComfyUI](/blog/comfyui/)，算力与模型自备
-- **开源短剧分镜工作台**：[Jellyfish](/blog/jellyfish/)，走剧本→场次→分镜路线
-- **输入主题全自动出片**：[Pixelle-Video](/blog/pixelle-video/)，自动化流水线
+- **本地自托管的节点式图像工作流**：[ComfyUI](/project/comfyui/)，算力与模型自备
+- **开源短剧分镜工作台**：[Jellyfish](/project/jellyfish/)，走剧本→场次→分镜路线
+- **输入主题全自动出片**：[Pixelle-Video](/project/pixelle-video/)，自动化流水线
 
 要「人盯着每个镜头反复调」且不想自己搭环境，LibTV 的托管画布比本地方案省心。
 

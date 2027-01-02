@@ -28,9 +28,9 @@ CLI-Anything 是 HKUDS 开源（Apache-2.0，约 49.5K Star，官网 clianything
 Agent 能力接入对比：
 
 - **CLI-Anything**：把任意软件包成 Agent 可调用的 CLI，让 Agent「操作」软件
-- **[Smithery](/blog/smithery/)**：分发 MCP server，走 MCP 协议接入工具
+- **[Smithery](/project/smithery/)**：分发 MCP server，走 MCP 协议接入工具
 - **codegraph / understand-anything**：让 Agent「读懂」代码，而非操作软件
-- **[Agent Reach](/blog/agent-reach/)**：给 Agent 接入互联网读取渠道，对象不同
+- **[Agent Reach](/project/agent-reach/)**：给 Agent 接入互联网读取渠道，对象不同
 
 要让 Agent 真正指挥本地软件干活，CLI-Anything 与 MCP 生态是两条主要路径。
 
@@ -66,7 +66,7 @@ cd <software>/agent-harness && pip install -e .
 
 ## 总结
 
-CLI-Anything 用「源码分析 → 自动生成 CLI + Skill」把 Agent 操作任意软件这件事标准化，配合 CLI-Hub 的分发，既避开 GUI 自动化的脆弱，又避免重写带来的功能缺失。它与 [Smithery](/blog/smithery/) 的 MCP 路线、[Agent Reach](/blog/agent-reach/) 的互联网渠道各占一方，是构建「能干活的 Agent」的重要拼图。
+CLI-Anything 用「源码分析 → 自动生成 CLI + Skill」把 Agent 操作任意软件这件事标准化，配合 CLI-Hub 的分发，既避开 GUI 自动化的脆弱，又避免重写带来的功能缺失。它与 [Smithery](/project/smithery/) 的 MCP 路线、[Agent Reach](/project/agent-reach/) 的互联网渠道各占一方，是构建「能干活的 Agent」的重要拼图。
 
 ---
 

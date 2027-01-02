@@ -27,8 +27,8 @@ Chart.js 是 chartjs 组织维护的开源 Canvas 图表库（约 67.7K Star，M
 浏览器图表方案对比：
 
 - **通用统计图表**：Chart.js，配置简单、上手最快
-- **高性能 2D 渲染**：[PixiJS](/blog/pixijs/)，WebGL 引擎，适合游戏与特效而非常规图表
-- **声明式动效图形**：[mo·js](/blog/mojs/)，面向交互动效而非数据图表
+- **高性能 2D 渲染**：[PixiJS](/project/pixijs/)，WebGL 引擎，适合游戏与特效而非常规图表
+- **声明式动效图形**：[mo·js](/project/mojs/)，面向交互动效而非数据图表
 - **重量级方案**：ECharts、D3，功能更强但学习与体积成本更高
 
 常规看板与报表场景，Chart.js 是投入产出比最高的选择。
@@ -65,7 +65,7 @@ new Chart(document.getElementById('chart'), {
 
 ## 注意事项
 
-- 大数据量（数万点以上）或需要 WebGL 性能时，Canvas 方案会吃力，考虑 [PixiJS](/blog/pixijs/) 或专用大数据图表库
+- 大数据量（数万点以上）或需要 WebGL 性能时，Canvas 方案会吃力，考虑 [PixiJS](/project/pixijs/) 或专用大数据图表库
 - 3D 图表、复杂关系图不在其能力范围，选型时确认需求形态
 - v4 相对 v3 有配置项调整，升级时参考官方迁移说明
 - MIT 许可，商用无障碍

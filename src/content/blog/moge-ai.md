@@ -26,8 +26,8 @@ moge.ai 是闭源商业的全球 AI 工具导航与资源集成平台，收录�
 AI 工具导航对比：
 
 - **纯导航、规模导向**：moge.ai
-- **导航 + 站内模型试用**：[magicbox-tools](/blog/magicbox-tools/)
-- **开发者向免费资源额度清单**：[free-for-dev](/blog/free-for-dev/)
+- **导航 + 站内模型试用**：[magicbox-tools](/project/magicbox-tools/)
+- **开发者向免费资源额度清单**：[free-for-dev](/project/free-for-dev/)
 
 想广撒网式发现「某个方向还有哪些 AI 工具」，moge.ai 的体量优势明显。
 

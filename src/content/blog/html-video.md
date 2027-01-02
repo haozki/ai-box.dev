@@ -27,9 +27,9 @@ html-video 是 nexu-io（OpenDesign 团队）开源的本地 HTML 转视频工�
 程序化视频工具对比：
 
 - **Agent 分镜 + HTML/CSS 本地出片**：html-video，从内容到 MP4 的一体化工作台
-- **HTML/CSS 视频框架**：[HyperFrames](/blog/hyperframes/)，本工具默认采用的渲染引擎
-- **React 视频框架**：[Remotion](/blog/remotion/)，用组件精确控制每一帧
-- **给主题自动出片**：[Pixelle-Video](/blog/pixelle-video/)，走全自动流水线而非逐帧 HTML
+- **HTML/CSS 视频框架**：[HyperFrames](/project/hyperframes/)，本工具默认采用的渲染引擎
+- **React 视频框架**：[Remotion](/project/remotion/)，用组件精确控制每一帧
+- **给主题自动出片**：[Pixelle-Video](/project/pixelle-video/)，走全自动流水线而非逐帧 HTML
 
 想让「一篇文章自动变成一条讲解视频」，html-video 的内容入口设计比纯代码框架更贴合。
 

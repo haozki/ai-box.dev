@@ -27,8 +27,8 @@ awesome-free-llm-apis 是 [mnfst/awesome-free-llm-apis](https://github.com/mnfst
 免费 API 清单对比：
 
 - **纯净清单、模型表详实**：awesome-free-llm-apis
-- **配套站点 + 工具配置片段**：[awesome-freellm-apis](/blog/awesome-freellm-apis/)，含 Claude Code / Cursor 等现成配置
-- **按场景汇总免费资源**：[free-for-dev](/blog/free-for-dev/)
+- **配套站点 + 工具配置片段**：[awesome-freellm-apis](/project/awesome-freellm-apis/)，含 Claude Code / Cursor 等现成配置
+- **按场景汇总免费资源**：[free-for-dev](/project/free-for-dev/)
 
 只想安静挑一个长期稳定的免费接口，这份清单最干净。
 

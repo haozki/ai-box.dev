@@ -27,8 +27,8 @@ ClawHub 是 [openclaw/clawhub](https://github.com/openclaw/clawhub)（官网 cla
 OpenClaw 技能生态对比：
 
 - **官方发布与分发注册中心**：ClawHub
-- **社区策展与分类发现**：[clawskills-sh](/blog/clawskills-sh/)，按 40+ 分类整理 5400+ 技能
-- **跨助手技能清单**：[awesome-agent-skills](/blog/awesome-agent-skills/)
+- **社区策展与分类发现**：[clawskills-sh](/project/clawskills-sh/)，按 40+ 分类整理 5400+ 技能
+- **跨助手技能清单**：[awesome-agent-skills](/project/awesome-agent-skills/)
 
 要发布技能或按官方渠道安装，用 ClawHub；想按分类逛逛挑灵感，可配合 clawskills.sh。
 

@@ -27,8 +27,8 @@ ClawEmail 是网易（163 邮箱团队）面向 AI Agent 推出的商业邮箱�
 Agent 邮箱服务对比：
 
 - **ClawEmail**：网易托管商业服务，邮件即指令触发任务，内测含免费额度
-- **[AgentMail](/blog/agentmail/)**：开源 SDK + 商业后端，API 优先、多语言生态
-- **[Tencent AgentMail](/blog/tencent-agentmail/)**：腾讯版，同为开源 SDK + 商业后端
+- **[AgentMail](/project/agentmail/)**：开源 SDK + 商业后端，API 优先、多语言生态
+- **[Tencent AgentMail](/project/tencent-agentmail/)**：腾讯版，同为开源 SDK + 商业后端
 
 三者都做「给 Agent 用的邮箱」，ClawEmail 的特色是把邮件直接做成任务触发器与预置 Skills；要开放 API 与 SDK 可看另两者。
 
@@ -50,7 +50,7 @@ Agent 邮箱服务对比：
 
 ## 总结
 
-ClawEmail 把「邮箱」变成 AI Agent 的任务入口，独立 @claw.163.com 身份 + 发信即触发 + 预置 Skills，让智能客服、通知聚合、GitHub 分拣、日报巡检等场景落地很直接。它与 [AgentMail](/blog/agentmail/)、[Tencent AgentMail](/blog/tencent-agentmail/) 构成 Agent 邮箱三条路线；目前内测阶段，适合已有 OpenClaw/Dify 体系的用户尝鲜。
+ClawEmail 把「邮箱」变成 AI Agent 的任务入口，独立 @claw.163.com 身份 + 发信即触发 + 预置 Skills，让智能客服、通知聚合、GitHub 分拣、日报巡检等场景落地很直接。它与 [AgentMail](/project/agentmail/)、[Tencent AgentMail](/project/tencent-agentmail/) 构成 Agent 邮箱三条路线；目前内测阶段，适合已有 OpenClaw/Dify 体系的用户尝鲜。
 
 ---
 
