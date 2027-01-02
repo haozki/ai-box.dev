@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="aurora"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>UI Skills：面向设计工程师的界面性能与无障碍技能集 - AIBOX</title><!-- FOUC 防护：在样式生效前先从本地存储恢复用户选择的风格与列表呈现形式 --><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aibox-theme-v2');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var v = localStorage.getItem('aibox-view');
+        document.documentElement.setAttribute('data-view', v === 'list' ? 'list' : 'grid');
+      } catch (e) {}
+    })();
+  </script><!-- Favicon & PWA --><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#7C3AED"><!--
+    Google Fonts：默认主题 Nunito + DM Sans；星云紫主题 Nunito + Noto Sans SC（字重 400-900 严格对齐，中文按 unicode-range 分片按需加载）
+    纸墨主题新增 Playfair Display（西文衬线标题）+ Noto Serif SC（中文衬线标题，仅标题使用故只取 600/700/900 三档）
+  --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Noto+Serif+SC:wght@600;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_id_.BbhNFLr2.css">
+<link rel="stylesheet" href="/_astro/index.B0c0Dr7d.css"></head> <body> <header class="site-nav"> <div class="nav-inner"> <a href="/" class="nav-brand"> <img src="/android-chrome-192x192.png" alt="AIBOX" class="nav-brand-icon" width="30" height="30"> <span>AIBOX</span> </a> <nav class="nav-links" aria-label="主导航"> <a href="/" class="nav-link">首页</a> <a href="/explore/" class="nav-link">发现</a> <span class="nav-divider" aria-hidden="true"></span> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a> <div class="search-picker"> <button type="button" class="search-trigger" aria-label="搜索项目" aria-expanded="false"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="M21 21l-4.35-4.35"></path> </svg> </button> <div class="search-panel" id="search-panel" hidden></div> </div> <div class="theme-picker" id="theme-picker"> <button id="theme-switcher" class="theme-trigger" type="button" title="切换网站风格" aria-label="切换网站风格" aria-haspopup="menu" aria-expanded="false"> <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle> <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path> </svg> </button> <div class="theme-menu" id="theme-menu" role="menu" aria-label="选择网站风格"></div> </div> <script>(function(){const themes = [{"id":"aurora","name":"极光","label":"Aurora","swatch":"linear-gradient(135deg, #1e293b 0%, #22c55e 100%)"},{"id":"nebula","name":"星云紫","label":"Nebula","swatch":"linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)"},{"id":"emerald","name":"绿野仙踪","label":"Emerald","swatch":"linear-gradient(135deg, #1e293b 0%, #16a34a 50%, #4ade80 100%)"},{"id":"paper","name":"纸墨","label":"Paper","swatch":"linear-gradient(135deg, #faf7f2 0%, #d6cbb8 45%, #c2410c 100%)"},{"id":"ember","name":"暖阳","label":"Ember","swatch":"linear-gradient(135deg, #fff7ed 0%, #fb923c 55%, #0f766e 100%)"},{"id":"midnight","name":"暗夜","label":"Midnight","swatch":"linear-gradient(135deg, #0b1120 0%, #312e81 55%, #22d3ee 100%)"}];
+
+  (function () {
+    var picker = document.getElementById('theme-picker');
+    var btn = document.getElementById('theme-switcher');
+    var menu = document.getElementById('theme-menu');
+    if (!picker || !btn || !menu) return;
+    var list = themes;
+    var root = document.documentElement;
+
+    function activeId() {
+      var t = root.getAttribute('data-theme') || list[0].id;
+      return list.some(function (x) { return x.id === t; }) ? t : list[0].id;
+    }
+
+    function apply(id) {
+      root.setAttribute('data-theme', id);
+      try { localStorage.setItem('aibox-theme-v2', id); } catch (e) {}
+      render();
+      close();
+    }
+
+    function close() {
+      picker.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (document.activeElement === btn || picker.contains(document.activeElement)) {
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+      }
+    }
+
+    function render() {
+      var current = activeId();
+      var item = list.find(function (x) { return x.id === current; }) || list[0];
+      btn.title = '网站风格：' + item.name + '（' + item.label + '）· 点击选择';
+      btn.setAttribute('aria-label', '网站风格：' + item.name + '，点击选择');
+
+      menu.innerHTML = '';
+      list.forEach(function (t) {
+        var mi = document.createElement('button');
+        mi.type = 'button';
+        mi.className = 'theme-option' + (t.id === current ? ' is-active' : '');
+        mi.setAttribute('role', 'menuitemradio');
+        mi.setAttribute('aria-checked', t.id === current ? 'true' : 'false');
+
+        var sw = document.createElement('span');
+        sw.className = 'theme-swatch';
+        sw.style.background = t.swatch;
+
+        var name = document.createElement('span');
+        name.className = 'theme-option-name';
+        name.textContent = t.name;
+
+        var check = document.createElement('span');
+        check.className = 'theme-check';
+        check.setAttribute('aria-hidden', 'true');
+        check.textContent = '✓';
+
+        mi.appendChild(sw);
+        mi.appendChild(name);
+        mi.appendChild(check);
+        mi.addEventListener('click', function (e) {
+          e.stopPropagation();
+          apply(t.id);
+        });
+        menu.appendChild(mi);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var isOpen = picker.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) btn.blur();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!picker.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+
+    render();
+  })();
+})();</script>  </nav> </div> </header>  <main class="blog-post" data-astro-cid-hg2exm2n> <div class="container" data-astro-cid-hg2exm2n> <article class="article" data-pagefind-body data-astro-cid-hg2exm2n> <header class="article-header" data-astro-cid-hg2exm2n> <img class="article-icon" src="/icons/ui-skills.png" alt="UI Skills 图标" width="56" height="56" data-astro-cid-hg2exm2n> <div class="article-meta" data-astro-cid-hg2exm2n> <time datetime="2027-01-01T11:14:25.000Z" data-astro-cid-hg2exm2n> 2027年1月1日 </time> <span class="article-author" data-astro-cid-hg2exm2n>AIBOX</span> </div> <h1 class="article-title" data-astro-cid-hg2exm2n>UI Skills：面向设计工程师的界面性能与无障碍技能集</h1> <div class="article-tags" data-astro-cid-hg2exm2n> <span class="tag" data-astro-cid-hg2exm2n>AI</span><span class="tag" data-astro-cid-hg2exm2n>Skills</span><span class="tag" data-astro-cid-hg2exm2n>设计</span><span class="tag" data-astro-cid-hg2exm2n>性能优化</span> </div> </header> <div class="article-content" data-astro-cid-hg2exm2n> <p>界面做得好看只是第一步，动效掉帧、屏幕阅读器读不懂、元数据缺失这些「看不见的质量」常常被忽略。UI Skills 把这类工程化细节做成 6 个子技能，面向设计工程师，让 AI 帮你把动效性能、无障碍和元数据一项项修到位。</p>
+<h2 id="什么是-ui-skills">什么是 UI Skills？</h2>
+<p>UI Skills 是 ibelick 开源的 UI 技能集合（约 3K Star，skills.sh 总安装量约 5.6 万，定位 “Skills for Design Engineers”）。它包含 6 个子技能：<code>fixing-motion-performance</code>（约 1.7 万）、<code>baseline-ui</code>（约 1.4 万）、<code>fixing-accessibility</code>（约 1.3 万）、<code>fixing-metadata</code>（约 1.2 万）以及 <code>ui-skills-root</code>、<code>ui-skills</code>，专注于 UI 性能优化、无障碍与元数据等工程质量问题。</p>
+<h3 id="核心优势">核心优势</h3>
+<ol>
+<li><strong>聚焦质量而非样式</strong>：动效性能、无障碍、元数据等易被忽略的维度</li>
+<li><strong>修复导向</strong>：以「定位并修复问题」为核心，适合已有页面体检</li>
+<li><strong>子技能粒度细</strong>：按问题类型点名调用，不占多余上下文</li>
+<li><strong>设计工程师视角</strong>：兼顾视觉与工程，贴合组件化开发</li>
+</ol>
+<h3 id="市场定位">市场定位</h3>
+<p>Web 质量类技能侧重点不同：</p>
+<ul>
+<li><strong>工程细节修复型</strong>：UI Skills，动效性能、无障碍、元数据</li>
+<li><strong>审计评分型</strong>：<a href="/project/web-quality-skills/">web-quality-skills</a>，基于 Lighthouse 与 Core Web Vitals 覆盖 150+ 项规则</li>
+<li><strong>浏览器实测型</strong>：<a href="/project/chrome-devtools-mcp/">chrome-devtools-mcp</a>，连真实浏览器查运行时问题</li>
+</ul>
+<p>要针对性修某类 UI 毛病，UI Skills 直接；要系统性跑一遍质量评分，web-quality-skills 更全面；要实测运行时表现，配 chrome-devtools-mcp。</p>
+<h2 id="快速上手">快速上手</h2>
+<h3 id="安装">安装</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">npx</span><span style="color:#9ECBFF"> skills</span><span style="color:#9ECBFF"> add</span><span style="color:#9ECBFF"> ibelick/ui-skills</span></span></code></pre>
+<h3 id="修复动效性能">修复动效性能</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>用 fixing-motion-performance 检查这个页面滚动时的掉帧原因并给出修复</span></span></code></pre>
+<p>或排查无障碍问题：</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>用 fixing-accessibility 审查这个表单组件的键盘导航与 ARIA 标注</span></span></code></pre>
+<h2 id="使用建议">使用建议</h2>
+<ul>
+<li><strong>按症状选子技能</strong>：卡顿找 motion-performance，读屏与键盘问题找 accessibility</li>
+<li><strong>改动后回归验证</strong>：性能与无障碍修复建议配合浏览器实测确认，别只看代码</li>
+<li><strong>与质量审计联动</strong>：先用 web-quality-skills 找出扣分项，再用本技能逐项修</li>
+</ul>
+<h2 id="注意事项">注意事项</h2>
+<ul>
+<li>不同技术栈（React / Vue / 原生）的修复写法有差异，需让 Agent 结合项目框架</li>
+<li>无障碍修复涉及语义与交互设计，自动化建议仍需人工复核</li>
+<li>并非官方 Anthropic/Google 技能，属社区高质量作品</li>
+</ul>
+<h2 id="总结">总结</h2>
+<p>UI Skills 把「设计工程师该管却常漏」的动效性能、无障碍与元数据做成可调用技能，让 AI 帮界面补齐看不见的质量。与审计、实测类工具搭配，能形成从发现问题到修复验证的闭环。</p>
+<hr>
+<p><em>本文最后更新于 2027 年 1 月 1 日</em></p> </div> <footer class="article-footer" data-astro-cid-hg2exm2n> <nav class="back-link" data-astro-cid-hg2exm2n> <a href="/explore/" class="btn btn-secondary" data-astro-cid-hg2exm2n> <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-astro-cid-hg2exm2n> <path d="M19 12H5M12 19l-7-7 7-7" data-astro-cid-hg2exm2n></path> </svg>
+返回发现
+</a> </nav> </footer> </article> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <p class="footer-text">© 2026 AIBOX. 探索AI的未来。</p> <div class="footer-links"> <a href="https://github.com/haozki/ai-box.dev" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/explore/">全部项目</a> </div> </div> </footer> <script type="module">const s=document.querySelector(".search-picker"),r=document.querySelector(".search-trigger"),i=document.getElementById("search-panel");let l=!1,c=!1;function u(){const e=i?.querySelector(".pagefind-ui__search-input");e&&setTimeout(()=>e.focus(),0)}async function o(){if(!(l||c||!i)){c=!0;try{await Promise.all([new Promise((t,a)=>{const n=document.createElement("link");n.rel="stylesheet",n.href="/pagefind/pagefind-ui.css",n.onload=()=>t(),n.onerror=()=>a(new Error("css")),document.head.appendChild(n)}),new Promise((t,a)=>{const n=document.createElement("script");n.src="/pagefind/pagefind-ui.js",n.onload=()=>t(),n.onerror=()=>a(new Error("js")),document.body.appendChild(n)})]);const e=window.PagefindUI;new e({element:"#search-panel",showSubResults:!0,showImages:!1,translations:{placeholder:"搜索项目…",search:"搜索",zero_results:"未找到「[QUERY]」相关项目",one_result:"[COUNT] 条结果",many_results:"[COUNT] 条结果",searching:"搜索中…",clear_search:"清除"}}),l=!0,s?.classList.contains("open")&&u()}catch{i.innerHTML='<p style="color:var(--text-muted);font-size:.9rem;padding:.5rem;">搜索组件加载失败，请刷新重试。</p>'}finally{c=!1}}}function d(e){!s||!r||!i||(s.classList.toggle("open",e),r.setAttribute("aria-expanded",String(e)),i.hidden=!e,e&&(o(),u()))}if(s&&r&&i){r.addEventListener("click",t=>{t.stopPropagation(),d(!s.classList.contains("open"))}),document.addEventListener("click",t=>{s.classList.contains("open")&&!s.contains(t.target)&&d(!1)}),document.addEventListener("keydown",t=>{t.key==="Escape"&&s.classList.contains("open")&&d(!1)}),r.addEventListener("pointerenter",()=>void o(),{once:!0}),r.addEventListener("focusin",()=>void o(),{once:!0});const e=()=>{const t=window.requestIdleCallback;typeof t=="function"?t(()=>void o(),{timeout:2500}):setTimeout(()=>void o(),1500)};document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}</script> </body> </html> 
