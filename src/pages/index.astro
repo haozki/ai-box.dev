@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { featured } from '../data/featured';
+import type { FeaturedItem } from '../data/featured';
 
 const posts = await getCollection('blog', ({ data }) => {
   return import.meta.env.PROD ? !data.draft : true;
@@ -15,97 +16,98 @@ const sortedPosts = posts.sort(
 
 const byId = new Map(sortedPosts.map((post) => [post.id, post]));
 
-const featuredPosts = featured.map((item) => {
+function resolveFeatured(item: FeaturedItem) {
   const post = byId.get(item.slug);
   if (!post) throw new Error(`featured 配置了不存在的项目 slug: ${item.slug}`);
   return { post, note: item.note };
-});
+}
 
-const recentPosts = sortedPosts.slice(0, 8);
+const spotlight = resolveFeatured(featured.spotlight);
+const picks = featured.picks.map(resolveFeatured);
+
+const recentPosts = sortedPosts.slice(0, 5);
 const totalCount = sortedPosts.length;
 const categoryCount = new Set(posts.map((post) => post.data.category)).size;
 
 function formatShortDate(date: Date) {
   return date.toLocaleDateString('zh-CN', { month: 'numeric', day: 'numeric' });
 }
-
-const iconColors = [
-  { bg: '#fecdd3', color: '#e11d48' },
-  { bg: '#bfdbfe', color: '#2563eb' },
-  { bg: '#bbf7d0', color: '#16a34a' },
-  { bg: '#c7d2fe', color: '#4f46e5' },
-];
 ---
 
 <BaseLayout title="AIBOX - AI 项目导航">
-  <main class="courses-section">
+  <main class="home-page">
     <div class="container">
-      <div class="section-header">
-        <h1 class="section-title">
+      <header class="hero">
+        <h1 class="hero-title">
           <span class="title-dark">Explore</span>
           <span class="title-green">AI</span>
           <span class="title-dark">World</span>
         </h1>
-        <p class="section-subtitle">AI 科技领域技术 &amp; 项目分享</p>
+        <p class="hero-sub">AI 科技领域技术 &amp; 项目分享</p>
         <p class="hero-stats">
           <span><strong>{totalCount}</strong> 个项目</span>
+          <span class="stat-sep" aria-hidden="true">/</span>
           <span><strong>{categoryCount}</strong> 个分类</span>
+          <span class="stat-sep" aria-hidden="true">·</span>
           <span>持续收录更新</span>
         </p>
-      </div>
+      </header>
 
-      <section class="featured-section" aria-labelledby="featured-title">
-        <div class="block-head">
-          <h2 class="block-title" id="featured-title">编辑精选</h2>
-          <p class="block-sub">值得先上手的一小撮项目</p>
+      <section class="spotlight" aria-labelledby="spotlight-name">
+        <div class="spotlight-body">
+          <p class="spotlight-kicker">本期主推 · 01</p>
+          <h2 class="spotlight-name" id="spotlight-name">
+            <a href={`/project/${spotlight.post.id}/`}>{spotlight.post.data.name}</a>
+          </h2>
+          <p class="spotlight-note">{spotlight.note}</p>
+          <div class="spotlight-foot">
+            {spotlight.post.data.tags.slice(0, 3).map((tag) => (
+              <span class="spotlight-tag">{tag}</span>
+            ))}
+            <span class="spotlight-link">查看项目 <span aria-hidden="true">→</span></span>
+          </div>
         </div>
-        <div class="featured-grid">
-          {featuredPosts.map(({ post, note }) => (
-            <article class="featured-card">
-              <div
-                class="course-icon"
-                style={post.data.icon ? undefined : `background: ${iconColors[0].bg}; color: ${iconColors[0].color};`}
-              >
-                {post.data.icon ? (
-                  <img src={post.data.icon} alt={`${post.data.name} 图标`} width="56" height="56" loading="lazy" />
-                ) : (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                  </svg>
+        <div class="spotlight-icon" aria-hidden="true">
+          {spotlight.post.data.icon && (
+            <img src={spotlight.post.data.icon} alt="" width="112" height="112" />
+          )}
+        </div>
+      </section>
+
+      <section class="picks" aria-labelledby="picks-title">
+        <div class="section-head">
+          <h2 class="section-heading" id="picks-title">编辑精选</h2>
+          <p class="section-note">只讲为什么值得看</p>
+        </div>
+        <div class="picks-grid">
+          {picks.map(({ post, note }, index) => (
+            <a class="pick" href={`/project/${post.id}/`}>
+              <span class="pick-num" aria-hidden="true">{String(index + 2).padStart(2, '0')}</span>
+              <span class="pick-icon" aria-hidden="true">
+                {post.data.icon && (
+                  <img src={post.data.icon} alt="" width="32" height="32" loading="lazy" />
                 )}
-              </div>
-              <div class="course-info">
-                <h3 class="course-title">
-                  <a href={`/project/${post.id}/`}>{post.data.name}</a>
-                </h3>
-                <p class="course-desc">{post.data.description}</p>
-                <p class="featured-note">{note}</p>
-                <div class="course-tags">
-                  {post.data.tags.slice(0, 4).map((tag) => (
-                    <span class="tag">{tag}</span>
-                  ))}
-                </div>
-              </div>
-            </article>
+              </span>
+              <span class="pick-body">
+                <span class="pick-name">{post.data.name}</span>
+                <span class="pick-note">{note}</span>
+              </span>
+            </a>
           ))}
         </div>
       </section>
 
-      <section class="recent-section" aria-labelledby="recent-title">
-        <div class="block-head">
-          <h2 class="block-title" id="recent-title">最近收录</h2>
-          <a class="block-more" href="/explore/">查看全部 →</a>
+      <section class="recent" aria-labelledby="recent-title">
+        <div class="section-head">
+          <h2 class="section-heading" id="recent-title">最近收录</h2>
+          <a class="more-link" href="/explore/">去发现页看全部 {totalCount} 个 →</a>
         </div>
         <ul class="recent-list">
           {recentPosts.map((post) => (
             <li>
               <a class="recent-item" href={`/project/${post.id}/`}>
-                <span class="recent-icon">
-                  {post.data.icon && (
-                    <img src={post.data.icon} alt="" width="30" height="30" loading="lazy" />
-                  )}
-                </span>
                 <span class="recent-name">{post.data.name}</span>
+                <span class="recent-sep" aria-hidden="true">·</span>
                 <span class="recent-desc">{post.data.description}</span>
                 <span class="recent-date">{formatShortDate(post.data.pubDate)}</span>
               </a>
@@ -113,17 +115,13 @@ const iconColors = [
           ))}
         </ul>
       </section>
-
-      <div class="explore-cta">
-        <a class="cta-link" href="/explore/">发现全部 {totalCount} 个项目 →</a>
-      </div>
     </div>
   </main>
 </BaseLayout>
 
 <style>
-  .courses-section {
-    padding: 4rem 0 6rem;
+  .home-page {
+    padding: 3.5rem 0 5rem;
     min-height: calc(100vh - 62px);
     background: var(--home-bg);
   }
@@ -135,13 +133,12 @@ const iconColors = [
     width: 100%;
   }
 
-  .section-header {
-    text-align: left;
-    margin-bottom: 2.75rem;
-    padding-left: 0.5rem;
+  /* ---------- Hero ---------- */
+  .hero {
+    margin-bottom: 2rem;
   }
 
-  .section-title {
+  .hero-title {
     font-size: var(--hero-size);
     font-weight: var(--hero-weight);
     margin-bottom: 0.5rem;
@@ -158,7 +155,7 @@ const iconColors = [
     color: var(--hero-accent);
   }
 
-  .section-subtitle {
+  .hero-sub {
     color: var(--hero-sub-color);
     font-size: var(--hero-sub-size);
     font-weight: 400;
@@ -167,8 +164,9 @@ const iconColors = [
   .hero-stats {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.35rem 1.5rem;
-    margin-top: 0.9rem;
+    align-items: baseline;
+    gap: 0.3rem 0.75rem;
+    margin-top: 0.85rem;
     color: var(--hero-sub-color);
     font-size: 0.92rem;
   }
@@ -178,330 +176,341 @@ const iconColors = [
     font-weight: 800;
   }
 
-  .block-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1rem;
-    margin-bottom: 1.25rem;
-    padding-left: 0.5rem;
+  .stat-sep {
+    color: var(--text-light);
   }
 
-  .block-title {
-    font-size: 1.35rem;
-    font-weight: 800;
-    color: var(--hero-dark);
-    font-family: var(--font-heading);
-    letter-spacing: -0.01em;
-  }
-
-  .block-sub {
-    color: var(--hero-sub-color);
-    font-size: 0.88rem;
-  }
-
-  .block-more {
-    color: var(--primary);
-    font-size: 0.9rem;
-    font-weight: 600;
-    text-decoration: none;
-    white-space: nowrap;
-  }
-
-  .block-more:hover {
-    text-decoration: underline;
-  }
-
-  /* ---------- 编辑精选：沿用首页双列卡片语言 ---------- */
-  .featured-section {
-    margin-bottom: 3.25rem;
-  }
-
-  .featured-grid {
+  /* ---------- 本期主推 Spotlight ---------- */
+  .spotlight {
+    position: relative;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.25rem;
-  }
-
-  .featured-card {
-    background: var(--card-bg);
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2rem;
+    align-items: center;
+    background: var(--bg-secondary);
     border: var(--card-border-width) solid var(--card-border-color);
     border-radius: var(--card-radius);
-    padding: 1.25rem;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
+    padding: 1.9rem 2rem;
+    margin-bottom: 2.75rem;
     transition: all 0.3s ease;
-    cursor: pointer;
-    position: relative;
   }
 
-  .featured-card:hover {
+  .spotlight:hover {
     transform: translateY(var(--card-hover-y));
-    border-color: var(--card-hover-border-color);
     box-shadow: var(--card-shadow-hover);
+    border-color: var(--card-hover-border-color);
   }
 
-  .course-icon {
-    width: 56px;
-    height: 56px;
-    border-radius: var(--icon-radius);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    overflow: hidden;
-  }
-
-  .course-icon img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-
-  .course-icon svg {
-    width: 28px;
-    height: 28px;
-  }
-
-  .course-info {
-    flex: 1;
+  .spotlight-body {
     min-width: 0;
   }
 
-  .course-title {
-    font-size: var(--card-title-size);
+  .spotlight-kicker {
+    font-size: 0.74rem;
     font-weight: 700;
-    color: var(--card-title-color);
-    margin-bottom: 0.25rem;
-    line-height: 1.3;
+    letter-spacing: 0.08em;
+    color: var(--primary);
+    margin-bottom: 0.7rem;
   }
 
-  .course-title a {
+  .spotlight-name {
+    font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--hero-dark);
+    margin-bottom: 0.65rem;
+    font-family: var(--font-heading);
+  }
+
+  .spotlight-name a {
     color: inherit;
     text-decoration: none;
   }
 
-  .course-title a:hover {
-    color: var(--card-title-hover);
-  }
-
-  /* 整卡可点击：标题链接的伪元素铺满整个卡片 */
-  .course-title a::after {
+  /* 整块可点击 */
+  .spotlight-name a::after {
     content: "";
     position: absolute;
     inset: 0;
     z-index: 1;
   }
 
-  .course-desc {
-    color: var(--card-desc-color);
-    font-size: var(--card-desc-size);
-    line-height: 1.5;
-    margin-bottom: 0.5rem;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+  .spotlight-note {
+    font-size: 1.08rem;
+    line-height: 1.55;
+    color: var(--text);
+    opacity: 0.82;
+    max-width: 34rem;
   }
 
-  .featured-note {
+  .spotlight-foot {
     display: flex;
-    align-items: flex-start;
-    gap: 0.45rem;
-    color: var(--primary);
-    font-size: 0.82rem;
-    line-height: 1.5;
-    margin-bottom: 0.55rem;
-  }
-
-  .featured-note::before {
-    content: "";
-    flex: 0 0 2px;
-    width: 2px;
-    align-self: stretch;
-    background: currentColor;
-    border-radius: 2px;
-    opacity: 0.65;
-  }
-
-  .course-tags {
-    display: flex;
-    gap: 0.375rem;
     flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.1rem;
   }
 
-  .tag {
+  .spotlight-tag {
     display: inline-block;
-    background: var(--tag-home-bg);
-    color: var(--tag-home-color);
-    padding: var(--tag-home-pad-y) var(--tag-home-pad-x);
+    padding: 0.18rem 0.6rem;
     border-radius: var(--tag-home-radius);
-    font-size: var(--tag-home-size);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--primary);
+    font-size: 0.72rem;
     font-weight: 600;
-    white-space: nowrap;
+    line-height: 1.5;
   }
 
-  /* ---------- 最近收录 ---------- */
-  .recent-section {
-    margin-bottom: 2.5rem;
-  }
-
-  .recent-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    background: var(--card-bg);
-    border: var(--card-border-width) solid var(--card-border-color);
-    border-radius: var(--card-radius);
-    overflow: hidden;
-  }
-
-  .recent-list li + li {
-    border-top: 1px solid var(--border);
-  }
-
-  .recent-item {
-    display: flex;
+  .spotlight-link {
+    display: inline-flex;
     align-items: center;
-    gap: 0.8rem;
-    padding: 0.65rem 1rem;
-    text-decoration: none;
-    transition: background 0.2s ease;
+    gap: 0.25rem;
+    margin-left: 0.35rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    transition: transform 0.2s ease;
   }
 
-  .recent-item:hover {
-    background: var(--bg-secondary);
+  .spotlight:hover .spotlight-link {
+    transform: translateX(3px);
   }
 
-  .recent-icon {
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
+  .spotlight-icon {
+    width: 112px;
+    height: 112px;
+    border-radius: 20px;
     overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
     flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--bg-secondary);
   }
 
-  .recent-icon img {
+  .spotlight-icon img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
   }
 
-  .recent-name {
+  /* ---------- 区块标题 ---------- */
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-heading {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--hero-dark);
+    font-family: var(--font-heading);
+    letter-spacing: -0.01em;
+  }
+
+  .section-note {
+    color: var(--text-light);
+    font-size: 0.82rem;
+  }
+
+  .more-link {
+    color: var(--primary);
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .more-link:hover {
+    text-decoration: underline;
+  }
+
+  /* ---------- 编辑精选：无框编号编目 ---------- */
+  .picks {
+    margin-bottom: 2.5rem;
+  }
+
+  .picks-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.25rem;
+  }
+
+  .pick {
+    display: grid;
+    grid-template-columns: 2rem 32px minmax(0, 1fr);
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.8rem 0.1rem;
+    border-top: 1px solid var(--border);
+    text-decoration: none;
+  }
+
+  .pick-num {
+    font-size: 1.3rem;
     font-weight: 700;
-    color: var(--card-title-color);
-    font-size: 0.92rem;
-    min-width: 7.5rem;
+    color: var(--text-light);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    font-family: var(--font-heading);
+    transition: color 0.2s ease;
+  }
+
+  .pick-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    overflow: hidden;
     flex-shrink: 0;
   }
 
-  .recent-item:hover .recent-name {
+  .pick-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .pick-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .pick-name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--card-title-color);
+    line-height: 1.35;
+    transition: color 0.2s ease;
+  }
+
+  .pick-note {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+  }
+
+  .pick:hover .pick-num {
+    color: var(--primary);
+  }
+
+  .pick:hover .pick-name {
     color: var(--card-title-hover);
+  }
+
+  /* ---------- 最近收录：纯文字行 ---------- */
+  .recent {
+    margin-bottom: 0.5rem;
+  }
+
+  .recent-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .recent-list li + li {
+    border-top: 1px solid var(--border-light);
+  }
+
+  .recent-item {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.6rem 0.1rem;
+    text-decoration: none;
+  }
+
+  .recent-name {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--card-title-color);
+    white-space: nowrap;
+    transition: color 0.2s ease;
+  }
+
+  .recent-sep {
+    color: var(--text-light);
   }
 
   .recent-desc {
     flex: 1;
     min-width: 0;
+    font-size: 0.8rem;
     color: var(--text-muted);
-    font-size: 0.82rem;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
   }
 
   .recent-date {
+    margin-left: 0.5rem;
+    font-size: 0.76rem;
     color: var(--text-light);
-    font-size: 0.78rem;
     flex-shrink: 0;
   }
 
-  /* ---------- 底部 CTA ---------- */
-  .explore-cta {
-    text-align: center;
-    padding: 0.5rem 0 0.5rem;
-  }
-
-  .cta-link {
-    display: inline-block;
-    background: var(--primary);
-    color: #ffffff;
-    padding: 0.85rem 1.9rem;
-    border-radius: var(--radius-lg);
-    font-weight: 700;
-    font-size: 0.95rem;
-    text-decoration: none;
-    transition: all 0.25s ease;
-    box-shadow: var(--shadow-md);
-  }
-
-  .cta-link:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-lg);
-    filter: brightness(1.05);
+  .recent-item:hover .recent-name {
+    color: var(--primary);
   }
 
   @media (max-width: 768px) {
-    .courses-section {
-      padding: 3rem 0 4rem;
+    .home-page {
+      padding: 2.5rem 0 3.5rem;
     }
 
-    .section-header {
-      margin-bottom: 2.25rem;
+    .hero {
+      margin-bottom: 1.5rem;
     }
 
-    .block-head {
-      padding-left: 0;
+    .spotlight {
+      gap: 1rem;
+      padding: 1.25rem;
+      margin-bottom: 2rem;
     }
 
-    .block-sub {
-      display: none;
+    .spotlight-note {
+      font-size: 0.98rem;
     }
 
-    .featured-grid {
+    .spotlight-icon {
+      width: 76px;
+      height: 76px;
+      border-radius: 14px;
+    }
+
+    .picks-grid {
       grid-template-columns: 1fr;
     }
 
-    .featured-card {
-      padding: 1rem;
+    .pick {
+      grid-template-columns: 1.75rem 30px minmax(0, 1fr);
+      gap: 0.65rem;
+      padding: 0.7rem 0.1rem;
     }
 
-    .course-icon {
-      width: 48px;
-      height: 48px;
+    .pick-num {
+      font-size: 1.15rem;
     }
 
-    .course-icon svg {
-      width: 24px;
-      height: 24px;
-    }
-
-    .course-title {
-      font-size: var(--card-title-size-mobile);
-    }
-
-    .course-desc {
-      font-size: var(--card-desc-size-mobile);
-    }
-
-    .tag {
-      font-size: var(--tag-home-size-mobile);
-      padding: 0.1rem 0.4rem;
+    .section-note {
+      display: none;
     }
 
     .recent-desc {
       display: none;
     }
 
-    .recent-name {
-      min-width: 0;
-      flex: 1;
+    .recent-date {
+      margin-left: auto;
     }
   }
 </style>
